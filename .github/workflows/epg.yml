@@ -49,7 +49,7 @@ jobs:
           if ! git diff --cached --quiet; then
             now_time=$(TZ='Asia/Shanghai' date '+%Y-%m-%d %H:%M:%S')
             git commit -m "更新时间：$now_time"
-            # epg-src may publish other files while these downloads run.
+            # Retry if main advances while these downloads run.
             for attempt in 1 2 3; do
               git pull --rebase origin main
               if git push origin HEAD:main; then
@@ -64,10 +64,3 @@ jobs:
       - name: Check download result
         if: ${{ !cancelled() && steps.download.outcome == 'failure' }}
         run: exit 1
-
-      - name: Repository Dispatch
-        uses: peter-evans/repository-dispatch@v3
-        with:
-          token: ${{ github.token }}
-          repository: ${{ github.repository }}
-          event-type: sync

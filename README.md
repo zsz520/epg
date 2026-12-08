@@ -1,6 +1,6 @@
 # EPG 节目单
 
-本仓库提供 XMLTV 节目单文件。第三方源下载到 `epg/`，由 [epg-src](https://github.com/zsz520/epg-src) 采集发布的文件位于根目录。
+本仓库提供第三方 XMLTV 节目单镜像，文件统一下载到 `epg/`。
 
 ## 第三方节目单
 
@@ -21,29 +21,11 @@
 
 ERW 使用作者公开的 [GitHub 压缩源](https://github.com/kuke31/xmlgz)。Livednow 已从当前配置移除。
 
-## epg-src 发布文件
-
-以下文件由采集端发布，沿用各自的更新安排，独立于 `files.json` 下载任务。仅列出仓库当前已有的格式。
-
-| 来源 | XML | GZ |
-| --- | --- | --- |
-| cqcu | — | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/cqcu.xml.gz) |
-| CQCT-IPTV（重庆电信 IPTV） | [XML](https://raw.githubusercontent.com/zsz520/epg/main/cqct-iptv.xml) | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/cqct-iptv.xml.gz) |
-| FJYD-IPTV（福建移动 IPTV） | [XML](https://raw.githubusercontent.com/zsz520/epg/main/fjyd.xml) | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/fjyd.xml.gz) |
-| YSP-EPG（央视频） | [XML](https://raw.githubusercontent.com/zsz520/epg/main/yangshipin.xml) | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/yangshipin.xml.gz) |
-| SDGD-EPG（山东广电） | [XML](https://raw.githubusercontent.com/zsz520/epg/main/sdgd.xml) | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/sdgd.xml.gz) |
-| GZYD-EPG（贵州移动 IPTV） | [XML](https://raw.githubusercontent.com/zsz520/epg/main/gzyd.xml) | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/gzyd.xml.gz) |
-| bjiptv | — | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/bjiptv.xml.gz) |
-| chuanliu | — | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/chuanliu.xml.gz) |
-| cqlaidian | — | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/cqlaidian.xml.gz) |
-| migu | — | [GZ](https://raw.githubusercontent.com/zsz520/epg/main/migu.xml.gz) |
-
 ## 更新与异常处理
 
 - 下载会跟随重定向，检查 HTTP 状态、XML 完整性、`tv` 根节点和非空频道/节目。
 - 各源独立处理。单个源失败时保留有效旧文件，其他源继续更新；全部源失败时任务标记为失败。
 - 旧脚本误存的 HTML 错误页等无效缓存会清除，上游恢复后自动重建。
 - 每次运行的 Actions 摘要列出各源的更新、未变化或失败结果；保留的旧文件不代表上游已恢复更新。
-- 同仓库的 `sync` 通知使用 Actions 自动生成的 `GITHUB_TOKEN`，无需配置 `ACCESS_TOKEN`。
 
 新增或修改第三方源时，编辑 `files.json` 中的文件名与上游 URL 即可。支持 XML 和 GZ 上游，配置中的文件名统一以 `.xml` 结尾；配置提交后会自动运行一次更新。
