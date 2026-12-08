@@ -16785,6 +16785,9 @@
 	<programme channel="咪咕综合体育" start="20261208130000 +0800" stop="20261208144000 +0800">
 		<title lang="zh">英超赛场-26/27赛季 英超 第12轮 埃弗顿-利物浦</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261208144500 +0800" stop="20261208162000 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第8轮 广东东阳光-青岛崂山啤酒</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -55998,6 +56001,9 @@
 	<programme channel="newtv超级综艺" start="20261208130300 +0800" stop="20261208145400 +0800">
 		<title lang="zh">国家宝藏 第四季</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261208145400 +0800" stop="20261208173400 +0800">
+		<title lang="zh">中国唱将</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56043,6 +56049,9 @@
 	<programme channel="newtv超级体育" start="20261208125800 +0800" stop="20261208143200 +0800">
 		<title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 1</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261208143200 +0800" stop="20261208153000 +0800">
+		<title lang="zh">实况录像-2026年世界职业拳王争霸赛 14</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56075,6 +56084,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261208132200 +0800" stop="20261208145900 +0800">
 		<title lang="zh">哈佛少女的快乐清单</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261208145900 +0800" stop="20261208162600 +0800">
+		<title lang="zh">噪乐江湖</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56135,6 +56147,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261208134100 +0800" stop="20261208142700 +0800">
 		<title lang="zh">11_主角</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261208142700 +0800" stop="20261208151300 +0800">
+		<title lang="zh">12_主角</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261208151300 +0800" stop="20261208160000 +0800">
+		<title lang="zh">13_主角</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56746,6 +56764,12 @@
 		<title lang="zh">32_特别行动</title>
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261208134600 +0800" stop="20261208141600 +0800">
+		<title lang="zh">珍膳私享特膳粉第九期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261208141600 +0800" stop="20261208150200 +0800">
+		<title lang="zh">01_惊蛰</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261208150200 +0800" stop="20261208153200 +0800">
 		<title lang="zh">珍膳私享特膳粉第九期</title>
 	</programme>
 	<channel id="newtv精品体育">
