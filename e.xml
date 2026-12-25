@@ -2028,6 +2028,57 @@
   <channel id="长沙政法">
     <display-name lang="zh">长沙政法</display-name>
   </channel>
+  <channel id="永州新闻综合高清">
+    <display-name lang="zh">永州新闻综合高清</display-name>
+  </channel>
+  <channel id="永州经济生活高清">
+    <display-name lang="zh">永州经济生活高清</display-name>
+  </channel>
+  <channel id="湘潭新闻综合高清">
+    <display-name lang="zh">湘潭新闻综合高清</display-name>
+  </channel>
+  <channel id="常德新闻综合高清">
+    <display-name lang="zh">常德新闻综合高清</display-name>
+  </channel>
+  <channel id="岳阳新闻综合高清">
+    <display-name lang="zh">岳阳新闻综合高清</display-name>
+  </channel>
+  <channel id="岳阳文旅都市高清">
+    <display-name lang="zh">岳阳文旅都市高清</display-name>
+  </channel>
+  <channel id="怀化新闻综合高清">
+    <display-name lang="zh">怀化新闻综合高清</display-name>
+  </channel>
+  <channel id="张家界新闻综合高清">
+    <display-name lang="zh">张家界新闻综合高清</display-name>
+  </channel>
+  <channel id="郴州文旅高清">
+    <display-name lang="zh">郴州文旅高清</display-name>
+  </channel>
+  <channel id="郴州综合高清">
+    <display-name lang="zh">郴州综合高清</display-name>
+  </channel>
+  <channel id="衡阳新闻综合高清">
+    <display-name lang="zh">衡阳新闻综合高清</display-name>
+  </channel>
+  <channel id="衡阳文旅法治高清">
+    <display-name lang="zh">衡阳文旅法治高清</display-name>
+  </channel>
+  <channel id="益阳新闻综合高清">
+    <display-name lang="zh">益阳新闻综合高清</display-name>
+  </channel>
+  <channel id="邵阳新闻综合高清">
+    <display-name lang="zh">邵阳新闻综合高清</display-name>
+  </channel>
+  <channel id="邵阳文旅民生高清">
+    <display-name lang="zh">邵阳文旅民生高清</display-name>
+  </channel>
+  <channel id="湘西新闻综合高清">
+    <display-name lang="zh">湘西新闻综合高清</display-name>
+  </channel>
+  <channel id="湘西文化旅游高清">
+    <display-name lang="zh">湘西文化旅游高清</display-name>
+  </channel>
   <channel id="甘肃公共应急">
     <display-name lang="zh">甘肃公共应急</display-name>
   </channel>
