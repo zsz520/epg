@@ -384,6 +384,9 @@
   <channel id="凤凰中文">
     <display-name lang="zh">凤凰中文</display-name>
   </channel>
+  <channel id="凤凰电影">
+    <display-name lang="zh">凤凰电影</display-name>
+  </channel>
   <channel id="CINEMAX热门影院">
     <display-name lang="zh">CINEMAX热门影院</display-name>
   </channel>
@@ -429,9 +432,6 @@
   <channel id="TVB-Plus">
     <display-name lang="zh">TVB Plus</display-name>
   </channel>
-  <channel id="TVB星河">
-    <display-name lang="zh">TVB星河</display-name>
-  </channel>
   <channel id="亚洲剧台">
     <display-name lang="zh">亚洲剧台</display-name>
   </channel>
@@ -473,9 +473,6 @@
   </channel>
   <channel id="黄金翡翠台">
     <display-name lang="zh">黄金翡翠台</display-name>
-  </channel>
-  <channel id="凤凰电影">
-    <display-name lang="zh">凤凰电影</display-name>
   </channel>
   <channel id="澳视澳门">
     <display-name lang="zh">澳视澳门</display-name>
@@ -45865,6 +45862,110 @@
     <title lang="zh">以岭药业 新闻今日谈</title>
     <desc lang="zh"></desc>
   </programme>
+  <programme channel="凤凰电影" start="20261225000000 +0800" stop="20261225003500 +0800">
+    <title lang="zh">寰宇国际影院：魔术师</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225003500 +0800" stop="20261225020500 +0800">
+    <title lang="zh">非常时期</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225020500 +0800" stop="20261225041000 +0800">
+    <title lang="zh">莫迪里阿尼</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225041000 +0800" stop="20261225055000 +0800">
+    <title lang="zh">莫斯科夜航</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225055000 +0800" stop="20261225074500 +0800">
+    <title lang="zh">路边野餐</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225074500 +0800" stop="20261225093500 +0800">
+    <title lang="zh">山上奇遇</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225093500 +0800" stop="20261225115000 +0800">
+    <title lang="zh">国王的抉择</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225115000 +0800" stop="20261225133500 +0800">
+    <title lang="zh">环球电影大观：切尔诺贝尔：禁区</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225133500 +0800" stop="20261225153500 +0800">
+    <title lang="zh">朋友再见</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225153500 +0800" stop="20261225172500 +0800">
+    <title lang="zh">蓝色</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225172500 +0800" stop="20261225191500 +0800">
+    <title lang="zh">战场上的小人球</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225191500 +0800" stop="20261225211500 +0800">
+    <title lang="zh">我老婆的一切</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261225211500 +0800" stop="20261225235959 +0800">
+    <title lang="zh">好莱坞影院：摘星厨神</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226000000 +0800" stop="20261226004500 +0800">
+    <title lang="zh">好莱坞影院：摘星厨神</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226004500 +0800" stop="20261226021500 +0800">
+    <title lang="zh">暗恋桃花源</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226021500 +0800" stop="20261226041500 +0800">
+    <title lang="zh">杀与捕</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226041500 +0800" stop="20261226061000 +0800">
+    <title lang="zh">笑傲江湖</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226061000 +0800" stop="20261226074500 +0800">
+    <title lang="zh">诱心唔怕迟</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226074500 +0800" stop="20261226093500 +0800">
+    <title lang="zh">勒古庄园</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226093500 +0800" stop="20261226115000 +0800">
+    <title lang="zh">潘多拉</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226115000 +0800" stop="20261226133000 +0800">
+    <title lang="zh">环球电影大观：狱卒风云</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226133000 +0800" stop="20261226152500 +0800">
+    <title lang="zh">冰风暴</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226152500 +0800" stop="20261226172000 +0800">
+    <title lang="zh">骗子</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226172000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">摘星厨神</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226190000 +0800" stop="20261226211500 +0800">
+    <title lang="zh">天行者</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="凤凰电影" start="20261226211500 +0800" stop="20261226235959 +0800">
+    <title lang="zh">经典影院：乞力马扎罗的雪</title>
+    <desc lang="zh"></desc>
+  </programme>
   <programme channel="CINEMAX热门影院" start="20261225000000 +0800" stop="20261225002500 +0800">
     <title lang="zh">精彩呈现</title>
     <desc lang="zh"></desc>
@@ -53040,110 +53141,6 @@
   <programme channel="黄金翡翠台" start="20261226233500 +0800" stop="20261226235959 +0800">
     <title lang="zh">我系黄飞鸿 #13 [粤]</title>
     <desc lang="zh">哈家父子仗祝昆势力广收保护费，祝昆则利用宝芝林招牌歛财勒索。鬼脚七与小妹联手将梁谨救出。小妹对师叔鬼脚七倾慕，因伦常观念始终未能彼此间的感情，但多年来对他朝思暮想，始终未能忘情，因而错过多次嫁杏之期。</desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225000000 +0800" stop="20261225003500 +0800">
-    <title lang="zh">寰宇国际影院：魔术师</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225003500 +0800" stop="20261225020500 +0800">
-    <title lang="zh">非常时期</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225020500 +0800" stop="20261225041000 +0800">
-    <title lang="zh">莫迪里阿尼</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225041000 +0800" stop="20261225055000 +0800">
-    <title lang="zh">莫斯科夜航</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225055000 +0800" stop="20261225074500 +0800">
-    <title lang="zh">路边野餐</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225074500 +0800" stop="20261225093500 +0800">
-    <title lang="zh">山上奇遇</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225093500 +0800" stop="20261225115000 +0800">
-    <title lang="zh">国王的抉择</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225115000 +0800" stop="20261225133500 +0800">
-    <title lang="zh">环球电影大观：切尔诺贝尔：禁区</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225133500 +0800" stop="20261225153500 +0800">
-    <title lang="zh">朋友再见</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225153500 +0800" stop="20261225172500 +0800">
-    <title lang="zh">蓝色</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225172500 +0800" stop="20261225191500 +0800">
-    <title lang="zh">战场上的小人球</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225191500 +0800" stop="20261225211500 +0800">
-    <title lang="zh">我老婆的一切</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261225211500 +0800" stop="20261225235959 +0800">
-    <title lang="zh">好莱坞影院：摘星厨神</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226000000 +0800" stop="20261226004500 +0800">
-    <title lang="zh">好莱坞影院：摘星厨神</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226004500 +0800" stop="20261226021500 +0800">
-    <title lang="zh">暗恋桃花源</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226021500 +0800" stop="20261226041500 +0800">
-    <title lang="zh">杀与捕</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226041500 +0800" stop="20261226061000 +0800">
-    <title lang="zh">笑傲江湖</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226061000 +0800" stop="20261226074500 +0800">
-    <title lang="zh">诱心唔怕迟</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226074500 +0800" stop="20261226093500 +0800">
-    <title lang="zh">勒古庄园</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226093500 +0800" stop="20261226115000 +0800">
-    <title lang="zh">潘多拉</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226115000 +0800" stop="20261226133000 +0800">
-    <title lang="zh">环球电影大观：狱卒风云</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226133000 +0800" stop="20261226152500 +0800">
-    <title lang="zh">冰风暴</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226152500 +0800" stop="20261226172000 +0800">
-    <title lang="zh">骗子</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226172000 +0800" stop="20261226190000 +0800">
-    <title lang="zh">摘星厨神</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226190000 +0800" stop="20261226211500 +0800">
-    <title lang="zh">天行者</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="凤凰电影" start="20261226211500 +0800" stop="20261226235959 +0800">
-    <title lang="zh">经典影院：乞力马扎罗的雪</title>
-    <desc lang="zh"></desc>
   </programme>
   <programme channel="澳视澳门" start="20261225000000 +0800" stop="20261225000100 +0800">
     <title lang="zh">精彩呈现</title>
