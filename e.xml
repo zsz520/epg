@@ -2025,6 +2025,9 @@
   <channel id="长沙新闻综合">
     <display-name lang="zh">长沙新闻综合</display-name>
   </channel>
+  <channel id="长沙政法">
+    <display-name lang="zh">长沙政法</display-name>
+  </channel>
   <channel id="甘肃公共应急">
     <display-name lang="zh">甘肃公共应急</display-name>
   </channel>
