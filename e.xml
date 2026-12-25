@@ -2028,6 +2028,9 @@
   <channel id="长沙政法">
     <display-name lang="zh">长沙政法</display-name>
   </channel>
+  <channel id="常德新闻综合">
+    <display-name lang="zh">常德新闻综合</display-name>
+  </channel>
   <channel id="永州新闻综合高清">
     <display-name lang="zh">永州新闻综合高清</display-name>
   </channel>
@@ -2036,9 +2039,6 @@
   </channel>
   <channel id="湘潭新闻综合高清">
     <display-name lang="zh">湘潭新闻综合高清</display-name>
-  </channel>
-  <channel id="常德新闻综合高清">
-    <display-name lang="zh">常德新闻综合高清</display-name>
   </channel>
   <channel id="岳阳新闻综合高清">
     <display-name lang="zh">岳阳新闻综合高清</display-name>
@@ -166852,6 +166852,94 @@
     <title lang="zh">地产boss堂</title>
     <desc lang="zh"></desc>
   </programme>
+  <programme channel="常德新闻综合" start="20261225000000 +0800" stop="20261225004000 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225004000 +0800" stop="20261225024000 +0800">
+    <title lang="zh">停机检修</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225024000 +0800" stop="20261225044000 +0800">
+    <title lang="zh">停机检修</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225044000 +0800" stop="20261225064000 +0800">
+    <title lang="zh">停机检修</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225064000 +0800" stop="20261225073000 +0800">
+    <title lang="zh">停机检修</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225073000 +0800" stop="20261225073100 +0800">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225073100 +0800" stop="20261225080000 +0800">
+    <title lang="zh">沅澧少年行</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225080000 +0800" stop="20261225083000 +0800">
+    <title lang="zh">常德新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225083000 +0800" stop="20261225093300 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225093300 +0800" stop="20261225103700 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225103700 +0800" stop="20261225114100 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225114100 +0800" stop="20261225124500 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225124500 +0800" stop="20261225130000 +0800">
+    <title lang="zh">美好常德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225130000 +0800" stop="20261225132500 +0800">
+    <title lang="zh">常德新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225132500 +0800" stop="20261225141600 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225141600 +0800" stop="20261225150800 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225150800 +0800" stop="20261225160000 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225160000 +0800" stop="20261225170000 +0800">
+    <title lang="zh">沅澧少年行</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225170000 +0800" stop="20261225173000 +0800">
+    <title lang="zh">民法典通解通读</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225173000 +0800" stop="20261225181500 +0800">
+    <title lang="zh">动画片</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225181500 +0800" stop="20261225183000 +0800">
+    <title lang="zh">美好常德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="常德新闻综合" start="20261225183000 +0800" stop="20261225190000 +0800">
+    <title lang="zh">常德新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
   <programme channel="湘潭新闻综合高清" start="20261225000000 +0800" stop="20261225002200 +0800">
     <title lang="zh">健康湘潭</title>
     <desc lang="zh"></desc>
@@ -166954,94 +167042,6 @@
   </programme>
   <programme channel="湘潭新闻综合高清" start="20261225182000 +0800" stop="20261225202000 +0800">
     <title lang="zh">动画片</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225000000 +0800" stop="20261225004000 +0800">
-    <title lang="zh">电视剧场</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225004000 +0800" stop="20261225024000 +0800">
-    <title lang="zh">停机检修</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225024000 +0800" stop="20261225044000 +0800">
-    <title lang="zh">停机检修</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225044000 +0800" stop="20261225064000 +0800">
-    <title lang="zh">停机检修</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225064000 +0800" stop="20261225073000 +0800">
-    <title lang="zh">停机检修</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225073000 +0800" stop="20261225073100 +0800">
-    <title lang="zh">中华人民共和国国歌</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225073100 +0800" stop="20261225080000 +0800">
-    <title lang="zh">沅澧少年行</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225080000 +0800" stop="20261225083000 +0800">
-    <title lang="zh">常德新闻联播</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225083000 +0800" stop="20261225093300 +0800">
-    <title lang="zh">电视剧场</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225093300 +0800" stop="20261225103700 +0800">
-    <title lang="zh">电视剧场</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225103700 +0800" stop="20261225114100 +0800">
-    <title lang="zh">电视剧场</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225114100 +0800" stop="20261225124500 +0800">
-    <title lang="zh">电视剧场</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225124500 +0800" stop="20261225130000 +0800">
-    <title lang="zh">美好常德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225130000 +0800" stop="20261225132500 +0800">
-    <title lang="zh">常德新闻联播</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225132500 +0800" stop="20261225141600 +0800">
-    <title lang="zh">电视剧场</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225141600 +0800" stop="20261225150800 +0800">
-    <title lang="zh">电视剧场</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225150800 +0800" stop="20261225160000 +0800">
-    <title lang="zh">电视剧场</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225160000 +0800" stop="20261225170000 +0800">
-    <title lang="zh">沅澧少年行</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225170000 +0800" stop="20261225173000 +0800">
-    <title lang="zh">民法典通解通读</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225173000 +0800" stop="20261225181500 +0800">
-    <title lang="zh">动画片</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225181500 +0800" stop="20261225183000 +0800">
-    <title lang="zh">美好常德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="常德新闻综合高清" start="20261225183000 +0800" stop="20261225190000 +0800">
-    <title lang="zh">常德新闻联播</title>
     <desc lang="zh"></desc>
   </programme>
   <programme channel="岳阳新闻综合高清" start="20261225000000 +0800" stop="20261225014000 +0800">
