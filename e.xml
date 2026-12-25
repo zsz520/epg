@@ -420,9 +420,6 @@
   <channel id="亚洲剧台">
     <display-name lang="zh">亚洲剧台</display-name>
   </channel>
-  <channel id="亚洲新闻">
-    <display-name lang="zh">亚洲新闻</display-name>
-  </channel>
   <channel id="千禧经典台">
     <display-name lang="zh">千禧经典台</display-name>
   </channel>
@@ -536,6 +533,9 @@
   </channel>
   <channel id="HBO温馨家庭">
     <display-name lang="zh">HBO温馨家庭</display-name>
+  </channel>
+  <channel id="亚洲新闻">
+    <display-name lang="zh">亚洲新闻</display-name>
   </channel>
   <channel id="CCTV娱乐">
     <display-name lang="zh">CCTV娱乐</display-name>
@@ -49510,354 +49510,6 @@
     <title lang="zh">我的甜心黑帮(13)</title>
     <desc lang="zh"></desc>
   </programme>
-  <programme channel="亚洲新闻" start="20261225000000 +0800" stop="20261225000300 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225000300 +0800" stop="20261225010000 +0800">
-    <title lang="zh">EastAsiaTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225010000 +0800" stop="20261225020000 +0800">
-    <title lang="zh">LimitlessS(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225020000 +0800" stop="20261225030000 +0800">
-    <title lang="zh">SingaporeTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225030000 +0800" stop="20261225040000 +0800">
-    <title lang="zh">VillageSuperLeague</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225040000 +0800" stop="20261225050000 +0800">
-    <title lang="zh">AsiaTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225050000 +0800" stop="20261225060000 +0800">
-    <title lang="zh">Insight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225060000 +0800" stop="20261225070000 +0800">
-    <title lang="zh">SingaporeTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225070000 +0800" stop="20261225073000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225073000 +0800" stop="20261225080000 +0800">
-    <title lang="zh">TheNewLocalsS(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225080000 +0800" stop="20261225083000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225083000 +0800" stop="20261225090000 +0800">
-    <title lang="zh">OnTheRedDot</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225090000 +0800" stop="20261225093000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225093000 +0800" stop="20261225100000 +0800">
-    <title lang="zh">CNACorrespondent</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225100000 +0800" stop="20261225100200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225100200 +0800" stop="20261225110000 +0800">
-    <title lang="zh">MeetMeThere</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225110000 +0800" stop="20261225113000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225113000 +0800" stop="20261225120000 +0800">
-    <title lang="zh">TalkingPoint</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225120000 +0800" stop="20261225123000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225123000 +0800" stop="20261225130000 +0800">
-    <title lang="zh">TheNewLocalsS(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225130000 +0800" stop="20261225130200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225130200 +0800" stop="20261225140000 +0800">
-    <title lang="zh">KingdomsoftheSea</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225140000 +0800" stop="20261225143000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225143000 +0800" stop="20261225150000 +0800">
-    <title lang="zh">OnTheRedDot</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225150000 +0800" stop="20261225153000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225153000 +0800" stop="20261225160000 +0800">
-    <title lang="zh">SourSaltyAlive</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225160000 +0800" stop="20261225160200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225160200 +0800" stop="20261225170000 +0800">
-    <title lang="zh">MeetMeThere</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225170000 +0800" stop="20261225173000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225173000 +0800" stop="20261225180000 +0800">
-    <title lang="zh">CNACorrespondent</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225180000 +0800" stop="20261225183000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225183000 +0800" stop="20261225190000 +0800">
-    <title lang="zh">TheNewLocalsS(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225190000 +0800" stop="20261225190200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225190200 +0800" stop="20261225200000 +0800">
-    <title lang="zh">InsideTheGreatATMHeist</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225200000 +0800" stop="20261225203000 +0800">
-    <title lang="zh">AsiaTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225203000 +0800" stop="20261225210000 +0800">
-    <title lang="zh">OnTheRedDot</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225210000 +0800" stop="20261225210200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225210200 +0800" stop="20261225220000 +0800">
-    <title lang="zh">JapanHour</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225220000 +0800" stop="20261225223000 +0800">
-    <title lang="zh">SingaporeTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225223000 +0800" stop="20261225230000 +0800">
-    <title lang="zh">CNACorrespondent</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225230000 +0800" stop="20261225230300 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261225230300 +0800" stop="20261225235900 +0800">
-    <title lang="zh">SingaporeHour</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226000000 +0800" stop="20261226000300 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226000300 +0800" stop="20261226010000 +0800">
-    <title lang="zh">MeetMeThere</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226010000 +0800" stop="20261226020000 +0800">
-    <title lang="zh">KingdomsoftheSea</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226020000 +0800" stop="20261226023000 +0800">
-    <title lang="zh">SingaporeTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226023000 +0800" stop="20261226030000 +0800">
-    <title lang="zh">TalkingPoint</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226030000 +0800" stop="20261226040000 +0800">
-    <title lang="zh">LimitlessS(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226040000 +0800" stop="20261226043000 +0800">
-    <title lang="zh">AsiaTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226043000 +0800" stop="20261226050000 +0800">
-    <title lang="zh">OnTheRedDot</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226050000 +0800" stop="20261226060000 +0800">
-    <title lang="zh">SingaporeHour</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226060000 +0800" stop="20261226063000 +0800">
-    <title lang="zh">SingaporeTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226063000 +0800" stop="20261226070000 +0800">
-    <title lang="zh">SourSaltyAlive</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226070000 +0800" stop="20261226073000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226073000 +0800" stop="20261226080000 +0800">
-    <title lang="zh">OnTheRedDot</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226080000 +0800" stop="20261226083000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226083000 +0800" stop="20261226090000 +0800">
-    <title lang="zh">TalkingPoint</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226090000 +0800" stop="20261226093000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226093000 +0800" stop="20261226100000 +0800">
-    <title lang="zh">TheNewLocalsS(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226100000 +0800" stop="20261226100200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226100200 +0800" stop="20261226110000 +0800">
-    <title lang="zh">SingaporeHour</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226110000 +0800" stop="20261226113000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226113000 +0800" stop="20261226120000 +0800">
-    <title lang="zh">OnTheRedDot</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226120000 +0800" stop="20261226123000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226123000 +0800" stop="20261226130000 +0800">
-    <title lang="zh">SourSaltyAlive</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226130000 +0800" stop="20261226130200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226130200 +0800" stop="20261226140000 +0800">
-    <title lang="zh">KingdomsoftheSea</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226140000 +0800" stop="20261226143000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226143000 +0800" stop="20261226150000 +0800">
-    <title lang="zh">CNACorrespondent</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226150000 +0800" stop="20261226153000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226153000 +0800" stop="20261226160000 +0800">
-    <title lang="zh">TheNewLocalsS(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226160000 +0800" stop="20261226160200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226160200 +0800" stop="20261226170000 +0800">
-    <title lang="zh">MeetMeThere</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226170000 +0800" stop="20261226173000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226173000 +0800" stop="20261226180000 +0800">
-    <title lang="zh">TalkingPoint</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226180000 +0800" stop="20261226183000 +0800">
-    <title lang="zh">AsiaNow</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226183000 +0800" stop="20261226190000 +0800">
-    <title lang="zh">OnTheRedDot</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226190000 +0800" stop="20261226190200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226190200 +0800" stop="20261226200000 +0800">
-    <title lang="zh">JapanHour</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226200000 +0800" stop="20261226203000 +0800">
-    <title lang="zh">AsiaTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226203000 +0800" stop="20261226210000 +0800">
-    <title lang="zh">TheNewLocalsS(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226210000 +0800" stop="20261226210200 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226210200 +0800" stop="20261226220000 +0800">
-    <title lang="zh">LimitlessS(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226220000 +0800" stop="20261226223000 +0800">
-    <title lang="zh">SingaporeTonight</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226223000 +0800" stop="20261226230000 +0800">
-    <title lang="zh">OnTheRedDot</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226230000 +0800" stop="20261226230300 +0800">
-    <title lang="zh">HeadlineNews</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="亚洲新闻" start="20261226230300 +0800" stop="20261226235900 +0800">
-    <title lang="zh">InsideTheGreatATMHeist</title>
-    <desc lang="zh"></desc>
-  </programme>
   <programme channel="千禧经典台" start="20261225000000 +0800" stop="20261225004500 +0800">
     <title lang="zh">精彩呈现</title>
     <desc lang="zh"></desc>
@@ -57210,6 +56862,354 @@
   </programme>
   <programme channel="HBO温馨家庭" start="20261226235000 +0800" stop="20261226235900 +0800">
     <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225000000 +0800" stop="20261225000300 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225000300 +0800" stop="20261225010000 +0800">
+    <title lang="zh">EastAsiaTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225010000 +0800" stop="20261225020000 +0800">
+    <title lang="zh">LimitlessS(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225020000 +0800" stop="20261225030000 +0800">
+    <title lang="zh">SingaporeTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225030000 +0800" stop="20261225040000 +0800">
+    <title lang="zh">VillageSuperLeague</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225040000 +0800" stop="20261225050000 +0800">
+    <title lang="zh">AsiaTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225050000 +0800" stop="20261225060000 +0800">
+    <title lang="zh">Insight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225060000 +0800" stop="20261225070000 +0800">
+    <title lang="zh">SingaporeTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225070000 +0800" stop="20261225073000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225073000 +0800" stop="20261225080000 +0800">
+    <title lang="zh">TheNewLocalsS(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225080000 +0800" stop="20261225083000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225083000 +0800" stop="20261225090000 +0800">
+    <title lang="zh">OnTheRedDot</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225090000 +0800" stop="20261225093000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225093000 +0800" stop="20261225100000 +0800">
+    <title lang="zh">CNACorrespondent</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225100000 +0800" stop="20261225100200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225100200 +0800" stop="20261225110000 +0800">
+    <title lang="zh">MeetMeThere</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225110000 +0800" stop="20261225113000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225113000 +0800" stop="20261225120000 +0800">
+    <title lang="zh">TalkingPoint</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225120000 +0800" stop="20261225123000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225123000 +0800" stop="20261225130000 +0800">
+    <title lang="zh">TheNewLocalsS(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225130000 +0800" stop="20261225130200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225130200 +0800" stop="20261225140000 +0800">
+    <title lang="zh">KingdomsoftheSea</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225140000 +0800" stop="20261225143000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225143000 +0800" stop="20261225150000 +0800">
+    <title lang="zh">OnTheRedDot</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225150000 +0800" stop="20261225153000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225153000 +0800" stop="20261225160000 +0800">
+    <title lang="zh">SourSaltyAlive</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225160000 +0800" stop="20261225160200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225160200 +0800" stop="20261225170000 +0800">
+    <title lang="zh">MeetMeThere</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225170000 +0800" stop="20261225173000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225173000 +0800" stop="20261225180000 +0800">
+    <title lang="zh">CNACorrespondent</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225180000 +0800" stop="20261225183000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225183000 +0800" stop="20261225190000 +0800">
+    <title lang="zh">TheNewLocalsS(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225190000 +0800" stop="20261225190200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225190200 +0800" stop="20261225200000 +0800">
+    <title lang="zh">InsideTheGreatATMHeist</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225200000 +0800" stop="20261225203000 +0800">
+    <title lang="zh">AsiaTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225203000 +0800" stop="20261225210000 +0800">
+    <title lang="zh">OnTheRedDot</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225210000 +0800" stop="20261225210200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225210200 +0800" stop="20261225220000 +0800">
+    <title lang="zh">JapanHour</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225220000 +0800" stop="20261225223000 +0800">
+    <title lang="zh">SingaporeTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225223000 +0800" stop="20261225230000 +0800">
+    <title lang="zh">CNACorrespondent</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225230000 +0800" stop="20261225230300 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261225230300 +0800" stop="20261225235900 +0800">
+    <title lang="zh">SingaporeHour</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226000000 +0800" stop="20261226000300 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226000300 +0800" stop="20261226010000 +0800">
+    <title lang="zh">MeetMeThere</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226010000 +0800" stop="20261226020000 +0800">
+    <title lang="zh">KingdomsoftheSea</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226020000 +0800" stop="20261226023000 +0800">
+    <title lang="zh">SingaporeTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226023000 +0800" stop="20261226030000 +0800">
+    <title lang="zh">TalkingPoint</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226030000 +0800" stop="20261226040000 +0800">
+    <title lang="zh">LimitlessS(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226040000 +0800" stop="20261226043000 +0800">
+    <title lang="zh">AsiaTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226043000 +0800" stop="20261226050000 +0800">
+    <title lang="zh">OnTheRedDot</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226050000 +0800" stop="20261226060000 +0800">
+    <title lang="zh">SingaporeHour</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226060000 +0800" stop="20261226063000 +0800">
+    <title lang="zh">SingaporeTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226063000 +0800" stop="20261226070000 +0800">
+    <title lang="zh">SourSaltyAlive</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226070000 +0800" stop="20261226073000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226073000 +0800" stop="20261226080000 +0800">
+    <title lang="zh">OnTheRedDot</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226080000 +0800" stop="20261226083000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226083000 +0800" stop="20261226090000 +0800">
+    <title lang="zh">TalkingPoint</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226090000 +0800" stop="20261226093000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226093000 +0800" stop="20261226100000 +0800">
+    <title lang="zh">TheNewLocalsS(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226100000 +0800" stop="20261226100200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226100200 +0800" stop="20261226110000 +0800">
+    <title lang="zh">SingaporeHour</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226110000 +0800" stop="20261226113000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226113000 +0800" stop="20261226120000 +0800">
+    <title lang="zh">OnTheRedDot</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226120000 +0800" stop="20261226123000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226123000 +0800" stop="20261226130000 +0800">
+    <title lang="zh">SourSaltyAlive</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226130000 +0800" stop="20261226130200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226130200 +0800" stop="20261226140000 +0800">
+    <title lang="zh">KingdomsoftheSea</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226140000 +0800" stop="20261226143000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226143000 +0800" stop="20261226150000 +0800">
+    <title lang="zh">CNACorrespondent</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226150000 +0800" stop="20261226153000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226153000 +0800" stop="20261226160000 +0800">
+    <title lang="zh">TheNewLocalsS(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226160000 +0800" stop="20261226160200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226160200 +0800" stop="20261226170000 +0800">
+    <title lang="zh">MeetMeThere</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226170000 +0800" stop="20261226173000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226173000 +0800" stop="20261226180000 +0800">
+    <title lang="zh">TalkingPoint</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226180000 +0800" stop="20261226183000 +0800">
+    <title lang="zh">AsiaNow</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226183000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">OnTheRedDot</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226190000 +0800" stop="20261226190200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226190200 +0800" stop="20261226200000 +0800">
+    <title lang="zh">JapanHour</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226200000 +0800" stop="20261226203000 +0800">
+    <title lang="zh">AsiaTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226203000 +0800" stop="20261226210000 +0800">
+    <title lang="zh">TheNewLocalsS(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226210000 +0800" stop="20261226210200 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226210200 +0800" stop="20261226220000 +0800">
+    <title lang="zh">LimitlessS(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226220000 +0800" stop="20261226223000 +0800">
+    <title lang="zh">SingaporeTonight</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226223000 +0800" stop="20261226230000 +0800">
+    <title lang="zh">OnTheRedDot</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226230000 +0800" stop="20261226230300 +0800">
+    <title lang="zh">HeadlineNews</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="亚洲新闻" start="20261226230300 +0800" stop="20261226235900 +0800">
+    <title lang="zh">InsideTheGreatATMHeist</title>
     <desc lang="zh"></desc>
   </programme>
   <programme channel="CCTV娱乐" start="20261225000000 +0800" stop="20261225004400 +0800">
