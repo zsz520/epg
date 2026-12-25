@@ -2046,26 +2046,17 @@
   <channel id="岳阳文旅都市">
     <display-name lang="zh">岳阳文旅都市</display-name>
   </channel>
-  <channel id="永州新闻综合高清">
-    <display-name lang="zh">永州新闻综合高清</display-name>
-  </channel>
-  <channel id="永州经济生活高清">
-    <display-name lang="zh">永州经济生活高清</display-name>
-  </channel>
-  <channel id="湘潭新闻综合高清">
-    <display-name lang="zh">湘潭新闻综合高清</display-name>
-  </channel>
-  <channel id="怀化新闻综合高清">
-    <display-name lang="zh">怀化新闻综合高清</display-name>
-  </channel>
   <channel id="张家界新闻综合高清">
     <display-name lang="zh">张家界新闻综合高清</display-name>
+  </channel>
+  <channel id="郴州综合高清">
+    <display-name lang="zh">郴州综合高清</display-name>
   </channel>
   <channel id="郴州文旅高清">
     <display-name lang="zh">郴州文旅高清</display-name>
   </channel>
-  <channel id="郴州综合高清">
-    <display-name lang="zh">郴州综合高清</display-name>
+  <channel id="湘潭新闻综合高清">
+    <display-name lang="zh">湘潭新闻综合高清</display-name>
   </channel>
   <channel id="衡阳新闻综合高清">
     <display-name lang="zh">衡阳新闻综合高清</display-name>
@@ -2073,14 +2064,17 @@
   <channel id="衡阳文旅法治高清">
     <display-name lang="zh">衡阳文旅法治高清</display-name>
   </channel>
-  <channel id="湘西新闻综合高清">
-    <display-name lang="zh">湘西新闻综合高清</display-name>
-  </channel>
-  <channel id="湘西文化旅游高清">
-    <display-name lang="zh">湘西文化旅游高清</display-name>
+  <channel id="永州经济生活高清">
+    <display-name lang="zh">永州经济生活高清</display-name>
   </channel>
   <channel id="株洲新闻综合高清">
     <display-name lang="zh">株洲新闻综合高清</display-name>
+  </channel>
+  <channel id="怀化新闻综合高清">
+    <display-name lang="zh">怀化新闻综合高清</display-name>
+  </channel>
+  <channel id="株洲新闻综合">
+    <display-name lang="zh">株洲新闻综合</display-name>
   </channel>
   <channel id="甘肃公共应急">
     <display-name lang="zh">甘肃公共应急</display-name>
@@ -167228,202 +167222,6 @@
     <title lang="zh">经开区新闻</title>
     <desc lang="zh"></desc>
   </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225000000 +0800" stop="20261225002200 +0800">
-    <title lang="zh">健康湘潭</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225002200 +0800" stop="20261225003600 +0800">
-    <title lang="zh">无辣不欢</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225003600 +0800" stop="20261225023600 +0800">
-    <title lang="zh">夜曲</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225023600 +0800" stop="20261225043600 +0800">
-    <title lang="zh">夜曲</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225043600 +0800" stop="20261225063600 +0800">
-    <title lang="zh">夜曲</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225063600 +0800" stop="20261225070000 +0800">
-    <title lang="zh">夜曲</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225070000 +0800" stop="20261225070100 +0800">
-    <title lang="zh">中华人民共和国国歌</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225070100 +0800" stop="20261225072600 +0800">
-    <title lang="zh">湘潭新闻</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225072600 +0800" stop="20261225081900 +0800">
-    <title lang="zh">中国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225081900 +0800" stop="20261225090800 +0800">
-    <title lang="zh">烽火抗大(10)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225090800 +0800" stop="20261225100000 +0800">
-    <title lang="zh">烽火抗大(11)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225100000 +0800" stop="20261225105500 +0800">
-    <title lang="zh">烽火抗大(12)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225105500 +0800" stop="20261225114300 +0800">
-    <title lang="zh">谢谢你来了</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225114300 +0800" stop="20261225114500 +0800">
-    <title lang="zh">禁毒展播</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225114500 +0800" stop="20261225120000 +0800">
-    <title lang="zh">大美中国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225120000 +0800" stop="20261225124500 +0800">
-    <title lang="zh">湘潭新闻</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225124500 +0800" stop="20261225131000 +0800">
-    <title lang="zh">健康湘潭</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225131000 +0800" stop="20261225135000 +0800">
-    <title lang="zh">代号九耳犬(29)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225135000 +0800" stop="20261225143600 +0800">
-    <title lang="zh">代号九耳犬(30)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225143600 +0800" stop="20261225152600 +0800">
-    <title lang="zh">一路朝阳(1)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225152600 +0800" stop="20261225161700 +0800">
-    <title lang="zh">一路朝阳(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225161700 +0800" stop="20261225170100 +0800">
-    <title lang="zh">一路朝阳(3)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225170100 +0800" stop="20261225171000 +0800">
-    <title lang="zh">中国官箴</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225171000 +0800" stop="20261225175100 +0800">
-    <title lang="zh">传奇</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225175100 +0800" stop="20261225182000 +0800">
-    <title lang="zh">奇趣大自然</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="湘潭新闻综合高清" start="20261225182000 +0800" stop="20261225202000 +0800">
-    <title lang="zh">动画片</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225000000 +0800" stop="20261225002200 +0800">
-    <title lang="zh">剧场</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225002200 +0800" stop="20261225004800 +0800">
-    <title lang="zh">怀化新闻联播</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225004800 +0800" stop="20261225024800 +0800">
-    <title lang="zh">停机检修</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225024800 +0800" stop="20261225044800 +0800">
-    <title lang="zh">停机检修</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225044800 +0800" stop="20261225064800 +0800">
-    <title lang="zh">停机检修</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225064800 +0800" stop="20261225070100 +0800">
-    <title lang="zh">停机检修</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225070100 +0800" stop="20261225072700 +0800">
-    <title lang="zh">怀化新闻联播</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225072700 +0800" stop="20261225075200 +0800">
-    <title lang="zh">怀化晚间</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225075200 +0800" stop="20261225084400 +0800">
-    <title lang="zh">小夫妻(36)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225084400 +0800" stop="20261225093200 +0800">
-    <title lang="zh">月是故乡明(1)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225093200 +0800" stop="20261225102500 +0800">
-    <title lang="zh">特战行动(33)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225102500 +0800" stop="20261225111800 +0800">
-    <title lang="zh">特战行动(34)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225111800 +0800" stop="20261225120000 +0800">
-    <title lang="zh">非尝不可</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225120000 +0800" stop="20261225122600 +0800">
-    <title lang="zh">怀化新闻联播</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225122600 +0800" stop="20261225125000 +0800">
-    <title lang="zh">怀化晚间</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225125000 +0800" stop="20261225134000 +0800">
-    <title lang="zh">我和妈妈的长征(21)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225134000 +0800" stop="20261225143100 +0800">
-    <title lang="zh">我和妈妈的长征(22)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225143100 +0800" stop="20261225152200 +0800">
-    <title lang="zh">我和妈妈的长征(23)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225152200 +0800" stop="20261225161200 +0800">
-    <title lang="zh">我和妈妈的长征(24)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225161200 +0800" stop="20261225170300 +0800">
-    <title lang="zh">我和妈妈的长征(25)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225170300 +0800" stop="20261225175400 +0800">
-    <title lang="zh">我和妈妈的长征(26)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225175400 +0800" stop="20261225184500 +0800">
-    <title lang="zh">我和妈妈的长征(27)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="怀化新闻综合高清" start="20261225184500 +0800" stop="20261225190000 +0800">
-    <title lang="zh">一粒种子改变世界</title>
-    <desc lang="zh"></desc>
-  </programme>
   <programme channel="张家界新闻综合高清" start="20261225000000 +0800" stop="20261225020000 +0800">
     <title lang="zh">张家界新闻联播</title>
     <desc lang="zh"></desc>
@@ -167546,6 +167344,110 @@
   </programme>
   <programme channel="郴州综合高清" start="20261225182500 +0800" stop="20261225183000 +0800">
     <title lang="zh">林邑飞歌</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225000000 +0800" stop="20261225002200 +0800">
+    <title lang="zh">健康湘潭</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225002200 +0800" stop="20261225003600 +0800">
+    <title lang="zh">无辣不欢</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225003600 +0800" stop="20261225023600 +0800">
+    <title lang="zh">夜曲</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225023600 +0800" stop="20261225043600 +0800">
+    <title lang="zh">夜曲</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225043600 +0800" stop="20261225063600 +0800">
+    <title lang="zh">夜曲</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225063600 +0800" stop="20261225070000 +0800">
+    <title lang="zh">夜曲</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225070000 +0800" stop="20261225070100 +0800">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225070100 +0800" stop="20261225072600 +0800">
+    <title lang="zh">湘潭新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225072600 +0800" stop="20261225081900 +0800">
+    <title lang="zh">中国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225081900 +0800" stop="20261225090800 +0800">
+    <title lang="zh">烽火抗大(10)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225090800 +0800" stop="20261225100000 +0800">
+    <title lang="zh">烽火抗大(11)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225100000 +0800" stop="20261225105500 +0800">
+    <title lang="zh">烽火抗大(12)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225105500 +0800" stop="20261225114300 +0800">
+    <title lang="zh">谢谢你来了</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225114300 +0800" stop="20261225114500 +0800">
+    <title lang="zh">禁毒展播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225114500 +0800" stop="20261225120000 +0800">
+    <title lang="zh">大美中国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225120000 +0800" stop="20261225124500 +0800">
+    <title lang="zh">湘潭新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225124500 +0800" stop="20261225131000 +0800">
+    <title lang="zh">健康湘潭</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225131000 +0800" stop="20261225135000 +0800">
+    <title lang="zh">代号九耳犬(29)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225135000 +0800" stop="20261225143600 +0800">
+    <title lang="zh">代号九耳犬(30)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225143600 +0800" stop="20261225152600 +0800">
+    <title lang="zh">一路朝阳(1)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225152600 +0800" stop="20261225161700 +0800">
+    <title lang="zh">一路朝阳(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225161700 +0800" stop="20261225170100 +0800">
+    <title lang="zh">一路朝阳(3)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225170100 +0800" stop="20261225171000 +0800">
+    <title lang="zh">中国官箴</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225171000 +0800" stop="20261225175100 +0800">
+    <title lang="zh">传奇</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225175100 +0800" stop="20261225182000 +0800">
+    <title lang="zh">奇趣大自然</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="湘潭新闻综合高清" start="20261225182000 +0800" stop="20261225202000 +0800">
+    <title lang="zh">动画片</title>
     <desc lang="zh"></desc>
   </programme>
   <programme channel="衡阳新闻综合高清" start="20261225000000 +0800" stop="20261225005000 +0800">
@@ -167714,6 +167616,98 @@
   </programme>
   <programme channel="株洲新闻综合高清" start="20261225184000 +0800" stop="20261225190000 +0800">
     <title lang="zh">24小时</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225000000 +0800" stop="20261225002200 +0800">
+    <title lang="zh">剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225002200 +0800" stop="20261225004800 +0800">
+    <title lang="zh">怀化新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225004800 +0800" stop="20261225024800 +0800">
+    <title lang="zh">停机检修</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225024800 +0800" stop="20261225044800 +0800">
+    <title lang="zh">停机检修</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225044800 +0800" stop="20261225064800 +0800">
+    <title lang="zh">停机检修</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225064800 +0800" stop="20261225070100 +0800">
+    <title lang="zh">停机检修</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225070100 +0800" stop="20261225072700 +0800">
+    <title lang="zh">怀化新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225072700 +0800" stop="20261225075200 +0800">
+    <title lang="zh">怀化晚间</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225075200 +0800" stop="20261225084400 +0800">
+    <title lang="zh">小夫妻(36)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225084400 +0800" stop="20261225093200 +0800">
+    <title lang="zh">月是故乡明(1)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225093200 +0800" stop="20261225102500 +0800">
+    <title lang="zh">特战行动(33)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225102500 +0800" stop="20261225111800 +0800">
+    <title lang="zh">特战行动(34)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225111800 +0800" stop="20261225120000 +0800">
+    <title lang="zh">非尝不可</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225120000 +0800" stop="20261225122600 +0800">
+    <title lang="zh">怀化新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225122600 +0800" stop="20261225125000 +0800">
+    <title lang="zh">怀化晚间</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225125000 +0800" stop="20261225134000 +0800">
+    <title lang="zh">我和妈妈的长征(21)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225134000 +0800" stop="20261225143100 +0800">
+    <title lang="zh">我和妈妈的长征(22)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225143100 +0800" stop="20261225152200 +0800">
+    <title lang="zh">我和妈妈的长征(23)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225152200 +0800" stop="20261225161200 +0800">
+    <title lang="zh">我和妈妈的长征(24)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225161200 +0800" stop="20261225170300 +0800">
+    <title lang="zh">我和妈妈的长征(25)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225170300 +0800" stop="20261225175400 +0800">
+    <title lang="zh">我和妈妈的长征(26)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225175400 +0800" stop="20261225184500 +0800">
+    <title lang="zh">我和妈妈的长征(27)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="怀化新闻综合高清" start="20261225184500 +0800" stop="20261225190000 +0800">
+    <title lang="zh">一粒种子改变世界</title>
     <desc lang="zh"></desc>
   </programme>
   <programme channel="甘肃公共应急" start="20261225000000 +0800" stop="20261225002800 +0800">
