@@ -426,21 +426,6 @@
   <channel id="华语剧台">
     <display-name lang="zh">华语剧台</display-name>
   </channel>
-  <channel id="天映CM+">
-    <display-name lang="zh">天映CM+</display-name>
-  </channel>
-  <channel id="天映印度尼西亚">
-    <display-name lang="zh">天映印度尼西亚</display-name>
-  </channel>
-  <channel id="天映新加坡">
-    <display-name lang="zh">天映新加坡</display-name>
-  </channel>
-  <channel id="天映经典">
-    <display-name lang="zh">天映经典</display-name>
-  </channel>
-  <channel id="天映马来西亚">
-    <display-name lang="zh">天映马来西亚</display-name>
-  </channel>
   <channel id="无线新闻">
     <display-name lang="zh">无线新闻</display-name>
   </channel>
@@ -536,6 +521,21 @@
   </channel>
   <channel id="亚洲新闻">
     <display-name lang="zh">亚洲新闻</display-name>
+  </channel>
+  <channel id="天映CM+">
+    <display-name lang="zh">天映CM+</display-name>
+  </channel>
+  <channel id="天映印度尼西亚">
+    <display-name lang="zh">天映印度尼西亚</display-name>
+  </channel>
+  <channel id="天映新加坡">
+    <display-name lang="zh">天映新加坡</display-name>
+  </channel>
+  <channel id="天映经典">
+    <display-name lang="zh">天映经典</display-name>
+  </channel>
+  <channel id="天映马来西亚">
+    <display-name lang="zh">天映马来西亚</display-name>
   </channel>
   <channel id="CCTV娱乐">
     <display-name lang="zh">CCTV娱乐</display-name>
@@ -50002,586 +50002,6 @@
     <title lang="zh">保护我方城主大人(24)</title>
     <desc lang="zh"></desc>
   </programme>
-  <programme channel="天映CM+" start="20261225000000 +0800" stop="20261225002500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225002500 +0800" stop="20261225020500 +0800">
-    <title lang="zh">催眠裁决</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225020500 +0800" stop="20261225041500 +0800">
-    <title lang="zh">热辣滚烫</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225041500 +0800" stop="20261225055500 +0800">
-    <title lang="zh">S风暴</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225055500 +0800" stop="20261225074000 +0800">
-    <title lang="zh">暗色天堂</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225074000 +0800" stop="20261225092500 +0800">
-    <title lang="zh">72家租客</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225092500 +0800" stop="20261225111000 +0800">
-    <title lang="zh">搜救</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225111000 +0800" stop="20261225132000 +0800">
-    <title lang="zh">龙马精神</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225132000 +0800" stop="20261225153000 +0800">
-    <title lang="zh">破地狱</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225153000 +0800" stop="20261225171500 +0800">
-    <title lang="zh">家有囍事2009</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225171500 +0800" stop="20261225192500 +0800">
-    <title lang="zh">悟空传</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225192500 +0800" stop="20261225210000 +0800">
-    <title lang="zh">我们的十八岁</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225210000 +0800" stop="20261225231000 +0800">
-    <title lang="zh">不日成婚(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261225231000 +0800" stop="20261225235900 +0800">
-    <title lang="zh">戴假发的人</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226000000 +0800" stop="20261226011500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226011500 +0800" stop="20261226033500 +0800">
-    <title lang="zh">焚城</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226033500 +0800" stop="20261226052000 +0800">
-    <title lang="zh">望月</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226052000 +0800" stop="20261226065500 +0800">
-    <title lang="zh">生死危机</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226065500 +0800" stop="20261226091000 +0800">
-    <title lang="zh">看我今天怎么说</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226091000 +0800" stop="20261226110500 +0800">
-    <title lang="zh">被消失的凶案</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226110500 +0800" stop="20261226132000 +0800">
-    <title lang="zh">猎金游戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226132000 +0800" stop="20261226151000 +0800">
-    <title lang="zh">流氓驱魔师</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226151000 +0800" stop="20261226170500 +0800">
-    <title lang="zh">火拼</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226170500 +0800" stop="20261226185000 +0800">
-    <title lang="zh">命中注定那头鹅</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226185000 +0800" stop="20261226210000 +0800">
-    <title lang="zh">破风</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226210000 +0800" stop="20261226223500 +0800">
-    <title lang="zh">金童</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映CM+" start="20261226223500 +0800" stop="20261226235900 +0800">
-    <title lang="zh">出走的决心</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225000000 +0800" stop="20261225011500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225011500 +0800" stop="20261225025500 +0800">
-    <title lang="zh">情圣</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225025500 +0800" stop="20261225044000 +0800">
-    <title lang="zh">白蛇传说</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225044000 +0800" stop="20261225061500 +0800">
-    <title lang="zh">望夫成龙</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225061500 +0800" stop="20261225080500 +0800">
-    <title lang="zh">魔警</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225080500 +0800" stop="20261225094000 +0800">
-    <title lang="zh">男与女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225094000 +0800" stop="20261225114000 +0800">
-    <title lang="zh">无间道III终极无间</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225114000 +0800" stop="20261225131500 +0800">
-    <title lang="zh">天官赐福</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225131500 +0800" stop="20261225150000 +0800">
-    <title lang="zh">拳击小子</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225150000 +0800" stop="20261225163000 +0800">
-    <title lang="zh">济公</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225163000 +0800" stop="20261225181500 +0800">
-    <title lang="zh">寒战</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225181500 +0800" stop="20261225200000 +0800">
-    <title lang="zh">西游记大结局之仙履奇缘</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225200000 +0800" stop="20261225213500 +0800">
-    <title lang="zh">打雀英雄传</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225213500 +0800" stop="20261225232000 +0800">
-    <title lang="zh">赌侠</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261225232000 +0800" stop="20261225235900 +0800">
-    <title lang="zh">青木劫</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226000000 +0800" stop="20261226005000 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226005000 +0800" stop="20261226023000 +0800">
-    <title lang="zh">非法移民</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226023000 +0800" stop="20261226035500 +0800">
-    <title lang="zh">女特警之暗战</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226035500 +0800" stop="20261226052500 +0800">
-    <title lang="zh">再见七日情</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226052500 +0800" stop="20261226070000 +0800">
-    <title lang="zh">我的野蛮同学</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226070000 +0800" stop="20261226082500 +0800">
-    <title lang="zh">见怪</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226082500 +0800" stop="20261226102500 +0800">
-    <title lang="zh">新宿事件</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226102500 +0800" stop="20261226120500 +0800">
-    <title lang="zh">审死官</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226120500 +0800" stop="20261226132500 +0800">
-    <title lang="zh">火云邪神之修罗面具</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226132500 +0800" stop="20261226152500 +0800">
-    <title lang="zh">游龙戏凤</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226152500 +0800" stop="20261226170000 +0800">
-    <title lang="zh">马永贞</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226170000 +0800" stop="20261226183500 +0800">
-    <title lang="zh">靓女差馆</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226183500 +0800" stop="20261226200000 +0800">
-    <title lang="zh">无味神探</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226200000 +0800" stop="20261226214500 +0800">
-    <title lang="zh">风雨同路</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226214500 +0800" stop="20261226232500 +0800">
-    <title lang="zh">破坏之王</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映印度尼西亚" start="20261226232500 +0800" stop="20261226235900 +0800">
-    <title lang="zh">宝贝计划</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225000000 +0800" stop="20261225001500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225001500 +0800" stop="20261225021500 +0800">
-    <title lang="zh">大上海</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225021500 +0800" stop="20261225035500 +0800">
-    <title lang="zh">情圣</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225035500 +0800" stop="20261225054000 +0800">
-    <title lang="zh">白蛇传说</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225054000 +0800" stop="20261225071500 +0800">
-    <title lang="zh">望夫成龙</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225071500 +0800" stop="20261225090500 +0800">
-    <title lang="zh">魔警</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225090500 +0800" stop="20261225104000 +0800">
-    <title lang="zh">男与女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225104000 +0800" stop="20261225124000 +0800">
-    <title lang="zh">无间道III终极无间</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225124000 +0800" stop="20261225141500 +0800">
-    <title lang="zh">天官赐福</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225141500 +0800" stop="20261225160000 +0800">
-    <title lang="zh">拳击小子</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225160000 +0800" stop="20261225173000 +0800">
-    <title lang="zh">济公</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225173000 +0800" stop="20261225191500 +0800">
-    <title lang="zh">寒战</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225191500 +0800" stop="20261225210000 +0800">
-    <title lang="zh">西游记大结局之仙履奇缘</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225210000 +0800" stop="20261225223500 +0800">
-    <title lang="zh">打雀英雄传</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261225223500 +0800" stop="20261225235900 +0800">
-    <title lang="zh">赌侠</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226000000 +0800" stop="20261226002000 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226002000 +0800" stop="20261226015000 +0800">
-    <title lang="zh">青木劫</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226015000 +0800" stop="20261226033000 +0800">
-    <title lang="zh">非法移民</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226033000 +0800" stop="20261226045500 +0800">
-    <title lang="zh">女特警之暗战</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226045500 +0800" stop="20261226062500 +0800">
-    <title lang="zh">再见七日情</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226062500 +0800" stop="20261226080000 +0800">
-    <title lang="zh">我的野蛮同学</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226080000 +0800" stop="20261226092500 +0800">
-    <title lang="zh">见怪</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226092500 +0800" stop="20261226112500 +0800">
-    <title lang="zh">新宿事件</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226112500 +0800" stop="20261226130500 +0800">
-    <title lang="zh">审死官</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226130500 +0800" stop="20261226142500 +0800">
-    <title lang="zh">火云邪神之修罗面具</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226142500 +0800" stop="20261226162500 +0800">
-    <title lang="zh">游龙戏凤</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226162500 +0800" stop="20261226180000 +0800">
-    <title lang="zh">马永贞</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226180000 +0800" stop="20261226193500 +0800">
-    <title lang="zh">靓女差馆</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226193500 +0800" stop="20261226210000 +0800">
-    <title lang="zh">无味神探</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226210000 +0800" stop="20261226224500 +0800">
-    <title lang="zh">风雨同路</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映新加坡" start="20261226224500 +0800" stop="20261226235900 +0800">
-    <title lang="zh">破坏之王</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225000000 +0800" stop="20261225004000 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225004000 +0800" stop="20261225024500 +0800">
-    <title lang="zh">小云雀</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225024500 +0800" stop="20261225045000 +0800">
-    <title lang="zh">刺马</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225045000 +0800" stop="20261225062500 +0800">
-    <title lang="zh">三闯少林</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225062500 +0800" stop="20261225080000 +0800">
-    <title lang="zh">第三类打斗</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225080000 +0800" stop="20261225094500 +0800">
-    <title lang="zh">宋宫秘史</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225094500 +0800" stop="20261225113500 +0800">
-    <title lang="zh">南少林与北少林</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225113500 +0800" stop="20261225133000 +0800">
-    <title lang="zh">菁</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225133000 +0800" stop="20261225152500 +0800">
-    <title lang="zh">神刀</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225152500 +0800" stop="20261225172500 +0800">
-    <title lang="zh">何日君再来</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225172500 +0800" stop="20261225191000 +0800">
-    <title lang="zh">血符门</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225191000 +0800" stop="20261225210000 +0800">
-    <title lang="zh">寒烟翠</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225210000 +0800" stop="20261225224000 +0800">
-    <title lang="zh">南北少林</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261225224000 +0800" stop="20261225235900 +0800">
-    <title lang="zh">江山美人</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226000000 +0800" stop="20261226002500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226002500 +0800" stop="20261226015500 +0800">
-    <title lang="zh">爱奴</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226015500 +0800" stop="20261226033500 +0800">
-    <title lang="zh">遗产五亿圆</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226033500 +0800" stop="20261226053500 +0800">
-    <title lang="zh">武则天</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226053500 +0800" stop="20261226072000 +0800">
-    <title lang="zh">江湖汉子</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226072000 +0800" stop="20261226090000 +0800">
-    <title lang="zh">大杀手</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226090000 +0800" stop="20261226104500 +0800">
-    <title lang="zh">香港(73)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226104500 +0800" stop="20261226121500 +0800">
-    <title lang="zh">血洒天牢</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226121500 +0800" stop="20261226134500 +0800">
-    <title lang="zh">军阀趣史</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226134500 +0800" stop="20261226152500 +0800">
-    <title lang="zh">双镯</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226152500 +0800" stop="20261226171500 +0800">
-    <title lang="zh">倚天屠龙记</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226171500 +0800" stop="20261226190000 +0800">
-    <title lang="zh">流星蝴蝶剑</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226190000 +0800" stop="20261226210000 +0800">
-    <title lang="zh">万古流芳</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226210000 +0800" stop="20261226224000 +0800">
-    <title lang="zh">我们恋爱去了</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映经典" start="20261226224000 +0800" stop="20261226235900 +0800">
-    <title lang="zh">少林英雄榜</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225000000 +0800" stop="20261225010000 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225010000 +0800" stop="20261225023500 +0800">
-    <title lang="zh">香港兰桂坊</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225023500 +0800" stop="20261225043500 +0800">
-    <title lang="zh">游龙戏凤</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225043500 +0800" stop="20261225062500 +0800">
-    <title lang="zh">猎狐行动</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225062500 +0800" stop="20261225083000 +0800">
-    <title lang="zh">我谈的那场恋爱</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225083000 +0800" stop="20261225110000 +0800">
-    <title lang="zh">第二十条</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225110000 +0800" stop="20261225130500 +0800">
-    <title lang="zh">窄路微尘</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225130500 +0800" stop="20261225151000 +0800">
-    <title lang="zh">海关战线</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225151000 +0800" stop="20261225170500 +0800">
-    <title lang="zh">家有囍事</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225170500 +0800" stop="20261225191500 +0800">
-    <title lang="zh">过家家</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225191500 +0800" stop="20261225210000 +0800">
-    <title lang="zh">不是你不爱你</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225210000 +0800" stop="20261225224500 +0800">
-    <title lang="zh">棋拳风暴</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261225224500 +0800" stop="20261225235900 +0800">
-    <title lang="zh">超神经械劫案下</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226000000 +0800" stop="20261226004000 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226004000 +0800" stop="20261226025500 +0800">
-    <title lang="zh">蛟龙行动</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226025500 +0800" stop="20261226044000 +0800">
-    <title lang="zh">给我一天</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226044000 +0800" stop="20261226063000 +0800">
-    <title lang="zh">小晓</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226063000 +0800" stop="20261226081500 +0800">
-    <title lang="zh">深宵闪避球</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226081500 +0800" stop="20261226095500 +0800">
-    <title lang="zh">百年好合</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226095500 +0800" stop="20261226121000 +0800">
-    <title lang="zh">扫毒3人在天涯</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226121000 +0800" stop="20261226135000 +0800">
-    <title lang="zh">红豆</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226135000 +0800" stop="20261226154000 +0800">
-    <title lang="zh">熊猫计划</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226154000 +0800" stop="20261226172000 +0800">
-    <title lang="zh">我们的十八岁</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226172000 +0800" stop="20261226191000 +0800">
-    <title lang="zh">临时劫案</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226191000 +0800" stop="20261226210000 +0800">
-    <title lang="zh">命中注定那头鹅</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226210000 +0800" stop="20261226224000 +0800">
-    <title lang="zh">金童</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="天映马来西亚" start="20261226224000 +0800" stop="20261226235900 +0800">
-    <title lang="zh">全员嫌疑人</title>
-    <desc lang="zh"></desc>
-  </programme>
   <programme channel="无线新闻" start="20261225000000 +0800" stop="20261225060000 +0800">
     <title lang="zh">精彩呈现</title>
     <desc lang="zh"></desc>
@@ -57210,6 +56630,586 @@
   </programme>
   <programme channel="亚洲新闻" start="20261226230300 +0800" stop="20261226235900 +0800">
     <title lang="zh">InsideTheGreatATMHeist</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225000000 +0800" stop="20261225002500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225002500 +0800" stop="20261225020500 +0800">
+    <title lang="zh">催眠裁决</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225020500 +0800" stop="20261225041500 +0800">
+    <title lang="zh">热辣滚烫</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225041500 +0800" stop="20261225055500 +0800">
+    <title lang="zh">S风暴</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225055500 +0800" stop="20261225074000 +0800">
+    <title lang="zh">暗色天堂</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225074000 +0800" stop="20261225092500 +0800">
+    <title lang="zh">72家租客</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225092500 +0800" stop="20261225111000 +0800">
+    <title lang="zh">搜救</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225111000 +0800" stop="20261225132000 +0800">
+    <title lang="zh">龙马精神</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225132000 +0800" stop="20261225153000 +0800">
+    <title lang="zh">破地狱</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225153000 +0800" stop="20261225171500 +0800">
+    <title lang="zh">家有囍事2009</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225171500 +0800" stop="20261225192500 +0800">
+    <title lang="zh">悟空传</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225192500 +0800" stop="20261225210000 +0800">
+    <title lang="zh">我们的十八岁</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225210000 +0800" stop="20261225231000 +0800">
+    <title lang="zh">不日成婚(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261225231000 +0800" stop="20261225235900 +0800">
+    <title lang="zh">戴假发的人</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226000000 +0800" stop="20261226011500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226011500 +0800" stop="20261226033500 +0800">
+    <title lang="zh">焚城</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226033500 +0800" stop="20261226052000 +0800">
+    <title lang="zh">望月</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226052000 +0800" stop="20261226065500 +0800">
+    <title lang="zh">生死危机</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226065500 +0800" stop="20261226091000 +0800">
+    <title lang="zh">看我今天怎么说</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226091000 +0800" stop="20261226110500 +0800">
+    <title lang="zh">被消失的凶案</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226110500 +0800" stop="20261226132000 +0800">
+    <title lang="zh">猎金游戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226132000 +0800" stop="20261226151000 +0800">
+    <title lang="zh">流氓驱魔师</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226151000 +0800" stop="20261226170500 +0800">
+    <title lang="zh">火拼</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226170500 +0800" stop="20261226185000 +0800">
+    <title lang="zh">命中注定那头鹅</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226185000 +0800" stop="20261226210000 +0800">
+    <title lang="zh">破风</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226210000 +0800" stop="20261226223500 +0800">
+    <title lang="zh">金童</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映CM+" start="20261226223500 +0800" stop="20261226235900 +0800">
+    <title lang="zh">出走的决心</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225000000 +0800" stop="20261225011500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225011500 +0800" stop="20261225025500 +0800">
+    <title lang="zh">情圣</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225025500 +0800" stop="20261225044000 +0800">
+    <title lang="zh">白蛇传说</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225044000 +0800" stop="20261225061500 +0800">
+    <title lang="zh">望夫成龙</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225061500 +0800" stop="20261225080500 +0800">
+    <title lang="zh">魔警</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225080500 +0800" stop="20261225094000 +0800">
+    <title lang="zh">男与女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225094000 +0800" stop="20261225114000 +0800">
+    <title lang="zh">无间道III终极无间</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225114000 +0800" stop="20261225131500 +0800">
+    <title lang="zh">天官赐福</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225131500 +0800" stop="20261225150000 +0800">
+    <title lang="zh">拳击小子</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225150000 +0800" stop="20261225163000 +0800">
+    <title lang="zh">济公</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225163000 +0800" stop="20261225181500 +0800">
+    <title lang="zh">寒战</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225181500 +0800" stop="20261225200000 +0800">
+    <title lang="zh">西游记大结局之仙履奇缘</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225200000 +0800" stop="20261225213500 +0800">
+    <title lang="zh">打雀英雄传</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225213500 +0800" stop="20261225232000 +0800">
+    <title lang="zh">赌侠</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261225232000 +0800" stop="20261225235900 +0800">
+    <title lang="zh">青木劫</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226000000 +0800" stop="20261226005000 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226005000 +0800" stop="20261226023000 +0800">
+    <title lang="zh">非法移民</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226023000 +0800" stop="20261226035500 +0800">
+    <title lang="zh">女特警之暗战</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226035500 +0800" stop="20261226052500 +0800">
+    <title lang="zh">再见七日情</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226052500 +0800" stop="20261226070000 +0800">
+    <title lang="zh">我的野蛮同学</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226070000 +0800" stop="20261226082500 +0800">
+    <title lang="zh">见怪</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226082500 +0800" stop="20261226102500 +0800">
+    <title lang="zh">新宿事件</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226102500 +0800" stop="20261226120500 +0800">
+    <title lang="zh">审死官</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226120500 +0800" stop="20261226132500 +0800">
+    <title lang="zh">火云邪神之修罗面具</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226132500 +0800" stop="20261226152500 +0800">
+    <title lang="zh">游龙戏凤</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226152500 +0800" stop="20261226170000 +0800">
+    <title lang="zh">马永贞</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226170000 +0800" stop="20261226183500 +0800">
+    <title lang="zh">靓女差馆</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226183500 +0800" stop="20261226200000 +0800">
+    <title lang="zh">无味神探</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226200000 +0800" stop="20261226214500 +0800">
+    <title lang="zh">风雨同路</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226214500 +0800" stop="20261226232500 +0800">
+    <title lang="zh">破坏之王</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映印度尼西亚" start="20261226232500 +0800" stop="20261226235900 +0800">
+    <title lang="zh">宝贝计划</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225000000 +0800" stop="20261225001500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225001500 +0800" stop="20261225021500 +0800">
+    <title lang="zh">大上海</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225021500 +0800" stop="20261225035500 +0800">
+    <title lang="zh">情圣</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225035500 +0800" stop="20261225054000 +0800">
+    <title lang="zh">白蛇传说</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225054000 +0800" stop="20261225071500 +0800">
+    <title lang="zh">望夫成龙</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225071500 +0800" stop="20261225090500 +0800">
+    <title lang="zh">魔警</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225090500 +0800" stop="20261225104000 +0800">
+    <title lang="zh">男与女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225104000 +0800" stop="20261225124000 +0800">
+    <title lang="zh">无间道III终极无间</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225124000 +0800" stop="20261225141500 +0800">
+    <title lang="zh">天官赐福</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225141500 +0800" stop="20261225160000 +0800">
+    <title lang="zh">拳击小子</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225160000 +0800" stop="20261225173000 +0800">
+    <title lang="zh">济公</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225173000 +0800" stop="20261225191500 +0800">
+    <title lang="zh">寒战</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225191500 +0800" stop="20261225210000 +0800">
+    <title lang="zh">西游记大结局之仙履奇缘</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225210000 +0800" stop="20261225223500 +0800">
+    <title lang="zh">打雀英雄传</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261225223500 +0800" stop="20261225235900 +0800">
+    <title lang="zh">赌侠</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226000000 +0800" stop="20261226002000 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226002000 +0800" stop="20261226015000 +0800">
+    <title lang="zh">青木劫</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226015000 +0800" stop="20261226033000 +0800">
+    <title lang="zh">非法移民</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226033000 +0800" stop="20261226045500 +0800">
+    <title lang="zh">女特警之暗战</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226045500 +0800" stop="20261226062500 +0800">
+    <title lang="zh">再见七日情</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226062500 +0800" stop="20261226080000 +0800">
+    <title lang="zh">我的野蛮同学</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226080000 +0800" stop="20261226092500 +0800">
+    <title lang="zh">见怪</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226092500 +0800" stop="20261226112500 +0800">
+    <title lang="zh">新宿事件</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226112500 +0800" stop="20261226130500 +0800">
+    <title lang="zh">审死官</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226130500 +0800" stop="20261226142500 +0800">
+    <title lang="zh">火云邪神之修罗面具</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226142500 +0800" stop="20261226162500 +0800">
+    <title lang="zh">游龙戏凤</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226162500 +0800" stop="20261226180000 +0800">
+    <title lang="zh">马永贞</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226180000 +0800" stop="20261226193500 +0800">
+    <title lang="zh">靓女差馆</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226193500 +0800" stop="20261226210000 +0800">
+    <title lang="zh">无味神探</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226210000 +0800" stop="20261226224500 +0800">
+    <title lang="zh">风雨同路</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映新加坡" start="20261226224500 +0800" stop="20261226235900 +0800">
+    <title lang="zh">破坏之王</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225000000 +0800" stop="20261225004000 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225004000 +0800" stop="20261225024500 +0800">
+    <title lang="zh">小云雀</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225024500 +0800" stop="20261225045000 +0800">
+    <title lang="zh">刺马</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225045000 +0800" stop="20261225062500 +0800">
+    <title lang="zh">三闯少林</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225062500 +0800" stop="20261225080000 +0800">
+    <title lang="zh">第三类打斗</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225080000 +0800" stop="20261225094500 +0800">
+    <title lang="zh">宋宫秘史</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225094500 +0800" stop="20261225113500 +0800">
+    <title lang="zh">南少林与北少林</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225113500 +0800" stop="20261225133000 +0800">
+    <title lang="zh">菁</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225133000 +0800" stop="20261225152500 +0800">
+    <title lang="zh">神刀</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225152500 +0800" stop="20261225172500 +0800">
+    <title lang="zh">何日君再来</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225172500 +0800" stop="20261225191000 +0800">
+    <title lang="zh">血符门</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225191000 +0800" stop="20261225210000 +0800">
+    <title lang="zh">寒烟翠</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225210000 +0800" stop="20261225224000 +0800">
+    <title lang="zh">南北少林</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261225224000 +0800" stop="20261225235900 +0800">
+    <title lang="zh">江山美人</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226000000 +0800" stop="20261226002500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226002500 +0800" stop="20261226015500 +0800">
+    <title lang="zh">爱奴</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226015500 +0800" stop="20261226033500 +0800">
+    <title lang="zh">遗产五亿圆</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226033500 +0800" stop="20261226053500 +0800">
+    <title lang="zh">武则天</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226053500 +0800" stop="20261226072000 +0800">
+    <title lang="zh">江湖汉子</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226072000 +0800" stop="20261226090000 +0800">
+    <title lang="zh">大杀手</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226090000 +0800" stop="20261226104500 +0800">
+    <title lang="zh">香港(73)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226104500 +0800" stop="20261226121500 +0800">
+    <title lang="zh">血洒天牢</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226121500 +0800" stop="20261226134500 +0800">
+    <title lang="zh">军阀趣史</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226134500 +0800" stop="20261226152500 +0800">
+    <title lang="zh">双镯</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226152500 +0800" stop="20261226171500 +0800">
+    <title lang="zh">倚天屠龙记</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226171500 +0800" stop="20261226190000 +0800">
+    <title lang="zh">流星蝴蝶剑</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226190000 +0800" stop="20261226210000 +0800">
+    <title lang="zh">万古流芳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226210000 +0800" stop="20261226224000 +0800">
+    <title lang="zh">我们恋爱去了</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映经典" start="20261226224000 +0800" stop="20261226235900 +0800">
+    <title lang="zh">少林英雄榜</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225000000 +0800" stop="20261225010000 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225010000 +0800" stop="20261225023500 +0800">
+    <title lang="zh">香港兰桂坊</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225023500 +0800" stop="20261225043500 +0800">
+    <title lang="zh">游龙戏凤</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225043500 +0800" stop="20261225062500 +0800">
+    <title lang="zh">猎狐行动</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225062500 +0800" stop="20261225083000 +0800">
+    <title lang="zh">我谈的那场恋爱</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225083000 +0800" stop="20261225110000 +0800">
+    <title lang="zh">第二十条</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225110000 +0800" stop="20261225130500 +0800">
+    <title lang="zh">窄路微尘</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225130500 +0800" stop="20261225151000 +0800">
+    <title lang="zh">海关战线</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225151000 +0800" stop="20261225170500 +0800">
+    <title lang="zh">家有囍事</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225170500 +0800" stop="20261225191500 +0800">
+    <title lang="zh">过家家</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225191500 +0800" stop="20261225210000 +0800">
+    <title lang="zh">不是你不爱你</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225210000 +0800" stop="20261225224500 +0800">
+    <title lang="zh">棋拳风暴</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261225224500 +0800" stop="20261225235900 +0800">
+    <title lang="zh">超神经械劫案下</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226000000 +0800" stop="20261226004000 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226004000 +0800" stop="20261226025500 +0800">
+    <title lang="zh">蛟龙行动</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226025500 +0800" stop="20261226044000 +0800">
+    <title lang="zh">给我一天</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226044000 +0800" stop="20261226063000 +0800">
+    <title lang="zh">小晓</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226063000 +0800" stop="20261226081500 +0800">
+    <title lang="zh">深宵闪避球</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226081500 +0800" stop="20261226095500 +0800">
+    <title lang="zh">百年好合</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226095500 +0800" stop="20261226121000 +0800">
+    <title lang="zh">扫毒3人在天涯</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226121000 +0800" stop="20261226135000 +0800">
+    <title lang="zh">红豆</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226135000 +0800" stop="20261226154000 +0800">
+    <title lang="zh">熊猫计划</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226154000 +0800" stop="20261226172000 +0800">
+    <title lang="zh">我们的十八岁</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226172000 +0800" stop="20261226191000 +0800">
+    <title lang="zh">临时劫案</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226191000 +0800" stop="20261226210000 +0800">
+    <title lang="zh">命中注定那头鹅</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226210000 +0800" stop="20261226224000 +0800">
+    <title lang="zh">金童</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天映马来西亚" start="20261226224000 +0800" stop="20261226235900 +0800">
+    <title lang="zh">全员嫌疑人</title>
     <desc lang="zh"></desc>
   </programme>
   <programme channel="CCTV娱乐" start="20261225000000 +0800" stop="20261225004400 +0800">
