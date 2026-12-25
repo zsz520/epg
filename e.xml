@@ -387,21 +387,6 @@
   <channel id="凤凰电影">
     <display-name lang="zh">凤凰电影</display-name>
   </channel>
-  <channel id="CINEMAX热门影院">
-    <display-name lang="zh">CINEMAX热门影院</display-name>
-  </channel>
-  <channel id="HBO-HD">
-    <display-name lang="zh">HBO HD</display-name>
-  </channel>
-  <channel id="HBO原创巨献">
-    <display-name lang="zh">HBO原创巨献</display-name>
-  </channel>
-  <channel id="HBO强档巨献">
-    <display-name lang="zh">HBO强档巨献</display-name>
-  </channel>
-  <channel id="HBO温馨家庭">
-    <display-name lang="zh">HBO温馨家庭</display-name>
-  </channel>
   <channel id="HOY77">
     <display-name lang="zh">HOY77</display-name>
   </channel>
@@ -536,6 +521,21 @@
   </channel>
   <channel id="纬来音乐台">
     <display-name lang="zh">纬来音乐台</display-name>
+  </channel>
+  <channel id="CINEMAX热门影院">
+    <display-name lang="zh">CINEMAX热门影院</display-name>
+  </channel>
+  <channel id="HBO-HD">
+    <display-name lang="zh">HBO HD</display-name>
+  </channel>
+  <channel id="HBO原创巨献">
+    <display-name lang="zh">HBO原创巨献</display-name>
+  </channel>
+  <channel id="HBO强档巨献">
+    <display-name lang="zh">HBO强档巨献</display-name>
+  </channel>
+  <channel id="HBO温馨家庭">
+    <display-name lang="zh">HBO温馨家庭</display-name>
   </channel>
   <channel id="CCTV娱乐">
     <display-name lang="zh">CCTV娱乐</display-name>
@@ -45966,1070 +45966,6 @@
     <title lang="zh">经典影院：乞力马扎罗的雪</title>
     <desc lang="zh"></desc>
   </programme>
-  <programme channel="CINEMAX热门影院" start="20261225000000 +0800" stop="20261225002500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225002500 +0800" stop="20261225020500 +0800">
-    <title lang="zh">家有两个爸X(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225020500 +0800" stop="20261225040500 +0800">
-    <title lang="zh">惊声尖叫(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225040500 +0800" stop="20261225060000 +0800">
-    <title lang="zh">惊声尖叫(3)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225060000 +0800" stop="20261225072500 +0800">
-    <title lang="zh">救命援手</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225072500 +0800" stop="20261225085500 +0800">
-    <title lang="zh">真实电影</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225085500 +0800" stop="20261225104500 +0800">
-    <title lang="zh">攻壳机动队</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225104500 +0800" stop="20261225123000 +0800">
-    <title lang="zh">怪兽卡车</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225123000 +0800" stop="20261225141500 +0800">
-    <title lang="zh">拒绝再战</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225141500 +0800" stop="20261225160500 +0800">
-    <title lang="zh">山之巅</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225160500 +0800" stop="20261225175500 +0800">
-    <title lang="zh">霹雳教头</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225175500 +0800" stop="20261225193500 +0800">
-    <title lang="zh">家有两个爸X(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225193500 +0800" stop="20261225220000 +0800">
-    <title lang="zh">骇客任务复活</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225220000 +0800" stop="20261225232000 +0800">
-    <title lang="zh">蜜糖别闹</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261225232000 +0800" stop="20261225235900 +0800">
-    <title lang="zh">侏罗纪世界重生</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226000000 +0800" stop="20261226013000 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226013000 +0800" stop="20261226032500 +0800">
-    <title lang="zh">惊声尖叫(3)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226032500 +0800" stop="20261226050000 +0800">
-    <title lang="zh">危险游戏遗产谋杀</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226050000 +0800" stop="20261226064000 +0800">
-    <title lang="zh">大到不能倒金融海啸真相</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226064000 +0800" stop="20261226083000 +0800">
-    <title lang="zh">攻壳机动队</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226083000 +0800" stop="20261226090000 +0800">
-    <title lang="zh">好莱坞好好看第1201集</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226090000 +0800" stop="20261226105500 +0800">
-    <title lang="zh">选情告急</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226105500 +0800" stop="20261226124500 +0800">
-    <title lang="zh">拒绝再战</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226124500 +0800" stop="20261226142500 +0800">
-    <title lang="zh">卡多湖疑云</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226142500 +0800" stop="20261226160000 +0800">
-    <title lang="zh">恋爱学分</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226160000 +0800" stop="20261226175000 +0800">
-    <title lang="zh">天赐良医</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226175000 +0800" stop="20261226200000 +0800">
-    <title lang="zh">棒坛双雄</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226200000 +0800" stop="20261226220000 +0800">
-    <title lang="zh">正义联盟</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="CINEMAX热门影院" start="20261226220000 +0800" stop="20261226235900 +0800">
-    <title lang="zh">侏罗纪世界重生</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225000000 +0800" stop="20261225010000 +0800">
-    <title lang="zh">海滨帝国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225010000 +0800" stop="20261225015500 +0800">
-    <title lang="zh">无间警探</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225015500 +0800" stop="20261225025500 +0800">
-    <title lang="zh">白莲花大饭店</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225025500 +0800" stop="20261225035500 +0800">
-    <title lang="zh">镀金年代</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225035500 +0800" stop="20261225050000 +0800">
-    <title lang="zh">局外人</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225050000 +0800" stop="20261225060000 +0800">
-    <title lang="zh">海滨帝国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225060000 +0800" stop="20261225063000 +0800">
-    <title lang="zh">我家也有大明星S705</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225063000 +0800" stop="20261225070500 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225070500 +0800" stop="20261225073500 +0800">
-    <title lang="zh">姊妹站起来</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225073500 +0800" stop="20261225083500 +0800">
-    <title lang="zh">白莲花大饭店</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225083500 +0800" stop="20261225093500 +0800">
-    <title lang="zh">局外人</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225093500 +0800" stop="20261225103500 +0800">
-    <title lang="zh">海滨帝国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225103500 +0800" stop="20261225113000 +0800">
-    <title lang="zh">无间警探</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225113000 +0800" stop="20261225120000 +0800">
-    <title lang="zh">我家也有大明星S705</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225120000 +0800" stop="20261225123500 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225123500 +0800" stop="20261225130500 +0800">
-    <title lang="zh">姊妹站起来</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225130500 +0800" stop="20261225140500 +0800">
-    <title lang="zh">白莲花大饭店</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225140500 +0800" stop="20261225150500 +0800">
-    <title lang="zh">局外人</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225150500 +0800" stop="20261225161000 +0800">
-    <title lang="zh">关键五日</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225161000 +0800" stop="20261225171000 +0800">
-    <title lang="zh">黑色乌托邦</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225171000 +0800" stop="20261225181000 +0800">
-    <title lang="zh">黑色乌托邦</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225181000 +0800" stop="20261225192500 +0800">
-    <title lang="zh">黑色乌托邦</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225192500 +0800" stop="20261225195500 +0800">
-    <title lang="zh">我家也有大明星S706</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225195500 +0800" stop="20261225203000 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225203000 +0800" stop="20261225210000 +0800">
-    <title lang="zh">姊妹站起来</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225210000 +0800" stop="20261225220000 +0800">
-    <title lang="zh">最后生还者</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225220000 +0800" stop="20261225225000 +0800">
-    <title lang="zh">黑道家族</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225225000 +0800" stop="20261225234500 +0800">
-    <title lang="zh">海滨帝国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261225234500 +0800" stop="20261225235900 +0800">
-    <title lang="zh">无间警探</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226000000 +0800" stop="20261226004500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226004500 +0800" stop="20261226011500 +0800">
-    <title lang="zh">我家也有大明星S706</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226011500 +0800" stop="20261226014500 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226014500 +0800" stop="20261226021500 +0800">
-    <title lang="zh">姊妹站起来</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226021500 +0800" stop="20261226031500 +0800">
-    <title lang="zh">最后生还者</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226031500 +0800" stop="20261226040500 +0800">
-    <title lang="zh">黑道家族</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226040500 +0800" stop="20261226050000 +0800">
-    <title lang="zh">海滨帝国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226050000 +0800" stop="20261226060000 +0800">
-    <title lang="zh">无间警探</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226060000 +0800" stop="20261226063000 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226063000 +0800" stop="20261226070000 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226070000 +0800" stop="20261226073500 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226073500 +0800" stop="20261226080500 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226080500 +0800" stop="20261226084000 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226084000 +0800" stop="20261226093000 +0800">
-    <title lang="zh">近在咫尺</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226093000 +0800" stop="20261226101500 +0800">
-    <title lang="zh">是开始也是结束</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226101500 +0800" stop="20261226110000 +0800">
-    <title lang="zh">来金来号S(1)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226110000 +0800" stop="20261226113000 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226113000 +0800" stop="20261226120000 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226120000 +0800" stop="20261226123000 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226123000 +0800" stop="20261226130000 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226130000 +0800" stop="20261226133500 +0800">
-    <title lang="zh">人生如戏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226133500 +0800" stop="20261226142500 +0800">
-    <title lang="zh">近在咫尺</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226142500 +0800" stop="20261226151000 +0800">
-    <title lang="zh">是开始也是结束</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226151000 +0800" stop="20261226155500 +0800">
-    <title lang="zh">来金来号S(1)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226155500 +0800" stop="20261226165500 +0800">
-    <title lang="zh">关键五日</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226165500 +0800" stop="20261226180000 +0800">
-    <title lang="zh">关键五日</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226180000 +0800" stop="20261226190000 +0800">
-    <title lang="zh">关键五日</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226190000 +0800" stop="20261226200000 +0800">
-    <title lang="zh">关键五日</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226200000 +0800" stop="20261226210500 +0800">
-    <title lang="zh">关键五日</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226210500 +0800" stop="20261226215500 +0800">
-    <title lang="zh">黑道家族</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226215500 +0800" stop="20261226225500 +0800">
-    <title lang="zh">镀金年代</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226225500 +0800" stop="20261226235500 +0800">
-    <title lang="zh">继承之战</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO-HD" start="20261226235500 +0800" stop="20261226235900 +0800">
-    <title lang="zh">局外人</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225000000 +0800" stop="20261225003000 +0800">
-    <title lang="zh">真实故事改编S205</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225003000 +0800" stop="20261225010000 +0800">
-    <title lang="zh">真实故事改编S206</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225010000 +0800" stop="20261225032500 +0800">
-    <title lang="zh">疯狂小镇爱丁顿</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225032500 +0800" stop="20261225035500 +0800">
-    <title lang="zh">银发失乐园</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225035500 +0800" stop="20261225052500 +0800">
-    <title lang="zh">坠落</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225052500 +0800" stop="20261225073500 +0800">
-    <title lang="zh">魂归伤膝谷</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225073500 +0800" stop="20261225080500 +0800">
-    <title lang="zh">寻找哈利魔法背后的工艺</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225080500 +0800" stop="20261225101000 +0800">
-    <title lang="zh">女权天使</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225101000 +0800" stop="20261225104500 +0800">
-    <title lang="zh">银发失乐园</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225104500 +0800" stop="20261225124500 +0800">
-    <title lang="zh">疯狂亚洲富豪</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225124500 +0800" stop="20261225141000 +0800">
-    <title lang="zh">凯莉费雪之星二代暗黑日记</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225141000 +0800" stop="20261225160000 +0800">
-    <title lang="zh">刺客联盟</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225160000 +0800" stop="20261225174500 +0800">
-    <title lang="zh">灰色花园</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225174500 +0800" stop="20261225183500 +0800">
-    <title lang="zh">威尔法洛棒球秀</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225183500 +0800" stop="20261225200000 +0800">
-    <title lang="zh">少年侦探救圣诞</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225200000 +0800" stop="20261225220000 +0800">
-    <title lang="zh">唐顿庄园盛世终章</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261225220000 +0800" stop="20261225235900 +0800">
-    <title lang="zh">失落的世界侏罗纪公园</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226000000 +0800" stop="20261226000500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226000500 +0800" stop="20261226010500 +0800">
-    <title lang="zh">镀金年代</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226010500 +0800" stop="20261226023500 +0800">
-    <title lang="zh">坠落</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226023500 +0800" stop="20261226030500 +0800">
-    <title lang="zh">银发失乐园</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226030500 +0800" stop="20261226051500 +0800">
-    <title lang="zh">咆哮山庄</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226051500 +0800" stop="20261226070000 +0800">
-    <title lang="zh">洛夫罗伦polo衫打江山</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226070000 +0800" stop="20261226084000 +0800">
-    <title lang="zh">辐射废料送你家</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226084000 +0800" stop="20261226102500 +0800">
-    <title lang="zh">自由在门外</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226102500 +0800" stop="20261226115500 +0800">
-    <title lang="zh">哥顿派克斯镜头即武器</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226115500 +0800" stop="20261226134000 +0800">
-    <title lang="zh">危险上路</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226134000 +0800" stop="20261226155000 +0800">
-    <title lang="zh">失落的世界侏罗纪公园</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226155000 +0800" stop="20261226162000 +0800">
-    <title lang="zh">好莱坞好好看</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226162000 +0800" stop="20261226182500 +0800">
-    <title lang="zh">唐顿庄园盛世终章</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226182500 +0800" stop="20261226195000 +0800">
-    <title lang="zh">纳粹求生录</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226195000 +0800" stop="20261226203000 +0800">
-    <title lang="zh">上帝胜猫王</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226203000 +0800" stop="20261226220000 +0800">
-    <title lang="zh">圣诞开麦拉</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO原创巨献" start="20261226220000 +0800" stop="20261226235900 +0800">
-    <title lang="zh">麦可杰克森</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225000000 +0800" stop="20261225005500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225005500 +0800" stop="20261225012500 +0800">
-    <title lang="zh">好莱坞好好看</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225012500 +0800" stop="20261225030500 +0800">
-    <title lang="zh">四季恋歌</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225030500 +0800" stop="20261225043000 +0800">
-    <title lang="zh">淘气小兵兵(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225043000 +0800" stop="20261225055000 +0800">
-    <title lang="zh">鬼入镜诅咒</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225055000 +0800" stop="20261225073500 +0800">
-    <title lang="zh">去年圣诞节</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225073500 +0800" stop="20261225091000 +0800">
-    <title lang="zh">飙速骇客</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225091000 +0800" stop="20261225110000 +0800">
-    <title lang="zh">复仇谜奏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225110000 +0800" stop="20261225125000 +0800">
-    <title lang="zh">环太平洋(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225125000 +0800" stop="20261225144500 +0800">
-    <title lang="zh">寻找无限的尽头</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225144500 +0800" stop="20261225162500 +0800">
-    <title lang="zh">神偷奶爸(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225162500 +0800" stop="20261225165500 +0800">
-    <title lang="zh">好莱坞好好看</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225165500 +0800" stop="20261225184000 +0800">
-    <title lang="zh">去年圣诞节</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225184000 +0800" stop="20261225200000 +0800">
-    <title lang="zh">淘气小兵兵(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225200000 +0800" stop="20261225212500 +0800">
-    <title lang="zh">泰德失落的探险与迈达斯国王的秘密</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225212500 +0800" stop="20261225230000 +0800">
-    <title lang="zh">飙速骇客</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261225230000 +0800" stop="20261225235900 +0800">
-    <title lang="zh">复仇谜奏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226000000 +0800" stop="20261226005000 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226005000 +0800" stop="20261226030000 +0800">
-    <title lang="zh">凡赫辛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226030000 +0800" stop="20261226043500 +0800">
-    <title lang="zh">四季恋歌</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226043500 +0800" stop="20261226062500 +0800">
-    <title lang="zh">寻找无限的尽头</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226062500 +0800" stop="20261226065500 +0800">
-    <title lang="zh">好莱坞好好看</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226065500 +0800" stop="20261226081500 +0800">
-    <title lang="zh">淘气小兵兵(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226081500 +0800" stop="20261226101000 +0800">
-    <title lang="zh">环太平洋(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226101000 +0800" stop="20261226115000 +0800">
-    <title lang="zh">神偷奶爸(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226115000 +0800" stop="20261226132500 +0800">
-    <title lang="zh">飙速骇客</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226132500 +0800" stop="20261226153500 +0800">
-    <title lang="zh">凡赫辛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226153500 +0800" stop="20261226172000 +0800">
-    <title lang="zh">去年圣诞节</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226172000 +0800" stop="20261226184500 +0800">
-    <title lang="zh">泰德失落的探险与迈达斯国王的秘密</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226184500 +0800" stop="20261226191500 +0800">
-    <title lang="zh">好莱坞好好看</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226191500 +0800" stop="20261226210500 +0800">
-    <title lang="zh">复仇谜奏</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226210500 +0800" stop="20261226230000 +0800">
-    <title lang="zh">环太平洋(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO强档巨献" start="20261226230000 +0800" stop="20261226235900 +0800">
-    <title lang="zh">四季恋歌</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225000000 +0800" stop="20261225000500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225000500 +0800" stop="20261225005000 +0800">
-    <title lang="zh">贝莱尔</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225005000 +0800" stop="20261225010000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225010000 +0800" stop="20261225011000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225011000 +0800" stop="20261225012000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225012000 +0800" stop="20261225013000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225013000 +0800" stop="20261225015000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225015000 +0800" stop="20261225021500 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225021500 +0800" stop="20261225023700 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225023700 +0800" stop="20261225030500 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225030500 +0800" stop="20261225034000 +0800">
-    <title lang="zh">报社人生</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225034000 +0800" stop="20261225043000 +0800">
-    <title lang="zh">贝莱尔</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225043000 +0800" stop="20261225044200 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225044200 +0800" stop="20261225045400 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225045400 +0800" stop="20261225050600 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225050600 +0800" stop="20261225052500 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225052500 +0800" stop="20261225053500 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225053500 +0800" stop="20261225055000 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225055000 +0800" stop="20261225060100 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225060100 +0800" stop="20261225061500 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225061500 +0800" stop="20261225064000 +0800">
-    <title lang="zh">童话王国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225064000 +0800" stop="20261225071000 +0800">
-    <title lang="zh">童话王国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225071000 +0800" stop="20261225073500 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225073500 +0800" stop="20261225075700 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225075700 +0800" stop="20261225082500 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225082500 +0800" stop="20261225083700 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225083700 +0800" stop="20261225084900 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225084900 +0800" stop="20261225090100 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225090100 +0800" stop="20261225092000 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225092000 +0800" stop="20261225095000 +0800">
-    <title lang="zh">报社人生</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225095000 +0800" stop="20261225100000 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225100000 +0800" stop="20261225101500 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225101500 +0800" stop="20261225102600 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225102600 +0800" stop="20261225104000 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225104000 +0800" stop="20261225105000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225105000 +0800" stop="20261225110000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225110000 +0800" stop="20261225111000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225111000 +0800" stop="20261225112000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225112000 +0800" stop="20261225114000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225114000 +0800" stop="20261225130500 +0800">
-    <title lang="zh">海绵宝宝</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225130500 +0800" stop="20261225133500 +0800">
-    <title lang="zh">童话王国</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225133500 +0800" stop="20261225150500 +0800">
-    <title lang="zh">海绵宝宝海陆大出击</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225150500 +0800" stop="20261225152700 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225152700 +0800" stop="20261225154900 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225154900 +0800" stop="20261225161500 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225161500 +0800" stop="20261225162700 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225162700 +0800" stop="20261225163900 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225163900 +0800" stop="20261225165100 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225165100 +0800" stop="20261225171000 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225171000 +0800" stop="20261225172100 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225172100 +0800" stop="20261225173200 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225173200 +0800" stop="20261225174300 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225174300 +0800" stop="20261225180000 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225180000 +0800" stop="20261225181000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225181000 +0800" stop="20261225182000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225182000 +0800" stop="20261225183000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225183000 +0800" stop="20261225185000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225185000 +0800" stop="20261225203000 +0800">
-    <title lang="zh">快乐脚(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225203000 +0800" stop="20261225220000 +0800">
-    <title lang="zh">海绵宝宝电影版寻宝大冒险</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225220000 +0800" stop="20261225223000 +0800">
-    <title lang="zh">报社人生</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261225223000 +0800" stop="20261225235900 +0800">
-    <title lang="zh">魔法坏女巫第二部</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226000000 +0800" stop="20261226004500 +0800">
-    <title lang="zh">精彩呈现</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226004500 +0800" stop="20261226013500 +0800">
-    <title lang="zh">贝莱尔</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226013500 +0800" stop="20261226014500 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226014500 +0800" stop="20261226015500 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226015500 +0800" stop="20261226020500 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226020500 +0800" stop="20261226022500 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226022500 +0800" stop="20261226024700 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226024700 +0800" stop="20261226030900 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226030900 +0800" stop="20261226033500 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226033500 +0800" stop="20261226040500 +0800">
-    <title lang="zh">报社人生</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226040500 +0800" stop="20261226045500 +0800">
-    <title lang="zh">贝莱尔</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226045500 +0800" stop="20261226050700 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226050700 +0800" stop="20261226051900 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226051900 +0800" stop="20261226053100 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226053100 +0800" stop="20261226054500 +0800">
-    <title lang="zh">酷松鼠洛德</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226054500 +0800" stop="20261226055600 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226055600 +0800" stop="20261226060700 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226060700 +0800" stop="20261226061800 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226061800 +0800" stop="20261226063500 +0800">
-    <title lang="zh">夏令营奇幻岛</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226063500 +0800" stop="20261226070500 +0800">
-    <title lang="zh">好莱坞好好看</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226070500 +0800" stop="20261226072700 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226072700 +0800" stop="20261226074900 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226074900 +0800" stop="20261226081100 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226081100 +0800" stop="20261226083300 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226083300 +0800" stop="20261226085500 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226085500 +0800" stop="20261226091700 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226091700 +0800" stop="20261226093900 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226093900 +0800" stop="20261226100100 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226100100 +0800" stop="20261226102300 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226102300 +0800" stop="20261226105500 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226105500 +0800" stop="20261226111700 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226111700 +0800" stop="20261226113900 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226113900 +0800" stop="20261226120100 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226120100 +0800" stop="20261226122300 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226122300 +0800" stop="20261226125500 +0800">
-    <title lang="zh">魔法少女</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226125500 +0800" stop="20261226143500 +0800">
-    <title lang="zh">快乐脚(2)</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226143500 +0800" stop="20261226160500 +0800">
-    <title lang="zh">海绵宝宝电影版寻宝大冒险</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226160500 +0800" stop="20261226173000 +0800">
-    <title lang="zh">蓝色小精灵大电影</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226173000 +0800" stop="20261226190000 +0800">
-    <title lang="zh">联合缩小兵</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226190000 +0800" stop="20261226204000 +0800">
-    <title lang="zh">坏坏萌雪怪</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226204000 +0800" stop="20261226230000 +0800">
-    <title lang="zh">超人</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226230000 +0800" stop="20261226231000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226231000 +0800" stop="20261226232000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226232000 +0800" stop="20261226233000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226233000 +0800" stop="20261226234000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226234000 +0800" stop="20261226235000 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="HBO温馨家庭" start="20261226235000 +0800" stop="20261226235900 +0800">
-    <title lang="zh">Ben10再显神威</title>
-    <desc lang="zh"></desc>
-  </programme>
   <programme channel="HOY77" start="20261225000000 +0800" stop="20261225003000 +0800">
     <title lang="zh">精彩呈现</title>
     <desc lang="zh"></desc>
@@ -57210,6 +56146,1070 @@
   </programme>
   <programme channel="纬来音乐台" start="20261226220000 +0800" stop="20261226235900 +0800">
     <title lang="zh">康熙帝国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225000000 +0800" stop="20261225002500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225002500 +0800" stop="20261225020500 +0800">
+    <title lang="zh">家有两个爸X(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225020500 +0800" stop="20261225040500 +0800">
+    <title lang="zh">惊声尖叫(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225040500 +0800" stop="20261225060000 +0800">
+    <title lang="zh">惊声尖叫(3)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225060000 +0800" stop="20261225072500 +0800">
+    <title lang="zh">救命援手</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225072500 +0800" stop="20261225085500 +0800">
+    <title lang="zh">真实电影</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225085500 +0800" stop="20261225104500 +0800">
+    <title lang="zh">攻壳机动队</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225104500 +0800" stop="20261225123000 +0800">
+    <title lang="zh">怪兽卡车</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225123000 +0800" stop="20261225141500 +0800">
+    <title lang="zh">拒绝再战</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225141500 +0800" stop="20261225160500 +0800">
+    <title lang="zh">山之巅</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225160500 +0800" stop="20261225175500 +0800">
+    <title lang="zh">霹雳教头</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225175500 +0800" stop="20261225193500 +0800">
+    <title lang="zh">家有两个爸X(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225193500 +0800" stop="20261225220000 +0800">
+    <title lang="zh">骇客任务复活</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225220000 +0800" stop="20261225232000 +0800">
+    <title lang="zh">蜜糖别闹</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261225232000 +0800" stop="20261225235900 +0800">
+    <title lang="zh">侏罗纪世界重生</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226000000 +0800" stop="20261226013000 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226013000 +0800" stop="20261226032500 +0800">
+    <title lang="zh">惊声尖叫(3)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226032500 +0800" stop="20261226050000 +0800">
+    <title lang="zh">危险游戏遗产谋杀</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226050000 +0800" stop="20261226064000 +0800">
+    <title lang="zh">大到不能倒金融海啸真相</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226064000 +0800" stop="20261226083000 +0800">
+    <title lang="zh">攻壳机动队</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226083000 +0800" stop="20261226090000 +0800">
+    <title lang="zh">好莱坞好好看第1201集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226090000 +0800" stop="20261226105500 +0800">
+    <title lang="zh">选情告急</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226105500 +0800" stop="20261226124500 +0800">
+    <title lang="zh">拒绝再战</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226124500 +0800" stop="20261226142500 +0800">
+    <title lang="zh">卡多湖疑云</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226142500 +0800" stop="20261226160000 +0800">
+    <title lang="zh">恋爱学分</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226160000 +0800" stop="20261226175000 +0800">
+    <title lang="zh">天赐良医</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226175000 +0800" stop="20261226200000 +0800">
+    <title lang="zh">棒坛双雄</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226200000 +0800" stop="20261226220000 +0800">
+    <title lang="zh">正义联盟</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="CINEMAX热门影院" start="20261226220000 +0800" stop="20261226235900 +0800">
+    <title lang="zh">侏罗纪世界重生</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225000000 +0800" stop="20261225010000 +0800">
+    <title lang="zh">海滨帝国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225010000 +0800" stop="20261225015500 +0800">
+    <title lang="zh">无间警探</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225015500 +0800" stop="20261225025500 +0800">
+    <title lang="zh">白莲花大饭店</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225025500 +0800" stop="20261225035500 +0800">
+    <title lang="zh">镀金年代</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225035500 +0800" stop="20261225050000 +0800">
+    <title lang="zh">局外人</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225050000 +0800" stop="20261225060000 +0800">
+    <title lang="zh">海滨帝国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225060000 +0800" stop="20261225063000 +0800">
+    <title lang="zh">我家也有大明星S705</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225063000 +0800" stop="20261225070500 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225070500 +0800" stop="20261225073500 +0800">
+    <title lang="zh">姊妹站起来</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225073500 +0800" stop="20261225083500 +0800">
+    <title lang="zh">白莲花大饭店</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225083500 +0800" stop="20261225093500 +0800">
+    <title lang="zh">局外人</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225093500 +0800" stop="20261225103500 +0800">
+    <title lang="zh">海滨帝国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225103500 +0800" stop="20261225113000 +0800">
+    <title lang="zh">无间警探</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225113000 +0800" stop="20261225120000 +0800">
+    <title lang="zh">我家也有大明星S705</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225120000 +0800" stop="20261225123500 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225123500 +0800" stop="20261225130500 +0800">
+    <title lang="zh">姊妹站起来</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225130500 +0800" stop="20261225140500 +0800">
+    <title lang="zh">白莲花大饭店</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225140500 +0800" stop="20261225150500 +0800">
+    <title lang="zh">局外人</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225150500 +0800" stop="20261225161000 +0800">
+    <title lang="zh">关键五日</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225161000 +0800" stop="20261225171000 +0800">
+    <title lang="zh">黑色乌托邦</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225171000 +0800" stop="20261225181000 +0800">
+    <title lang="zh">黑色乌托邦</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225181000 +0800" stop="20261225192500 +0800">
+    <title lang="zh">黑色乌托邦</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225192500 +0800" stop="20261225195500 +0800">
+    <title lang="zh">我家也有大明星S706</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225195500 +0800" stop="20261225203000 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225203000 +0800" stop="20261225210000 +0800">
+    <title lang="zh">姊妹站起来</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225210000 +0800" stop="20261225220000 +0800">
+    <title lang="zh">最后生还者</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225220000 +0800" stop="20261225225000 +0800">
+    <title lang="zh">黑道家族</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225225000 +0800" stop="20261225234500 +0800">
+    <title lang="zh">海滨帝国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261225234500 +0800" stop="20261225235900 +0800">
+    <title lang="zh">无间警探</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226000000 +0800" stop="20261226004500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226004500 +0800" stop="20261226011500 +0800">
+    <title lang="zh">我家也有大明星S706</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226011500 +0800" stop="20261226014500 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226014500 +0800" stop="20261226021500 +0800">
+    <title lang="zh">姊妹站起来</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226021500 +0800" stop="20261226031500 +0800">
+    <title lang="zh">最后生还者</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226031500 +0800" stop="20261226040500 +0800">
+    <title lang="zh">黑道家族</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226040500 +0800" stop="20261226050000 +0800">
+    <title lang="zh">海滨帝国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226050000 +0800" stop="20261226060000 +0800">
+    <title lang="zh">无间警探</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226060000 +0800" stop="20261226063000 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226063000 +0800" stop="20261226070000 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226070000 +0800" stop="20261226073500 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226073500 +0800" stop="20261226080500 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226080500 +0800" stop="20261226084000 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226084000 +0800" stop="20261226093000 +0800">
+    <title lang="zh">近在咫尺</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226093000 +0800" stop="20261226101500 +0800">
+    <title lang="zh">是开始也是结束</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226101500 +0800" stop="20261226110000 +0800">
+    <title lang="zh">来金来号S(1)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226110000 +0800" stop="20261226113000 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226113000 +0800" stop="20261226120000 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226120000 +0800" stop="20261226123000 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226123000 +0800" stop="20261226130000 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226130000 +0800" stop="20261226133500 +0800">
+    <title lang="zh">人生如戏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226133500 +0800" stop="20261226142500 +0800">
+    <title lang="zh">近在咫尺</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226142500 +0800" stop="20261226151000 +0800">
+    <title lang="zh">是开始也是结束</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226151000 +0800" stop="20261226155500 +0800">
+    <title lang="zh">来金来号S(1)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226155500 +0800" stop="20261226165500 +0800">
+    <title lang="zh">关键五日</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226165500 +0800" stop="20261226180000 +0800">
+    <title lang="zh">关键五日</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226180000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">关键五日</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226190000 +0800" stop="20261226200000 +0800">
+    <title lang="zh">关键五日</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226200000 +0800" stop="20261226210500 +0800">
+    <title lang="zh">关键五日</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226210500 +0800" stop="20261226215500 +0800">
+    <title lang="zh">黑道家族</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226215500 +0800" stop="20261226225500 +0800">
+    <title lang="zh">镀金年代</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226225500 +0800" stop="20261226235500 +0800">
+    <title lang="zh">继承之战</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO-HD" start="20261226235500 +0800" stop="20261226235900 +0800">
+    <title lang="zh">局外人</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225000000 +0800" stop="20261225003000 +0800">
+    <title lang="zh">真实故事改编S205</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225003000 +0800" stop="20261225010000 +0800">
+    <title lang="zh">真实故事改编S206</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225010000 +0800" stop="20261225032500 +0800">
+    <title lang="zh">疯狂小镇爱丁顿</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225032500 +0800" stop="20261225035500 +0800">
+    <title lang="zh">银发失乐园</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225035500 +0800" stop="20261225052500 +0800">
+    <title lang="zh">坠落</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225052500 +0800" stop="20261225073500 +0800">
+    <title lang="zh">魂归伤膝谷</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225073500 +0800" stop="20261225080500 +0800">
+    <title lang="zh">寻找哈利魔法背后的工艺</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225080500 +0800" stop="20261225101000 +0800">
+    <title lang="zh">女权天使</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225101000 +0800" stop="20261225104500 +0800">
+    <title lang="zh">银发失乐园</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225104500 +0800" stop="20261225124500 +0800">
+    <title lang="zh">疯狂亚洲富豪</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225124500 +0800" stop="20261225141000 +0800">
+    <title lang="zh">凯莉费雪之星二代暗黑日记</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225141000 +0800" stop="20261225160000 +0800">
+    <title lang="zh">刺客联盟</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225160000 +0800" stop="20261225174500 +0800">
+    <title lang="zh">灰色花园</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225174500 +0800" stop="20261225183500 +0800">
+    <title lang="zh">威尔法洛棒球秀</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225183500 +0800" stop="20261225200000 +0800">
+    <title lang="zh">少年侦探救圣诞</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225200000 +0800" stop="20261225220000 +0800">
+    <title lang="zh">唐顿庄园盛世终章</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261225220000 +0800" stop="20261225235900 +0800">
+    <title lang="zh">失落的世界侏罗纪公园</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226000000 +0800" stop="20261226000500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226000500 +0800" stop="20261226010500 +0800">
+    <title lang="zh">镀金年代</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226010500 +0800" stop="20261226023500 +0800">
+    <title lang="zh">坠落</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226023500 +0800" stop="20261226030500 +0800">
+    <title lang="zh">银发失乐园</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226030500 +0800" stop="20261226051500 +0800">
+    <title lang="zh">咆哮山庄</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226051500 +0800" stop="20261226070000 +0800">
+    <title lang="zh">洛夫罗伦polo衫打江山</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226070000 +0800" stop="20261226084000 +0800">
+    <title lang="zh">辐射废料送你家</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226084000 +0800" stop="20261226102500 +0800">
+    <title lang="zh">自由在门外</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226102500 +0800" stop="20261226115500 +0800">
+    <title lang="zh">哥顿派克斯镜头即武器</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226115500 +0800" stop="20261226134000 +0800">
+    <title lang="zh">危险上路</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226134000 +0800" stop="20261226155000 +0800">
+    <title lang="zh">失落的世界侏罗纪公园</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226155000 +0800" stop="20261226162000 +0800">
+    <title lang="zh">好莱坞好好看</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226162000 +0800" stop="20261226182500 +0800">
+    <title lang="zh">唐顿庄园盛世终章</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226182500 +0800" stop="20261226195000 +0800">
+    <title lang="zh">纳粹求生录</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226195000 +0800" stop="20261226203000 +0800">
+    <title lang="zh">上帝胜猫王</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226203000 +0800" stop="20261226220000 +0800">
+    <title lang="zh">圣诞开麦拉</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO原创巨献" start="20261226220000 +0800" stop="20261226235900 +0800">
+    <title lang="zh">麦可杰克森</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225000000 +0800" stop="20261225005500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225005500 +0800" stop="20261225012500 +0800">
+    <title lang="zh">好莱坞好好看</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225012500 +0800" stop="20261225030500 +0800">
+    <title lang="zh">四季恋歌</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225030500 +0800" stop="20261225043000 +0800">
+    <title lang="zh">淘气小兵兵(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225043000 +0800" stop="20261225055000 +0800">
+    <title lang="zh">鬼入镜诅咒</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225055000 +0800" stop="20261225073500 +0800">
+    <title lang="zh">去年圣诞节</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225073500 +0800" stop="20261225091000 +0800">
+    <title lang="zh">飙速骇客</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225091000 +0800" stop="20261225110000 +0800">
+    <title lang="zh">复仇谜奏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225110000 +0800" stop="20261225125000 +0800">
+    <title lang="zh">环太平洋(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225125000 +0800" stop="20261225144500 +0800">
+    <title lang="zh">寻找无限的尽头</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225144500 +0800" stop="20261225162500 +0800">
+    <title lang="zh">神偷奶爸(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225162500 +0800" stop="20261225165500 +0800">
+    <title lang="zh">好莱坞好好看</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225165500 +0800" stop="20261225184000 +0800">
+    <title lang="zh">去年圣诞节</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225184000 +0800" stop="20261225200000 +0800">
+    <title lang="zh">淘气小兵兵(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225200000 +0800" stop="20261225212500 +0800">
+    <title lang="zh">泰德失落的探险与迈达斯国王的秘密</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225212500 +0800" stop="20261225230000 +0800">
+    <title lang="zh">飙速骇客</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261225230000 +0800" stop="20261225235900 +0800">
+    <title lang="zh">复仇谜奏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226000000 +0800" stop="20261226005000 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226005000 +0800" stop="20261226030000 +0800">
+    <title lang="zh">凡赫辛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226030000 +0800" stop="20261226043500 +0800">
+    <title lang="zh">四季恋歌</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226043500 +0800" stop="20261226062500 +0800">
+    <title lang="zh">寻找无限的尽头</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226062500 +0800" stop="20261226065500 +0800">
+    <title lang="zh">好莱坞好好看</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226065500 +0800" stop="20261226081500 +0800">
+    <title lang="zh">淘气小兵兵(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226081500 +0800" stop="20261226101000 +0800">
+    <title lang="zh">环太平洋(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226101000 +0800" stop="20261226115000 +0800">
+    <title lang="zh">神偷奶爸(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226115000 +0800" stop="20261226132500 +0800">
+    <title lang="zh">飙速骇客</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226132500 +0800" stop="20261226153500 +0800">
+    <title lang="zh">凡赫辛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226153500 +0800" stop="20261226172000 +0800">
+    <title lang="zh">去年圣诞节</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226172000 +0800" stop="20261226184500 +0800">
+    <title lang="zh">泰德失落的探险与迈达斯国王的秘密</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226184500 +0800" stop="20261226191500 +0800">
+    <title lang="zh">好莱坞好好看</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226191500 +0800" stop="20261226210500 +0800">
+    <title lang="zh">复仇谜奏</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226210500 +0800" stop="20261226230000 +0800">
+    <title lang="zh">环太平洋(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO强档巨献" start="20261226230000 +0800" stop="20261226235900 +0800">
+    <title lang="zh">四季恋歌</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225000000 +0800" stop="20261225000500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225000500 +0800" stop="20261225005000 +0800">
+    <title lang="zh">贝莱尔</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225005000 +0800" stop="20261225010000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225010000 +0800" stop="20261225011000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225011000 +0800" stop="20261225012000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225012000 +0800" stop="20261225013000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225013000 +0800" stop="20261225015000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225015000 +0800" stop="20261225021500 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225021500 +0800" stop="20261225023700 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225023700 +0800" stop="20261225030500 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225030500 +0800" stop="20261225034000 +0800">
+    <title lang="zh">报社人生</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225034000 +0800" stop="20261225043000 +0800">
+    <title lang="zh">贝莱尔</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225043000 +0800" stop="20261225044200 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225044200 +0800" stop="20261225045400 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225045400 +0800" stop="20261225050600 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225050600 +0800" stop="20261225052500 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225052500 +0800" stop="20261225053500 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225053500 +0800" stop="20261225055000 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225055000 +0800" stop="20261225060100 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225060100 +0800" stop="20261225061500 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225061500 +0800" stop="20261225064000 +0800">
+    <title lang="zh">童话王国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225064000 +0800" stop="20261225071000 +0800">
+    <title lang="zh">童话王国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225071000 +0800" stop="20261225073500 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225073500 +0800" stop="20261225075700 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225075700 +0800" stop="20261225082500 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225082500 +0800" stop="20261225083700 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225083700 +0800" stop="20261225084900 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225084900 +0800" stop="20261225090100 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225090100 +0800" stop="20261225092000 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225092000 +0800" stop="20261225095000 +0800">
+    <title lang="zh">报社人生</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225095000 +0800" stop="20261225100000 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225100000 +0800" stop="20261225101500 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225101500 +0800" stop="20261225102600 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225102600 +0800" stop="20261225104000 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225104000 +0800" stop="20261225105000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225105000 +0800" stop="20261225110000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225110000 +0800" stop="20261225111000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225111000 +0800" stop="20261225112000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225112000 +0800" stop="20261225114000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225114000 +0800" stop="20261225130500 +0800">
+    <title lang="zh">海绵宝宝</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225130500 +0800" stop="20261225133500 +0800">
+    <title lang="zh">童话王国</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225133500 +0800" stop="20261225150500 +0800">
+    <title lang="zh">海绵宝宝海陆大出击</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225150500 +0800" stop="20261225152700 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225152700 +0800" stop="20261225154900 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225154900 +0800" stop="20261225161500 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225161500 +0800" stop="20261225162700 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225162700 +0800" stop="20261225163900 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225163900 +0800" stop="20261225165100 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225165100 +0800" stop="20261225171000 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225171000 +0800" stop="20261225172100 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225172100 +0800" stop="20261225173200 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225173200 +0800" stop="20261225174300 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225174300 +0800" stop="20261225180000 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225180000 +0800" stop="20261225181000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225181000 +0800" stop="20261225182000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225182000 +0800" stop="20261225183000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225183000 +0800" stop="20261225185000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225185000 +0800" stop="20261225203000 +0800">
+    <title lang="zh">快乐脚(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225203000 +0800" stop="20261225220000 +0800">
+    <title lang="zh">海绵宝宝电影版寻宝大冒险</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225220000 +0800" stop="20261225223000 +0800">
+    <title lang="zh">报社人生</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261225223000 +0800" stop="20261225235900 +0800">
+    <title lang="zh">魔法坏女巫第二部</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226000000 +0800" stop="20261226004500 +0800">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226004500 +0800" stop="20261226013500 +0800">
+    <title lang="zh">贝莱尔</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226013500 +0800" stop="20261226014500 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226014500 +0800" stop="20261226015500 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226015500 +0800" stop="20261226020500 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226020500 +0800" stop="20261226022500 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226022500 +0800" stop="20261226024700 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226024700 +0800" stop="20261226030900 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226030900 +0800" stop="20261226033500 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226033500 +0800" stop="20261226040500 +0800">
+    <title lang="zh">报社人生</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226040500 +0800" stop="20261226045500 +0800">
+    <title lang="zh">贝莱尔</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226045500 +0800" stop="20261226050700 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226050700 +0800" stop="20261226051900 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226051900 +0800" stop="20261226053100 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226053100 +0800" stop="20261226054500 +0800">
+    <title lang="zh">酷松鼠洛德</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226054500 +0800" stop="20261226055600 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226055600 +0800" stop="20261226060700 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226060700 +0800" stop="20261226061800 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226061800 +0800" stop="20261226063500 +0800">
+    <title lang="zh">夏令营奇幻岛</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226063500 +0800" stop="20261226070500 +0800">
+    <title lang="zh">好莱坞好好看</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226070500 +0800" stop="20261226072700 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226072700 +0800" stop="20261226074900 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226074900 +0800" stop="20261226081100 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226081100 +0800" stop="20261226083300 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226083300 +0800" stop="20261226085500 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226085500 +0800" stop="20261226091700 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226091700 +0800" stop="20261226093900 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226093900 +0800" stop="20261226100100 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226100100 +0800" stop="20261226102300 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226102300 +0800" stop="20261226105500 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226105500 +0800" stop="20261226111700 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226111700 +0800" stop="20261226113900 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226113900 +0800" stop="20261226120100 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226120100 +0800" stop="20261226122300 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226122300 +0800" stop="20261226125500 +0800">
+    <title lang="zh">魔法少女</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226125500 +0800" stop="20261226143500 +0800">
+    <title lang="zh">快乐脚(2)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226143500 +0800" stop="20261226160500 +0800">
+    <title lang="zh">海绵宝宝电影版寻宝大冒险</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226160500 +0800" stop="20261226173000 +0800">
+    <title lang="zh">蓝色小精灵大电影</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226173000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">联合缩小兵</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226190000 +0800" stop="20261226204000 +0800">
+    <title lang="zh">坏坏萌雪怪</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226204000 +0800" stop="20261226230000 +0800">
+    <title lang="zh">超人</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226230000 +0800" stop="20261226231000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226231000 +0800" stop="20261226232000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226232000 +0800" stop="20261226233000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226233000 +0800" stop="20261226234000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226234000 +0800" stop="20261226235000 +0800">
+    <title lang="zh">Ben10再显神威</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="HBO温馨家庭" start="20261226235000 +0800" stop="20261226235900 +0800">
+    <title lang="zh">Ben10再显神威</title>
     <desc lang="zh"></desc>
   </programme>
   <programme channel="CCTV娱乐" start="20261225000000 +0800" stop="20261225004400 +0800">
