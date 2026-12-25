@@ -2031,6 +2031,12 @@
   <channel id="常德新闻综合">
     <display-name lang="zh">常德新闻综合</display-name>
   </channel>
+  <channel id="邵阳新闻综合高清">
+    <display-name lang="zh">邵阳新闻综合高清</display-name>
+  </channel>
+  <channel id="邵阳文旅民生高清">
+    <display-name lang="zh">邵阳文旅民生高清</display-name>
+  </channel>
   <channel id="永州新闻综合高清">
     <display-name lang="zh">永州新闻综合高清</display-name>
   </channel>
@@ -2066,12 +2072,6 @@
   </channel>
   <channel id="益阳新闻综合高清">
     <display-name lang="zh">益阳新闻综合高清</display-name>
-  </channel>
-  <channel id="邵阳新闻综合高清">
-    <display-name lang="zh">邵阳新闻综合高清</display-name>
-  </channel>
-  <channel id="邵阳文旅民生高清">
-    <display-name lang="zh">邵阳文旅民生高清</display-name>
   </channel>
   <channel id="湘西新闻综合高清">
     <display-name lang="zh">湘西新闻综合高清</display-name>
@@ -166940,6 +166940,126 @@
     <title lang="zh">常德新闻联播</title>
     <desc lang="zh"></desc>
   </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225000000 +0800" stop="20261225010000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225010000 +0800" stop="20261225014300 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225014300 +0800" stop="20261225022500 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225022500 +0800" stop="20261225030000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225030000 +0800" stop="20261225033700 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225033700 +0800" stop="20261225041000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225041000 +0800" stop="20261225044700 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225044700 +0800" stop="20261225052400 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225052400 +0800" stop="20261225060000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225060000 +0800" stop="20261225063200 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225063200 +0800" stop="20261225070500 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225070500 +0800" stop="20261225074300 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225074300 +0800" stop="20261225081600 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225081600 +0800" stop="20261225085000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225085000 +0800" stop="20261225092400 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225092400 +0800" stop="20261225100000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225100000 +0800" stop="20261225104000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225104000 +0800" stop="20261225112000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225112000 +0800" stop="20261225120500 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225120500 +0800" stop="20261225125000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225125000 +0800" stop="20261225133000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225133000 +0800" stop="20261225141000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225141000 +0800" stop="20261225150000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225150000 +0800" stop="20261225153400 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225153400 +0800" stop="20261225161100 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225161100 +0800" stop="20261225164500 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225164500 +0800" stop="20261225172000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225172000 +0800" stop="20261225180000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225180000 +0800" stop="20261225184000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="邵阳新闻综合高清" start="20261225184000 +0800" stop="20261225192000 +0800">
+    <title lang="zh">邵阳新闻综合频道</title>
+    <desc lang="zh"></desc>
+  </programme>
   <programme channel="湘潭新闻综合高清" start="20261225000000 +0800" stop="20261225002200 +0800">
     <title lang="zh">健康湘潭</title>
     <desc lang="zh"></desc>
@@ -167526,126 +167646,6 @@
   </programme>
   <programme channel="益阳新闻综合高清" start="20261225190000 +0800" stop="20261225193500 +0800">
     <title lang="zh">转播中央台新闻联播</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225000000 +0800" stop="20261225010000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225010000 +0800" stop="20261225014300 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225014300 +0800" stop="20261225022500 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225022500 +0800" stop="20261225030000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225030000 +0800" stop="20261225033700 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225033700 +0800" stop="20261225041000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225041000 +0800" stop="20261225044700 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225044700 +0800" stop="20261225052400 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225052400 +0800" stop="20261225060000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225060000 +0800" stop="20261225063200 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225063200 +0800" stop="20261225070500 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225070500 +0800" stop="20261225074300 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225074300 +0800" stop="20261225081600 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225081600 +0800" stop="20261225085000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225085000 +0800" stop="20261225092400 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225092400 +0800" stop="20261225100000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225100000 +0800" stop="20261225104000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225104000 +0800" stop="20261225112000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225112000 +0800" stop="20261225120500 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225120500 +0800" stop="20261225125000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225125000 +0800" stop="20261225133000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225133000 +0800" stop="20261225141000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225141000 +0800" stop="20261225150000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225150000 +0800" stop="20261225153400 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225153400 +0800" stop="20261225161100 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225161100 +0800" stop="20261225164500 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225164500 +0800" stop="20261225172000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225172000 +0800" stop="20261225180000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225180000 +0800" stop="20261225184000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
-    <desc lang="zh"></desc>
-  </programme>
-  <programme channel="邵阳新闻综合高清" start="20261225184000 +0800" stop="20261225192000 +0800">
-    <title lang="zh">邵阳新闻综合频道</title>
     <desc lang="zh"></desc>
   </programme>
   <programme channel="株洲新闻综合高清" start="20261225000000 +0800" stop="20261225015700 +0800">
