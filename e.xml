@@ -2334,6 +2334,9 @@
   <channel id="哈尔滨新闻综合">
     <display-name lang="zh">哈尔滨新闻综合</display-name>
   </channel>
+  <channel id="哈尔滨生活频道">
+    <display-name lang="zh">哈尔滨生活频道</display-name>
+  </channel>
   <channel id="9999">
     <display-name lang="zh">noepg</display-name>
   </channel>
