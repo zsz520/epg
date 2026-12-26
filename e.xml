@@ -2085,6 +2085,9 @@
   <channel id="兰州新闻综合">
     <display-name lang="zh">兰州新闻综合</display-name>
   </channel>
+  <channel id="兰州文旅频道">
+    <display-name lang="zh">兰州文旅频道</display-name>
+  </channel>
   <channel id="睛彩广场舞">
     <display-name lang="zh">睛彩广场舞</display-name>
   </channel>
