@@ -2115,6 +2115,12 @@
   <channel id="平凉综合频道">
     <display-name lang="zh">平凉综合频道</display-name>
   </channel>
+  <channel id="临夏综合频道">
+    <display-name lang="zh">临夏综合频道</display-name>
+  </channel>
+  <channel id="临夏文旅频道">
+    <display-name lang="zh">临夏文旅频道</display-name>
+  </channel>
   <channel id="睛彩广场舞">
     <display-name lang="zh">睛彩广场舞</display-name>
   </channel>
@@ -169433,6 +169439,1698 @@
   </programme>
   <programme channel="兰州新闻综合" start="20261227234500 +0800" stop="20261227235959 +0800">
     <title lang="zh">剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226000000 +0800" stop="20261226005700 +0800">
+    <title lang="zh">2017扑克大赛</title>
+    <desc lang="zh">《中国扑克大赛牌王电视擂台赛》是由赛事组委会联合国内知名媒体集团共同打造一档具国家品牌赛事知识产权的优质棋牌电视赛栏目。自2014年6月底开始在全国十五个以上省市电视台每周一到周五全年不间断连续播出。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226005700 +0800" stop="20261226014300 +0800">
+    <title lang="zh">专题片</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226014300 +0800" stop="20261226070000 +0800">
+    <title lang="zh">结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226070000 +0800" stop="20261226075000 +0800">
+    <title lang="zh">非常故事汇</title>
+    <desc lang="zh">《非常故事汇》是一档精彩的故事脱口秀类节目，纯节目时长50分钟，日播。主持人为全国著名主持人李锐，节目取材于一些典型的专题类故事，在人文情感、考古探秘、社会事件、法制案件等故事类型中，甄选最具悬念、最有现场、最有深度、最跌宕起伏的精彩故事，由主持人进行“创作性”地讲述。节目在“一次创作”，即记者采访的基础上，强调主持人讲述的“二次创作”。节目既有专题性节目的画面感，又有脱口秀节目绘声绘色的表演性，故事深入浅出，洞悉人世镜像，在轻松的语言氛围，精彩的悬念设置中，人们往往能在别人的故事中收获到属于自己的感动与感悟。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226075000 +0800" stop="20261226081500 +0800">
+    <title lang="zh">相约兰州</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226081500 +0800" stop="20261226091500 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh">《观点致胜》是一档新闻性脱口秀节目，针对热点事件用轻松幽默的方式诠释深刻的人生哲理。节目的评论不沉重、不刻薄 、不教条，观点既出人意料，又字字珠玑，主持人晏炜以敏锐的触角、精辟的简介、灵慧的思维，从自己的角度对信息进行吸收、整合、评论直切要害，言论创造经典，令人有意犹未尽之感。 节目突破了以往新闻评论节目的制作模式与操作理念，秉承了娱乐脱口秀节目与生俱来的气质，如鲜明的娱乐特色、搞笑幽默的风格，主持人插科打诨，既笑料百出，又不失文化内涵与丰富的知识，传递给观众积极的人生观、价值观、道德观，开辟了新闻评论节目新的试验田。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226091500 +0800" stop="20261226101000 +0800">
+    <title lang="zh">有话直说</title>
+    <desc lang="zh">有话直说</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226101000 +0800" stop="20261226105500 +0800">
+    <title lang="zh">非常故事汇</title>
+    <desc lang="zh">《非常故事汇》是一档精彩的故事脱口秀类节目，纯节目时长50分钟，日播。主持人为全国著名主持人李锐，节目取材于一些典型的专题类故事，在人文情感、考古探秘、社会事件、法制案件等故事类型中，甄选最具悬念、最有现场、最有深度、最跌宕起伏的精彩故事，由主持人进行“创作性”地讲述。节目在“一次创作”，即记者采访的基础上，强调主持人讲述的“二次创作”。节目既有专题性节目的画面感，又有脱口秀节目绘声绘色的表演性，故事深入浅出，洞悉人世镜像，在轻松的语言氛围，精彩的悬念设置中，人们往往能在别人的故事中收获到属于自己的感动与感悟。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226105500 +0800" stop="20261226113000 +0800">
+    <title lang="zh">聚焦房产</title>
+    <desc lang="zh">《聚焦房产》一档地产专业类栏目。节目自从创办以来，便依靠其自身的权威性、政策性、引导性和服务性等特点，不仅为政府相关部门发布政策信息提供了可靠的平台，更成为了百姓安居置业的好帮手、好参谋。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226113000 +0800" stop="20261226121000 +0800">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226121000 +0800" stop="20261226131000 +0800">
+    <title lang="zh">大型活动</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226131000 +0800" stop="20261226141000 +0800">
+    <title lang="zh">有话直说</title>
+    <desc lang="zh">有话直说</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226141000 +0800" stop="20261226150500 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh">《观点致胜》是一档新闻性脱口秀节目，针对热点事件用轻松幽默的方式诠释深刻的人生哲理。节目的评论不沉重、不刻薄 、不教条，观点既出人意料，又字字珠玑，主持人晏炜以敏锐的触角、精辟的简介、灵慧的思维，从自己的角度对信息进行吸收、整合、评论直切要害，言论创造经典，令人有意犹未尽之感。 节目突破了以往新闻评论节目的制作模式与操作理念，秉承了娱乐脱口秀节目与生俱来的气质，如鲜明的娱乐特色、搞笑幽默的风格，主持人插科打诨，既笑料百出，又不失文化内涵与丰富的知识，传递给观众积极的人生观、价值观、道德观，开辟了新闻评论节目新的试验田。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226150500 +0800" stop="20261226155500 +0800">
+    <title lang="zh">非常故事汇</title>
+    <desc lang="zh">《非常故事汇》是一档精彩的故事脱口秀类节目，纯节目时长50分钟，日播。主持人为全国著名主持人李锐，节目取材于一些典型的专题类故事，在人文情感、考古探秘、社会事件、法制案件等故事类型中，甄选最具悬念、最有现场、最有深度、最跌宕起伏的精彩故事，由主持人进行“创作性”地讲述。节目在“一次创作”，即记者采访的基础上，强调主持人讲述的“二次创作”。节目既有专题性节目的画面感，又有脱口秀节目绘声绘色的表演性，故事深入浅出，洞悉人世镜像，在轻松的语言氛围，精彩的悬念设置中，人们往往能在别人的故事中收获到属于自己的感动与感悟。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226155500 +0800" stop="20261226170500 +0800">
+    <title lang="zh">健康生活 名医访谈</title>
+    <desc lang="zh">由省卫生厅、兰州市委宣传部、兰州市卫生局和兰州市广播电视总台联合主办的健康养生栏目《健康生活·名医访谈》近日开播。 该栏目秉承“把观众当亲人、为亲人送健康”的理念，倡导真实、公信、实用，邀请省内外中西医专家，为广大电视观众讲解防病治病知识。栏目由资讯和访谈两部分组成。资讯内容为近期的医疗信息、养生保健知识等；访谈部分为所请专家讲解疾病预防知识、病例针对性分析以及对现场观众的提问解答。《健康生活·名医访谈》栏目每期30分钟，每周一至周五在兰州电视台生活经济频道22:05首播，周二至周六17:30重播。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226170500 +0800" stop="20261226175500 +0800">
+    <title lang="zh">非常故事汇</title>
+    <desc lang="zh">《非常故事汇》是一档精彩的故事脱口秀类节目，纯节目时长50分钟，日播。主持人为全国著名主持人李锐，节目取材于一些典型的专题类故事，在人文情感、考古探秘、社会事件、法制案件等故事类型中，甄选最具悬念、最有现场、最有深度、最跌宕起伏的精彩故事，由主持人进行“创作性”地讲述。节目在“一次创作”，即记者采访的基础上，强调主持人讲述的“二次创作”。节目既有专题性节目的画面感，又有脱口秀节目绘声绘色的表演性，故事深入浅出，洞悉人世镜像，在轻松的语言氛围，精彩的悬念设置中，人们往往能在别人的故事中收获到属于自己的感动与感悟。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226175500 +0800" stop="20261226185000 +0800">
+    <title lang="zh">有话直说</title>
+    <desc lang="zh">有话直说</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226185000 +0800" stop="20261226195000 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh">《观点致胜》是一档新闻性脱口秀节目，针对热点事件用轻松幽默的方式诠释深刻的人生哲理。节目的评论不沉重、不刻薄 、不教条，观点既出人意料，又字字珠玑，主持人晏炜以敏锐的触角、精辟的简介、灵慧的思维，从自己的角度对信息进行吸收、整合、评论直切要害，言论创造经典，令人有意犹未尽之感。 节目突破了以往新闻评论节目的制作模式与操作理念，秉承了娱乐脱口秀节目与生俱来的气质，如鲜明的娱乐特色、搞笑幽默的风格，主持人插科打诨，既笑料百出，又不失文化内涵与丰富的知识，传递给观众积极的人生观、价值观、道德观，开辟了新闻评论节目新的试验田。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226195000 +0800" stop="20261226201500 +0800">
+    <title lang="zh">相约兰州</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226201500 +0800" stop="20261226205500 +0800">
+    <title lang="zh">健康生活 名医访谈</title>
+    <desc lang="zh">由省卫生厅、兰州市委宣传部、兰州市卫生局和兰州市广播电视总台联合主办的健康养生栏目《健康生活·名医访谈》近日开播。 该栏目秉承“把观众当亲人、为亲人送健康”的理念，倡导真实、公信、实用，邀请省内外中西医专家，为广大电视观众讲解防病治病知识。栏目由资讯和访谈两部分组成。资讯内容为近期的医疗信息、养生保健知识等；访谈部分为所请专家讲解疾病预防知识、病例针对性分析以及对现场观众的提问解答。《健康生活·名医访谈》栏目每期30分钟，每周一至周五在兰州电视台生活经济频道22:05首播，周二至周六17:30重播。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226205500 +0800" stop="20261226215700 +0800">
+    <title lang="zh">剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226215700 +0800" stop="20261226225400 +0800">
+    <title lang="zh">2017扑克大赛</title>
+    <desc lang="zh">《中国扑克大赛牌王电视擂台赛》是由赛事组委会联合国内知名媒体集团共同打造一档具国家品牌赛事知识产权的优质棋牌电视赛栏目。自2014年6月底开始在全国十五个以上省市电视台每周一到周五全年不间断连续播出。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226225400 +0800" stop="20261226231400 +0800">
+    <title lang="zh">聚焦房产</title>
+    <desc lang="zh">《聚焦房产》一档地产专业类栏目。节目自从创办以来，便依靠其自身的权威性、政策性、引导性和服务性等特点，不仅为政府相关部门发布政策信息提供了可靠的平台，更成为了百姓安居置业的好帮手、好参谋。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226231400 +0800" stop="20261226235400 +0800">
+    <title lang="zh">相约兰州</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261226235400 +0800" stop="20261226235959 +0800">
+    <title lang="zh">2017扑克大赛</title>
+    <desc lang="zh">《中国扑克大赛牌王电视擂台赛》是由赛事组委会联合国内知名媒体集团共同打造一档具国家品牌赛事知识产权的优质棋牌电视赛栏目。自2014年6月底开始在全国十五个以上省市电视台每周一到周五全年不间断连续播出。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227000000 +0800" stop="20261227005700 +0800">
+    <title lang="zh">2017扑克大赛</title>
+    <desc lang="zh">《中国扑克大赛牌王电视擂台赛》是由赛事组委会联合国内知名媒体集团共同打造一档具国家品牌赛事知识产权的优质棋牌电视赛栏目。自2014年6月底开始在全国十五个以上省市电视台每周一到周五全年不间断连续播出。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227005700 +0800" stop="20261227014300 +0800">
+    <title lang="zh">专题片</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227014300 +0800" stop="20261227070000 +0800">
+    <title lang="zh">结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227070000 +0800" stop="20261227075000 +0800">
+    <title lang="zh">非常故事汇</title>
+    <desc lang="zh">《非常故事汇》是一档精彩的故事脱口秀类节目，纯节目时长50分钟，日播。主持人为全国著名主持人李锐，节目取材于一些典型的专题类故事，在人文情感、考古探秘、社会事件、法制案件等故事类型中，甄选最具悬念、最有现场、最有深度、最跌宕起伏的精彩故事，由主持人进行“创作性”地讲述。节目在“一次创作”，即记者采访的基础上，强调主持人讲述的“二次创作”。节目既有专题性节目的画面感，又有脱口秀节目绘声绘色的表演性，故事深入浅出，洞悉人世镜像，在轻松的语言氛围，精彩的悬念设置中，人们往往能在别人的故事中收获到属于自己的感动与感悟。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227075000 +0800" stop="20261227081500 +0800">
+    <title lang="zh">相约兰州</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227081500 +0800" stop="20261227091500 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh">《观点致胜》是一档新闻性脱口秀节目，针对热点事件用轻松幽默的方式诠释深刻的人生哲理。节目的评论不沉重、不刻薄 、不教条，观点既出人意料，又字字珠玑，主持人晏炜以敏锐的触角、精辟的简介、灵慧的思维，从自己的角度对信息进行吸收、整合、评论直切要害，言论创造经典，令人有意犹未尽之感。 节目突破了以往新闻评论节目的制作模式与操作理念，秉承了娱乐脱口秀节目与生俱来的气质，如鲜明的娱乐特色、搞笑幽默的风格，主持人插科打诨，既笑料百出，又不失文化内涵与丰富的知识，传递给观众积极的人生观、价值观、道德观，开辟了新闻评论节目新的试验田。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227091500 +0800" stop="20261227101000 +0800">
+    <title lang="zh">有话直说</title>
+    <desc lang="zh">有话直说</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227101000 +0800" stop="20261227105500 +0800">
+    <title lang="zh">非常故事汇</title>
+    <desc lang="zh">《非常故事汇》是一档精彩的故事脱口秀类节目，纯节目时长50分钟，日播。主持人为全国著名主持人李锐，节目取材于一些典型的专题类故事，在人文情感、考古探秘、社会事件、法制案件等故事类型中，甄选最具悬念、最有现场、最有深度、最跌宕起伏的精彩故事，由主持人进行“创作性”地讲述。节目在“一次创作”，即记者采访的基础上，强调主持人讲述的“二次创作”。节目既有专题性节目的画面感，又有脱口秀节目绘声绘色的表演性，故事深入浅出，洞悉人世镜像，在轻松的语言氛围，精彩的悬念设置中，人们往往能在别人的故事中收获到属于自己的感动与感悟。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227105500 +0800" stop="20261227113000 +0800">
+    <title lang="zh">聚焦房产</title>
+    <desc lang="zh">《聚焦房产》一档地产专业类栏目。节目自从创办以来，便依靠其自身的权威性、政策性、引导性和服务性等特点，不仅为政府相关部门发布政策信息提供了可靠的平台，更成为了百姓安居置业的好帮手、好参谋。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227113000 +0800" stop="20261227121000 +0800">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227121000 +0800" stop="20261227131000 +0800">
+    <title lang="zh">大型活动</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227131000 +0800" stop="20261227141000 +0800">
+    <title lang="zh">有话直说</title>
+    <desc lang="zh">有话直说</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227141000 +0800" stop="20261227150500 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh">《观点致胜》是一档新闻性脱口秀节目，针对热点事件用轻松幽默的方式诠释深刻的人生哲理。节目的评论不沉重、不刻薄 、不教条，观点既出人意料，又字字珠玑，主持人晏炜以敏锐的触角、精辟的简介、灵慧的思维，从自己的角度对信息进行吸收、整合、评论直切要害，言论创造经典，令人有意犹未尽之感。 节目突破了以往新闻评论节目的制作模式与操作理念，秉承了娱乐脱口秀节目与生俱来的气质，如鲜明的娱乐特色、搞笑幽默的风格，主持人插科打诨，既笑料百出，又不失文化内涵与丰富的知识，传递给观众积极的人生观、价值观、道德观，开辟了新闻评论节目新的试验田。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227150500 +0800" stop="20261227155500 +0800">
+    <title lang="zh">非常故事汇</title>
+    <desc lang="zh">《非常故事汇》是一档精彩的故事脱口秀类节目，纯节目时长50分钟，日播。主持人为全国著名主持人李锐，节目取材于一些典型的专题类故事，在人文情感、考古探秘、社会事件、法制案件等故事类型中，甄选最具悬念、最有现场、最有深度、最跌宕起伏的精彩故事，由主持人进行“创作性”地讲述。节目在“一次创作”，即记者采访的基础上，强调主持人讲述的“二次创作”。节目既有专题性节目的画面感，又有脱口秀节目绘声绘色的表演性，故事深入浅出，洞悉人世镜像，在轻松的语言氛围，精彩的悬念设置中，人们往往能在别人的故事中收获到属于自己的感动与感悟。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227155500 +0800" stop="20261227170500 +0800">
+    <title lang="zh">健康生活 名医访谈</title>
+    <desc lang="zh">由省卫生厅、兰州市委宣传部、兰州市卫生局和兰州市广播电视总台联合主办的健康养生栏目《健康生活·名医访谈》近日开播。 该栏目秉承“把观众当亲人、为亲人送健康”的理念，倡导真实、公信、实用，邀请省内外中西医专家，为广大电视观众讲解防病治病知识。栏目由资讯和访谈两部分组成。资讯内容为近期的医疗信息、养生保健知识等；访谈部分为所请专家讲解疾病预防知识、病例针对性分析以及对现场观众的提问解答。《健康生活·名医访谈》栏目每期30分钟，每周一至周五在兰州电视台生活经济频道22:05首播，周二至周六17:30重播。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227170500 +0800" stop="20261227175500 +0800">
+    <title lang="zh">非常故事汇</title>
+    <desc lang="zh">《非常故事汇》是一档精彩的故事脱口秀类节目，纯节目时长50分钟，日播。主持人为全国著名主持人李锐，节目取材于一些典型的专题类故事，在人文情感、考古探秘、社会事件、法制案件等故事类型中，甄选最具悬念、最有现场、最有深度、最跌宕起伏的精彩故事，由主持人进行“创作性”地讲述。节目在“一次创作”，即记者采访的基础上，强调主持人讲述的“二次创作”。节目既有专题性节目的画面感，又有脱口秀节目绘声绘色的表演性，故事深入浅出，洞悉人世镜像，在轻松的语言氛围，精彩的悬念设置中，人们往往能在别人的故事中收获到属于自己的感动与感悟。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227175500 +0800" stop="20261227185000 +0800">
+    <title lang="zh">有话直说</title>
+    <desc lang="zh">有话直说</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227185000 +0800" stop="20261227195000 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh">《观点致胜》是一档新闻性脱口秀节目，针对热点事件用轻松幽默的方式诠释深刻的人生哲理。节目的评论不沉重、不刻薄 、不教条，观点既出人意料，又字字珠玑，主持人晏炜以敏锐的触角、精辟的简介、灵慧的思维，从自己的角度对信息进行吸收、整合、评论直切要害，言论创造经典，令人有意犹未尽之感。 节目突破了以往新闻评论节目的制作模式与操作理念，秉承了娱乐脱口秀节目与生俱来的气质，如鲜明的娱乐特色、搞笑幽默的风格，主持人插科打诨，既笑料百出，又不失文化内涵与丰富的知识，传递给观众积极的人生观、价值观、道德观，开辟了新闻评论节目新的试验田。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227195000 +0800" stop="20261227201500 +0800">
+    <title lang="zh">相约兰州</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227201500 +0800" stop="20261227205500 +0800">
+    <title lang="zh">健康生活 名医访谈</title>
+    <desc lang="zh">由省卫生厅、兰州市委宣传部、兰州市卫生局和兰州市广播电视总台联合主办的健康养生栏目《健康生活·名医访谈》近日开播。 该栏目秉承“把观众当亲人、为亲人送健康”的理念，倡导真实、公信、实用，邀请省内外中西医专家，为广大电视观众讲解防病治病知识。栏目由资讯和访谈两部分组成。资讯内容为近期的医疗信息、养生保健知识等；访谈部分为所请专家讲解疾病预防知识、病例针对性分析以及对现场观众的提问解答。《健康生活·名医访谈》栏目每期30分钟，每周一至周五在兰州电视台生活经济频道22:05首播，周二至周六17:30重播。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227205500 +0800" stop="20261227215700 +0800">
+    <title lang="zh">剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227215700 +0800" stop="20261227225400 +0800">
+    <title lang="zh">2017扑克大赛</title>
+    <desc lang="zh">《中国扑克大赛牌王电视擂台赛》是由赛事组委会联合国内知名媒体集团共同打造一档具国家品牌赛事知识产权的优质棋牌电视赛栏目。自2014年6月底开始在全国十五个以上省市电视台每周一到周五全年不间断连续播出。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227225400 +0800" stop="20261227231400 +0800">
+    <title lang="zh">聚焦房产</title>
+    <desc lang="zh">《聚焦房产》一档地产专业类栏目。节目自从创办以来，便依靠其自身的权威性、政策性、引导性和服务性等特点，不仅为政府相关部门发布政策信息提供了可靠的平台，更成为了百姓安居置业的好帮手、好参谋。</desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227231400 +0800" stop="20261227235400 +0800">
+    <title lang="zh">相约兰州</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="兰州文旅频道" start="20261227235400 +0800" stop="20261227235959 +0800">
+    <title lang="zh">2017扑克大赛</title>
+    <desc lang="zh">《中国扑克大赛牌王电视擂台赛》是由赛事组委会联合国内知名媒体集团共同打造一档具国家品牌赛事知识产权的优质棋牌电视赛栏目。自2014年6月底开始在全国十五个以上省市电视台每周一到周五全年不间断连续播出。</desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226000000 +0800" stop="20261226070000 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226070000 +0800" stop="20261226080000 +0800">
+    <title lang="zh">嘉峪关新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226080000 +0800" stop="20261226121000 +0800">
+    <title lang="zh">上午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226121000 +0800" stop="20261226131000 +0800">
+    <title lang="zh">开心一刻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226131000 +0800" stop="20261226135000 +0800">
+    <title lang="zh">科技视野</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226135000 +0800" stop="20261226180000 +0800">
+    <title lang="zh">下午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226180000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">有话直说</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226190000 +0800" stop="20261226193500 +0800">
+    <title lang="zh">新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226193500 +0800" stop="20261226195500 +0800">
+    <title lang="zh">嘉峪关新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226195500 +0800" stop="20261226205000 +0800">
+    <title lang="zh">文明凹凸镜</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261226205000 +0800" stop="20261226235959 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227000000 +0800" stop="20261227070000 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227070000 +0800" stop="20261227080000 +0800">
+    <title lang="zh">嘉峪关新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227080000 +0800" stop="20261227121000 +0800">
+    <title lang="zh">上午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227121000 +0800" stop="20261227131000 +0800">
+    <title lang="zh">开心一刻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227131000 +0800" stop="20261227135000 +0800">
+    <title lang="zh">科技视野</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227135000 +0800" stop="20261227180000 +0800">
+    <title lang="zh">下午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227180000 +0800" stop="20261227190000 +0800">
+    <title lang="zh">有话直说</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227190000 +0800" stop="20261227193500 +0800">
+    <title lang="zh">新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227193500 +0800" stop="20261227195500 +0800">
+    <title lang="zh">嘉峪关新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227195500 +0800" stop="20261227205000 +0800">
+    <title lang="zh">在线周刊</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="嘉峪关综合频道" start="20261227205000 +0800" stop="20261227235959 +0800">
+    <title lang="zh">观点致胜</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226000000 +0800" stop="20261226080200 +0800">
+    <title lang="zh">专题片:奋斗</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226080200 +0800" stop="20261226084200 +0800">
+    <title lang="zh">专题:健康宝典</title>
+    <desc lang="zh">《健康宝典》作为以专家为主导的健康资讯类节目，突出专家的专业性、全面性以及贴身性，解决老百姓亟需解决的生活问题。节目汇聚了国内最顶尖的中医健康养生专家，为观众开坛讲座，讲解中医养生秘诀，是一档中医类的《百家讲坛》。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226084200 +0800" stop="20261226090200 +0800">
+    <title lang="zh">重播金昌新闻</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226090200 +0800" stop="20261226095000 +0800">
+    <title lang="zh">专题片:心灵花园</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226095000 +0800" stop="20261226102300 +0800">
+    <title lang="zh">专题:奋斗</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226102300 +0800" stop="20261226105300 +0800">
+    <title lang="zh">专题片:读书</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226105300 +0800" stop="20261226114100 +0800">
+    <title lang="zh">重播特约剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226114100 +0800" stop="20261226123000 +0800">
+    <title lang="zh">重播特约剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226123000 +0800" stop="20261226125600 +0800">
+    <title lang="zh">重播金昌新闻</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226125600 +0800" stop="20261226131900 +0800">
+    <title lang="zh">专题:经济时讯</title>
+    <desc lang="zh">经济时讯</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226131900 +0800" stop="20261226133700 +0800">
+    <title lang="zh">专题:小莉时间</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226133700 +0800" stop="20261226141900 +0800">
+    <title lang="zh">专题:麻辣看天下</title>
+    <desc lang="zh">《麻辣看天下》，全国第一档故事类脱口秀节目。这里有世界各地最新、奇、特的新闻资讯，这里有相声界最鼎鼎有名的“何大拿”何云伟，用中国传统艺术相声里的说学逗唱，为观众带来最辛辣的点评，这样的脱口秀节目，观众一定大呼过瘾，想不麻辣逗笑都难。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226141900 +0800" stop="20261226151600 +0800">
+    <title lang="zh">午间剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226151600 +0800" stop="20261226161300 +0800">
+    <title lang="zh">午间剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226161300 +0800" stop="20261226172300 +0800">
+    <title lang="zh">午间剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226172300 +0800" stop="20261226180300 +0800">
+    <title lang="zh">动画片</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226180300 +0800" stop="20261226182900 +0800">
+    <title lang="zh">重播金昌新闻</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226182900 +0800" stop="20261226184700 +0800">
+    <title lang="zh">重播视点</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226184700 +0800" stop="20261226190000 +0800">
+    <title lang="zh">专题:经济时讯</title>
+    <desc lang="zh">经济时讯</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226190000 +0800" stop="20261226193100 +0800">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。 自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226193100 +0800" stop="20261226194000 +0800">
+    <title lang="zh">转播中央台天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226194000 +0800" stop="20261226195700 +0800">
+    <title lang="zh">金昌周刊</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226195700 +0800" stop="20261226200300 +0800">
+    <title lang="zh">金昌天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226200300 +0800" stop="20261226214600 +0800">
+    <title lang="zh">特约剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226214600 +0800" stop="20261226220000 +0800">
+    <title lang="zh">专题:与法同行/亲历</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226220000 +0800" stop="20261226221900 +0800">
+    <title lang="zh">金昌周刊</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226221900 +0800" stop="20261226225100 +0800">
+    <title lang="zh">专题:读书</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226225100 +0800" stop="20261226232500 +0800">
+    <title lang="zh">专题:健康宝典</title>
+    <desc lang="zh">《健康宝典》作为以专家为主导的健康资讯类节目，突出专家的专业性、全面性以及贴身性，解决老百姓亟需解决的生活问题。节目汇聚了国内最顶尖的中医健康养生专家，为观众开坛讲座，讲解中医养生秘诀，是一档中医类的《百家讲坛》。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261226232500 +0800" stop="20261226235959 +0800">
+    <title lang="zh">专题片:奋斗</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227000000 +0800" stop="20261227080200 +0800">
+    <title lang="zh">专题片:奋斗</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227080200 +0800" stop="20261227084200 +0800">
+    <title lang="zh">专题:健康宝典</title>
+    <desc lang="zh">《健康宝典》作为以专家为主导的健康资讯类节目，突出专家的专业性、全面性以及贴身性，解决老百姓亟需解决的生活问题。节目汇聚了国内最顶尖的中医健康养生专家，为观众开坛讲座，讲解中医养生秘诀，是一档中医类的《百家讲坛》。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227084200 +0800" stop="20261227090200 +0800">
+    <title lang="zh">重播金昌周刊</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227090200 +0800" stop="20261227095000 +0800">
+    <title lang="zh">专题片:心灵花园</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227095000 +0800" stop="20261227102300 +0800">
+    <title lang="zh">专题:奋斗</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227102300 +0800" stop="20261227105300 +0800">
+    <title lang="zh">专题片:读书</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227105300 +0800" stop="20261227114100 +0800">
+    <title lang="zh">重播特约剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227114100 +0800" stop="20261227123000 +0800">
+    <title lang="zh">重播特约剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227123000 +0800" stop="20261227125600 +0800">
+    <title lang="zh">重播金昌周刊</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227125600 +0800" stop="20261227131900 +0800">
+    <title lang="zh">专题:经济时讯</title>
+    <desc lang="zh">经济时讯</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227131900 +0800" stop="20261227133700 +0800">
+    <title lang="zh">专题:小莉时间</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227133700 +0800" stop="20261227141900 +0800">
+    <title lang="zh">专题:麻辣看天下</title>
+    <desc lang="zh">《麻辣看天下》，全国第一档故事类脱口秀节目。这里有世界各地最新、奇、特的新闻资讯，这里有相声界最鼎鼎有名的“何大拿”何云伟，用中国传统艺术相声里的说学逗唱，为观众带来最辛辣的点评，这样的脱口秀节目，观众一定大呼过瘾，想不麻辣逗笑都难。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227141900 +0800" stop="20261227151600 +0800">
+    <title lang="zh">午间剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227151600 +0800" stop="20261227161300 +0800">
+    <title lang="zh">午间剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227161300 +0800" stop="20261227172300 +0800">
+    <title lang="zh">午间剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227172300 +0800" stop="20261227180300 +0800">
+    <title lang="zh">动画片</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227180300 +0800" stop="20261227182900 +0800">
+    <title lang="zh">重播金昌周刊</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227182900 +0800" stop="20261227184700 +0800">
+    <title lang="zh">重播视点</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227184700 +0800" stop="20261227190000 +0800">
+    <title lang="zh">专题:经济时讯</title>
+    <desc lang="zh">经济时讯</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227190000 +0800" stop="20261227193100 +0800">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。 自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227193100 +0800" stop="20261227194000 +0800">
+    <title lang="zh">转播中央台天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227194000 +0800" stop="20261227195700 +0800">
+    <title lang="zh">视点,走进科学</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227195700 +0800" stop="20261227200300 +0800">
+    <title lang="zh">金昌天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227200300 +0800" stop="20261227214600 +0800">
+    <title lang="zh">特约剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227214600 +0800" stop="20261227220000 +0800">
+    <title lang="zh">专题:与法同行/亲历</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227220000 +0800" stop="20261227221900 +0800">
+    <title lang="zh">视点</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227221900 +0800" stop="20261227225100 +0800">
+    <title lang="zh">专题:读书</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227225100 +0800" stop="20261227232500 +0800">
+    <title lang="zh">专题:健康宝典</title>
+    <desc lang="zh">《健康宝典》作为以专家为主导的健康资讯类节目，突出专家的专业性、全面性以及贴身性，解决老百姓亟需解决的生活问题。节目汇聚了国内最顶尖的中医健康养生专家，为观众开坛讲座，讲解中医养生秘诀，是一档中医类的《百家讲坛》。</desc>
+  </programme>
+  <programme channel="金昌综合频道" start="20261227232500 +0800" stop="20261227235959 +0800">
+    <title lang="zh">专题片:奋斗</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226000000 +0800" stop="20261226090800 +0800">
+    <title lang="zh">酒泉新闻</title>
+    <desc lang="zh">酒泉新闻资讯</desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226090800 +0800" stop="20261226093000 +0800">
+    <title lang="zh">动画剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226093000 +0800" stop="20261226122000 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226122000 +0800" stop="20261226151000 +0800">
+    <title lang="zh">新周刊-天下看酒泉</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226151000 +0800" stop="20261226170000 +0800">
+    <title lang="zh">纪实60分</title>
+    <desc lang="zh">《纪实60’》由人文历史、自然探秘、考古收藏、旅游观光、军事战争、体育生活、财富人生等板块组成。复盖全国28个省市，上百座主流城市，传播全世界24个国家和地区，直接收视人口达5.8亿，电视、刊物、网络一体宣传，百座城市电视台每天同步播出。</desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226170000 +0800" stop="20261226200000 +0800">
+    <title lang="zh">快乐生活一点通</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226200000 +0800" stop="20261226202500 +0800">
+    <title lang="zh">新周刊-天下看酒泉</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226202500 +0800" stop="20261226203500 +0800">
+    <title lang="zh">省级TV酒泉一周扫描</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226203500 +0800" stop="20261226204000 +0800">
+    <title lang="zh">飞天有约</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226204000 +0800" stop="20261226220000 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261226220000 +0800" stop="20261226235959 +0800">
+    <title lang="zh">新周刊-天下看酒泉</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227000000 +0800" stop="20261227090800 +0800">
+    <title lang="zh">新周刊-天下看酒泉</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227090800 +0800" stop="20261227093000 +0800">
+    <title lang="zh">动画剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227093000 +0800" stop="20261227120000 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227120000 +0800" stop="20261227122000 +0800">
+    <title lang="zh">手语新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227122000 +0800" stop="20261227151000 +0800">
+    <title lang="zh">生活无限</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227151000 +0800" stop="20261227170000 +0800">
+    <title lang="zh">纪实60分</title>
+    <desc lang="zh">《纪实60’》由人文历史、自然探秘、考古收藏、旅游观光、军事战争、体育生活、财富人生等板块组成。复盖全国28个省市，上百座主流城市，传播全世界24个国家和地区，直接收视人口达5.8亿，电视、刊物、网络一体宣传，百座城市电视台每天同步播出。</desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227170000 +0800" stop="20261227200000 +0800">
+    <title lang="zh">快乐生活一点通</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227200000 +0800" stop="20261227202000 +0800">
+    <title lang="zh">生活无限</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227202000 +0800" stop="20261227203500 +0800">
+    <title lang="zh">省级TV酒泉一周扫描</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227203500 +0800" stop="20261227204000 +0800">
+    <title lang="zh">飞天有约</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227204000 +0800" stop="20261227220000 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉综合频道" start="20261227220000 +0800" stop="20261227235959 +0800">
+    <title lang="zh">生活无限</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226000000 +0800" stop="20261226093000 +0800">
+    <title lang="zh">影视风云榜</title>
+    <desc lang="zh">《影视风云榜》打造权威性和娱乐性的全新概念，播报网络内地、港台、欧美日韩等国内外热播影视动态，更有精彩欣赏加新锐点评，更有淘碟指南、剧迷评点等互动环节。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226093000 +0800" stop="20261226142500 +0800">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226142500 +0800" stop="20261226165000 +0800">
+    <title lang="zh">跟我走吧</title>
+    <desc lang="zh">《跟我走吧》是一档以中青年观众为目标受众、以地域特色为主题表现、以风格动漫形象牵引通篇的文化旅游类日播电视栏目，栏目时长25分钟。节目将体验式、互动式的旅游节目，融入动漫元素，以故事为线索，表现更全面、更完整、更深层次的地域文化。从而在时尚...</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226165000 +0800" stop="20261226173000 +0800">
+    <title lang="zh">动画片</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226173000 +0800" stop="20261226180000 +0800">
+    <title lang="zh">健康宝典</title>
+    <desc lang="zh">《健康宝典》作为以专家为主导的健康资讯类节目，突出专家的专业性、全面性以及贴身性，解决老百姓亟需解决的生活问题。节目汇聚了国内最顶尖的中医健康养生专家，为观众开坛讲座，讲解中医养生秘诀，是一档中医类的《百家讲坛》。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226180000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">栏目:笑傲江湖</title>
+    <desc lang="zh">七组笑星冲击总冠军 “龄龙”开挂点名德云社师兄弟</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226190000 +0800" stop="20261226193500 +0800">
+    <title lang="zh">公共时段</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226193500 +0800" stop="20261226201000 +0800">
+    <title lang="zh">音乐风云榜</title>
+    <desc lang="zh">《音乐风云榜》是中国内地唯一的全华语音乐节目,以打造“中国的格莱美”奖为目标。该节目由北京光线电视制作，自去年6月在全国100多家电视台每日同步播出以来，受到广大听众和音乐人的好评，成为华语歌曲推广传播的流行前沿阵地。举办《音乐风云榜》颁奖典礼，是排行榜大举进军华语乐坛的重要举动。 节目形态：节目以mv播放、资讯报道、综合专题及明星外拍的形态呈现。专题以板块划分包括策划类、事件类、人物类、调查类、互动类。节目风格偏潮流、动感、先锋、不乏专业及多视角的观点。以周为单位，每天节目设置不同主题，除播放新歌外，每日必含2～3个板块。 节目核心特质： 音乐风向标：从内容上节目的核心特质就是满足目标族群，选题契合目标族群对潮流音乐的渴求度及需求量，如当红大牌介绍、当红歌曲推荐、乐坛现象 名词 热点的深度报道解析等，让受众对音乐潮流更加全面的了解及认知，普及音乐知识，提高受众的音乐品位，增加其在同族群间的音乐话题传播度及影响力，引领音乐潮流。 先锋音乐态度：节目对音乐的选取、人物的推荐、事件的报道要有态度，要客观、深入，全面、权威、有说服力且具有预见性。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226201000 +0800" stop="20261226203500 +0800">
+    <title lang="zh">娱乐现场</title>
+    <desc lang="zh">娱乐现场中国第一档，也是目前最权威的全面报道中国内地娱乐界热点动态的大型娱乐资讯节目，拥有横跨全中国的娱乐采集网，每天深入全国各地娱乐发生地现场报道新鲜热辣的一手娱乐新闻，最快呈现独家视角。 《娱乐现场》每天深入全国各地娱乐发生地现场报道新鲜热辣的一手娱乐新闻，最快呈现独家视角。风格真 娱乐现场实、快速、有个性，凭借其丰富的娱乐资讯，独特的娱乐评论，奠定了自己在整个娱乐界王牌节目的地位。 《娱乐现场》显示的独特价值越来越被公认，它是了解中国每日电影电视拍摄以及投资、导演、演员阵容的重要信息来源，并已经开始影响中国影视剧的播出及交易。此外，《娱乐现场》更是成为各演出文化机构判断中国艺人人气及商业价值的首选参考，以及国际文化机构进军中国市场的重要渠道。 1999年，中国内地第一档娱乐资讯节目《娱乐现场》的诞生，不但标志着内地娱乐产业的伊始，更将中国娱乐资讯全面带入到日播时代。中国的电视观众通过电视荧屏逐渐开始了解明星的生活状态，与电影、电视剧等娱乐产品的制作过程，从懵懂到逐渐拥有了娱乐的概念。十年间，光线传媒《娱乐现场》成为内地首家在香港设立记者站的娱乐节目，并在亚洲范围内设立了多个记者站，开创了四地联动的报道形式，使内地观众能够在第一时间了解到全球华语娱乐界的最新资讯。现在，光线传媒旗下王牌节目《娱乐现场》已于158个电视频道播出，复盖全国所有地区与6亿观众，成为华语娱乐圈了最富盛名的娱乐节目。 光线传媒《娱乐现场》在十年磨砺与发展之中，不仅记录了中国娱乐圈的发展，更见证众多娱乐巨星的成长，他们的每一步进程都在《娱乐现场》中留下弥足珍贵的影像。此次出席盛典的陈奕迅、孙燕姿等巨星，都是通过光线传媒与《娱乐现场》首次现身内地，并逐渐成为各自领域中的标志性人物。 2009年3月25日，由光线传媒旗下王牌节目《娱乐现场》携手强势电视媒体东南卫视共同主办的大型盛会“见证十年·真维斯娱乐大典”在北京隆重举行。这台光线传媒旗下中国内地首档娱乐资讯节目《娱乐现场》的十周年庆典，全面盘点中国娱乐十年的发展与变迁。 十年的发展与坚持，使《娱乐现场》突破地域限制实现了多领域组合作战，拥有6万分钟娱乐资料库、3000人次的独家专访记录，拥有强大的海内外娱乐资讯采集力量，这也造就了这档王牌节目的巨大影响力。 十周年对于《娱乐现场》而言，既是值得纪念的时刻又是一个全新的开始，未来的《娱乐现场》将全面升级、推出更具深度的娱乐报道，将资讯板块化、专题化，突破单一的新闻资讯报道模式，采用新闻连线、现场直击、组合报道、独家策划等多种形式，全面呈现更多的娱乐秘闻，并将更多地采用调查、揭秘的方式，来实践 “我们了解娱乐界”的宗旨。 从今年1月1日起，光线传媒《娱乐现场》调至中国教育三套每晚9：30播出，节目观众锁定主流精英人群，锁定最具消费能力的观众，为客户提供更好更优质的发布平台。发挥中国北京、上海、广州、台北、香港和韩国首尔六大采集站点的优势，密集播报当日最值得关注的娱乐新闻，借助“今日娱乐榜”、“娱乐特快”等具体形式，给观众更多更新更快的新闻，并且增设10位娱乐评论员，侧重权威人士对娱乐圈的另类解读，力图成为娱乐节目中的意见领袖，给观众视角更独特观点更犀利的光线传媒《娱乐现场》。以“第一娱乐态度 第一娱乐发布”为形式和标准，策划和揭示更多的独家新闻和更多幕后故事，打造最具时效性的娱乐新闻节目。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226203500 +0800" stop="20261226210000 +0800">
+    <title lang="zh">我爱看电视</title>
+    <desc lang="zh">为更好地宣传吴江有线，服务吴江观众，今年网络中心与吴江电视台联合开设了《我爱看电视》栏目。栏目全年计划制作41期，从3月23日起在吴江电视台4套滚动播出。 《我爱看电视》是一档集知识性、趣味性、实用性、互动性、娱乐性于一体的最新电视潮流资讯节目，给观众带去了最新、最全的服务资讯和节目资讯。节目由《新视界》、《电视导航仪》、《优惠大拼图》和《有奖互动》四个环节组成，主要介绍经典数字收费频道、高清互动与有线宽带知识、有线服务咨讯与故障指南、有线最新优惠促销活动等。此外，栏目组还将定期跟随网络中心技术员走入寻常百姓家中与市民进行互动交流。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226210000 +0800" stop="20261226213000 +0800">
+    <title lang="zh">健康宝典</title>
+    <desc lang="zh">《健康宝典》作为以专家为主导的健康资讯类节目，突出专家的专业性、全面性以及贴身性，解决老百姓亟需解决的生活问题。节目汇聚了国内最顶尖的中医健康养生专家，为观众开坛讲座，讲解中医养生秘诀，是一档中医类的《百家讲坛》。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226213000 +0800" stop="20261226223500 +0800">
+    <title lang="zh">我爱看电影</title>
+    <desc lang="zh">《我爱看电影》是光线传媒一档介绍最新首轮电影或排行榜的节目，口号是“我爱看电影，轻松好心情”，除了介绍最新首轮电影，有时还会专访演员与导演等，最后还有“最夯特区”的单元，主要是进行电影相关的有奖征答，赠品大多是电影杂志或首映票。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226223500 +0800" stop="20261226230500 +0800">
+    <title lang="zh">最佳现场</title>
+    <desc lang="zh">《最佳现场》创新采用记者团访问形式，嘉宾都是活跃在自身领域的杰出艺人，横跨娱乐圈的音乐、影视、时尚的三大领域，深度挖掘明星们的内心世界。星光耀眼，璀璨生辉！</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261226230500 +0800" stop="20261226235959 +0800">
+    <title lang="zh">影视风云榜</title>
+    <desc lang="zh">《影视风云榜》打造权威性和娱乐性的全新概念，播报网络内地、港台、欧美日韩等国内外热播影视动态，更有精彩欣赏加新锐点评，更有淘碟指南、剧迷评点等互动环节。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227000000 +0800" stop="20261227093000 +0800">
+    <title lang="zh">影视风云榜</title>
+    <desc lang="zh">《影视风云榜》打造权威性和娱乐性的全新概念，播报网络内地、港台、欧美日韩等国内外热播影视动态，更有精彩欣赏加新锐点评，更有淘碟指南、剧迷评点等互动环节。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227093000 +0800" stop="20261227142500 +0800">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227142500 +0800" stop="20261227165000 +0800">
+    <title lang="zh">跟我走吧</title>
+    <desc lang="zh">《跟我走吧》是一档以中青年观众为目标受众、以地域特色为主题表现、以风格动漫形象牵引通篇的文化旅游类日播电视栏目，栏目时长25分钟。节目将体验式、互动式的旅游节目，融入动漫元素，以故事为线索，表现更全面、更完整、更深层次的地域文化。从而在时尚...</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227165000 +0800" stop="20261227173000 +0800">
+    <title lang="zh">动画片</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227173000 +0800" stop="20261227180000 +0800">
+    <title lang="zh">健康宝典</title>
+    <desc lang="zh">《健康宝典》作为以专家为主导的健康资讯类节目，突出专家的专业性、全面性以及贴身性，解决老百姓亟需解决的生活问题。节目汇聚了国内最顶尖的中医健康养生专家，为观众开坛讲座，讲解中医养生秘诀，是一档中医类的《百家讲坛》。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227180000 +0800" stop="20261227190000 +0800">
+    <title lang="zh">栏目:笑傲江湖</title>
+    <desc lang="zh">七组笑星冲击总冠军 “龄龙”开挂点名德云社师兄弟</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227190000 +0800" stop="20261227193500 +0800">
+    <title lang="zh">公共时段</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227193500 +0800" stop="20261227201000 +0800">
+    <title lang="zh">音乐风云榜</title>
+    <desc lang="zh">《音乐风云榜》是中国内地唯一的全华语音乐节目,以打造“中国的格莱美”奖为目标。该节目由北京光线电视制作，自去年6月在全国100多家电视台每日同步播出以来，受到广大听众和音乐人的好评，成为华语歌曲推广传播的流行前沿阵地。举办《音乐风云榜》颁奖典礼，是排行榜大举进军华语乐坛的重要举动。 节目形态：节目以mv播放、资讯报道、综合专题及明星外拍的形态呈现。专题以板块划分包括策划类、事件类、人物类、调查类、互动类。节目风格偏潮流、动感、先锋、不乏专业及多视角的观点。以周为单位，每天节目设置不同主题，除播放新歌外，每日必含2～3个板块。 节目核心特质： 音乐风向标：从内容上节目的核心特质就是满足目标族群，选题契合目标族群对潮流音乐的渴求度及需求量，如当红大牌介绍、当红歌曲推荐、乐坛现象 名词 热点的深度报道解析等，让受众对音乐潮流更加全面的了解及认知，普及音乐知识，提高受众的音乐品位，增加其在同族群间的音乐话题传播度及影响力，引领音乐潮流。 先锋音乐态度：节目对音乐的选取、人物的推荐、事件的报道要有态度，要客观、深入，全面、权威、有说服力且具有预见性。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227201000 +0800" stop="20261227203500 +0800">
+    <title lang="zh">娱乐现场</title>
+    <desc lang="zh">娱乐现场中国第一档，也是目前最权威的全面报道中国内地娱乐界热点动态的大型娱乐资讯节目，拥有横跨全中国的娱乐采集网，每天深入全国各地娱乐发生地现场报道新鲜热辣的一手娱乐新闻，最快呈现独家视角。 《娱乐现场》每天深入全国各地娱乐发生地现场报道新鲜热辣的一手娱乐新闻，最快呈现独家视角。风格真 娱乐现场实、快速、有个性，凭借其丰富的娱乐资讯，独特的娱乐评论，奠定了自己在整个娱乐界王牌节目的地位。 《娱乐现场》显示的独特价值越来越被公认，它是了解中国每日电影电视拍摄以及投资、导演、演员阵容的重要信息来源，并已经开始影响中国影视剧的播出及交易。此外，《娱乐现场》更是成为各演出文化机构判断中国艺人人气及商业价值的首选参考，以及国际文化机构进军中国市场的重要渠道。 1999年，中国内地第一档娱乐资讯节目《娱乐现场》的诞生，不但标志着内地娱乐产业的伊始，更将中国娱乐资讯全面带入到日播时代。中国的电视观众通过电视荧屏逐渐开始了解明星的生活状态，与电影、电视剧等娱乐产品的制作过程，从懵懂到逐渐拥有了娱乐的概念。十年间，光线传媒《娱乐现场》成为内地首家在香港设立记者站的娱乐节目，并在亚洲范围内设立了多个记者站，开创了四地联动的报道形式，使内地观众能够在第一时间了解到全球华语娱乐界的最新资讯。现在，光线传媒旗下王牌节目《娱乐现场》已于158个电视频道播出，复盖全国所有地区与6亿观众，成为华语娱乐圈了最富盛名的娱乐节目。 光线传媒《娱乐现场》在十年磨砺与发展之中，不仅记录了中国娱乐圈的发展，更见证众多娱乐巨星的成长，他们的每一步进程都在《娱乐现场》中留下弥足珍贵的影像。此次出席盛典的陈奕迅、孙燕姿等巨星，都是通过光线传媒与《娱乐现场》首次现身内地，并逐渐成为各自领域中的标志性人物。 2009年3月25日，由光线传媒旗下王牌节目《娱乐现场》携手强势电视媒体东南卫视共同主办的大型盛会“见证十年·真维斯娱乐大典”在北京隆重举行。这台光线传媒旗下中国内地首档娱乐资讯节目《娱乐现场》的十周年庆典，全面盘点中国娱乐十年的发展与变迁。 十年的发展与坚持，使《娱乐现场》突破地域限制实现了多领域组合作战，拥有6万分钟娱乐资料库、3000人次的独家专访记录，拥有强大的海内外娱乐资讯采集力量，这也造就了这档王牌节目的巨大影响力。 十周年对于《娱乐现场》而言，既是值得纪念的时刻又是一个全新的开始，未来的《娱乐现场》将全面升级、推出更具深度的娱乐报道，将资讯板块化、专题化，突破单一的新闻资讯报道模式，采用新闻连线、现场直击、组合报道、独家策划等多种形式，全面呈现更多的娱乐秘闻，并将更多地采用调查、揭秘的方式，来实践 “我们了解娱乐界”的宗旨。 从今年1月1日起，光线传媒《娱乐现场》调至中国教育三套每晚9：30播出，节目观众锁定主流精英人群，锁定最具消费能力的观众，为客户提供更好更优质的发布平台。发挥中国北京、上海、广州、台北、香港和韩国首尔六大采集站点的优势，密集播报当日最值得关注的娱乐新闻，借助“今日娱乐榜”、“娱乐特快”等具体形式，给观众更多更新更快的新闻，并且增设10位娱乐评论员，侧重权威人士对娱乐圈的另类解读，力图成为娱乐节目中的意见领袖，给观众视角更独特观点更犀利的光线传媒《娱乐现场》。以“第一娱乐态度 第一娱乐发布”为形式和标准，策划和揭示更多的独家新闻和更多幕后故事，打造最具时效性的娱乐新闻节目。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227203500 +0800" stop="20261227210000 +0800">
+    <title lang="zh">我爱看电视</title>
+    <desc lang="zh">为更好地宣传吴江有线，服务吴江观众，今年网络中心与吴江电视台联合开设了《我爱看电视》栏目。栏目全年计划制作41期，从3月23日起在吴江电视台4套滚动播出。 《我爱看电视》是一档集知识性、趣味性、实用性、互动性、娱乐性于一体的最新电视潮流资讯节目，给观众带去了最新、最全的服务资讯和节目资讯。节目由《新视界》、《电视导航仪》、《优惠大拼图》和《有奖互动》四个环节组成，主要介绍经典数字收费频道、高清互动与有线宽带知识、有线服务咨讯与故障指南、有线最新优惠促销活动等。此外，栏目组还将定期跟随网络中心技术员走入寻常百姓家中与市民进行互动交流。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227210000 +0800" stop="20261227213000 +0800">
+    <title lang="zh">健康宝典</title>
+    <desc lang="zh">《健康宝典》作为以专家为主导的健康资讯类节目，突出专家的专业性、全面性以及贴身性，解决老百姓亟需解决的生活问题。节目汇聚了国内最顶尖的中医健康养生专家，为观众开坛讲座，讲解中医养生秘诀，是一档中医类的《百家讲坛》。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227213000 +0800" stop="20261227223500 +0800">
+    <title lang="zh">我爱看电影</title>
+    <desc lang="zh">《我爱看电影》是光线传媒一档介绍最新首轮电影或排行榜的节目，口号是“我爱看电影，轻松好心情”，除了介绍最新首轮电影，有时还会专访演员与导演等，最后还有“最夯特区”的单元，主要是进行电影相关的有奖征答，赠品大多是电影杂志或首映票。</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227223500 +0800" stop="20261227230500 +0800">
+    <title lang="zh">最佳现场</title>
+    <desc lang="zh">《最佳现场》创新采用记者团访问形式，嘉宾都是活跃在自身领域的杰出艺人，横跨娱乐圈的音乐、影视、时尚的三大领域，深度挖掘明星们的内心世界。星光耀眼，璀璨生辉！</desc>
+  </programme>
+  <programme channel="酒泉文旅频道" start="20261227230500 +0800" stop="20261227235959 +0800">
+    <title lang="zh">影视风云榜</title>
+    <desc lang="zh">《影视风云榜》打造权威性和娱乐性的全新概念，播报网络内地、港台、欧美日韩等国内外热播影视动态，更有精彩欣赏加新锐点评，更有淘碟指南、剧迷评点等互动环节。</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226000000 +0800" stop="20261226072000 +0800">
+    <title lang="zh">电视剧(三)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226072000 +0800" stop="20261226080000 +0800">
+    <title lang="zh">开机测试信号</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226080000 +0800" stop="20261226084000 +0800">
+    <title lang="zh">武威新闻》(重播)</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226084000 +0800" stop="20261226094500 +0800">
+    <title lang="zh">电视剧(一)(重播)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226094500 +0800" stop="20261226105000 +0800">
+    <title lang="zh">电视剧(二)(重播)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226105000 +0800" stop="20261226120000 +0800">
+    <title lang="zh">电视剧(三)(重播)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226120000 +0800" stop="20261226121800 +0800">
+    <title lang="zh">科技兴农》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226121800 +0800" stop="20261226123000 +0800">
+    <title lang="zh">快乐驿站</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226123000 +0800" stop="20261226125500 +0800">
+    <title lang="zh">武威新闻</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226125500 +0800" stop="20261226131500 +0800">
+    <title lang="zh">武威您好</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226131500 +0800" stop="20261226140500 +0800">
+    <title lang="zh">电视剧(四)(重播)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226140500 +0800" stop="20261226145500 +0800">
+    <title lang="zh">电视剧(一)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226145500 +0800" stop="20261226154500 +0800">
+    <title lang="zh">电视剧(二)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226154500 +0800" stop="20261226163500 +0800">
+    <title lang="zh">电视剧(三)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226163500 +0800" stop="20261226172500 +0800">
+    <title lang="zh">电视剧(四)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226172500 +0800" stop="20261226180000 +0800">
+    <title lang="zh">娱乐现场</title>
+    <desc lang="zh">娱乐现场中国第一档，也是目前最权威的全面报道中国内地娱乐界热点动态的大型娱乐资讯节目，拥有横跨全中国的娱乐采集网，每天深入全国各地娱乐发生地现场报道新鲜热辣的一手娱乐新闻，最快呈现独家视角。 《娱乐现场》每天深入全国各地娱乐发生地现场报道新鲜热辣的一手娱乐新闻，最快呈现独家视角。风格真 娱乐现场实、快速、有个性，凭借其丰富的娱乐资讯，独特的娱乐评论，奠定了自己在整个娱乐界王牌节目的地位。 《娱乐现场》显示的独特价值越来越被公认，它是了解中国每日电影电视拍摄以及投资、导演、演员阵容的重要信息来源，并已经开始影响中国影视剧的播出及交易。此外，《娱乐现场》更是成为各演出文化机构判断中国艺人人气及商业价值的首选参考，以及国际文化机构进军中国市场的重要渠道。 1999年，中国内地第一档娱乐资讯节目《娱乐现场》的诞生，不但标志着内地娱乐产业的伊始，更将中国娱乐资讯全面带入到日播时代。中国的电视观众通过电视荧屏逐渐开始了解明星的生活状态，与电影、电视剧等娱乐产品的制作过程，从懵懂到逐渐拥有了娱乐的概念。十年间，光线传媒《娱乐现场》成为内地首家在香港设立记者站的娱乐节目，并在亚洲范围内设立了多个记者站，开创了四地联动的报道形式，使内地观众能够在第一时间了解到全球华语娱乐界的最新资讯。现在，光线传媒旗下王牌节目《娱乐现场》已于158个电视频道播出，复盖全国所有地区与6亿观众，成为华语娱乐圈了最富盛名的娱乐节目。 光线传媒《娱乐现场》在十年磨砺与发展之中，不仅记录了中国娱乐圈的发展，更见证众多娱乐巨星的成长，他们的每一步进程都在《娱乐现场》中留下弥足珍贵的影像。此次出席盛典的陈奕迅、孙燕姿等巨星，都是通过光线传媒与《娱乐现场》首次现身内地，并逐渐成为各自领域中的标志性人物。 2009年3月25日，由光线传媒旗下王牌节目《娱乐现场》携手强势电视媒体东南卫视共同主办的大型盛会“见证十年·真维斯娱乐大典”在北京隆重举行。这台光线传媒旗下中国内地首档娱乐资讯节目《娱乐现场》的十周年庆典，全面盘点中国娱乐十年的发展与变迁。 十年的发展与坚持，使《娱乐现场》突破地域限制实现了多领域组合作战，拥有6万分钟娱乐资料库、3000人次的独家专访记录，拥有强大的海内外娱乐资讯采集力量，这也造就了这档王牌节目的巨大影响力。 十周年对于《娱乐现场》而言，既是值得纪念的时刻又是一个全新的开始，未来的《娱乐现场》将全面升级、推出更具深度的娱乐报道，将资讯板块化、专题化，突破单一的新闻资讯报道模式，采用新闻连线、现场直击、组合报道、独家策划等多种形式，全面呈现更多的娱乐秘闻，并将更多地采用调查、揭秘的方式，来实践 “我们了解娱乐界”的宗旨。 从今年1月1日起，光线传媒《娱乐现场》调至中国教育三套每晚9：30播出，节目观众锁定主流精英人群，锁定最具消费能力的观众，为客户提供更好更优质的发布平台。发挥中国北京、上海、广州、台北、香港和韩国首尔六大采集站点的优势，密集播报当日最值得关注的娱乐新闻，借助“今日娱乐榜”、“娱乐特快”等具体形式，给观众更多更新更快的新闻，并且增设10位娱乐评论员，侧重权威人士对娱乐圈的另类解读，力图成为娱乐节目中的意见领袖，给观众视角更独特观点更犀利的光线传媒《娱乐现场》。以“第一娱乐态度 第一娱乐发布”为形式和标准，策划和揭示更多的独家新闻和更多幕后故事，打造最具时效性的娱乐新闻节目。</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226180000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">少儿动画片</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226190000 +0800" stop="20261226193500 +0800">
+    <title lang="zh">转播新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。 自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226193500 +0800" stop="20261226200300 +0800">
+    <title lang="zh">武威新闻》(首播)</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226200300 +0800" stop="20261226201000 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226201000 +0800" stop="20261226203000 +0800">
+    <title lang="zh">科技兴农</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226203000 +0800" stop="20261226205500 +0800">
+    <title lang="zh">武威您好</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226205500 +0800" stop="20261226214500 +0800">
+    <title lang="zh">电视剧(一)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226214500 +0800" stop="20261226223000 +0800">
+    <title lang="zh">电视剧(二)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226223000 +0800" stop="20261226225500 +0800">
+    <title lang="zh">武威新闻》(重播)</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226225500 +0800" stop="20261226231500 +0800">
+    <title lang="zh">武威您好</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261226231500 +0800" stop="20261226235959 +0800">
+    <title lang="zh">电视剧(三)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227000000 +0800" stop="20261227072000 +0800">
+    <title lang="zh">电视剧(三)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227072000 +0800" stop="20261227080000 +0800">
+    <title lang="zh">开机测试信号</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227080000 +0800" stop="20261227084000 +0800">
+    <title lang="zh">武威新闻》(重播)</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227084000 +0800" stop="20261227094500 +0800">
+    <title lang="zh">电视剧(一)(重播)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227094500 +0800" stop="20261227105000 +0800">
+    <title lang="zh">电视剧(二)(重播)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227105000 +0800" stop="20261227120000 +0800">
+    <title lang="zh">电视剧(三)(重播)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227120000 +0800" stop="20261227121800 +0800">
+    <title lang="zh">科技兴农》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227121800 +0800" stop="20261227123000 +0800">
+    <title lang="zh">快乐驿站</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227123000 +0800" stop="20261227125500 +0800">
+    <title lang="zh">武威新闻</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227125500 +0800" stop="20261227131500 +0800">
+    <title lang="zh">武威您好</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227131500 +0800" stop="20261227140500 +0800">
+    <title lang="zh">电视剧(四)(重播)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227140500 +0800" stop="20261227145500 +0800">
+    <title lang="zh">电视剧(一)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227145500 +0800" stop="20261227154500 +0800">
+    <title lang="zh">电视剧(二)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227154500 +0800" stop="20261227163500 +0800">
+    <title lang="zh">电视剧(三)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227163500 +0800" stop="20261227172500 +0800">
+    <title lang="zh">电视剧(四)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227172500 +0800" stop="20261227180000 +0800">
+    <title lang="zh">娱乐现场</title>
+    <desc lang="zh">娱乐现场中国第一档，也是目前最权威的全面报道中国内地娱乐界热点动态的大型娱乐资讯节目，拥有横跨全中国的娱乐采集网，每天深入全国各地娱乐发生地现场报道新鲜热辣的一手娱乐新闻，最快呈现独家视角。 《娱乐现场》每天深入全国各地娱乐发生地现场报道新鲜热辣的一手娱乐新闻，最快呈现独家视角。风格真 娱乐现场实、快速、有个性，凭借其丰富的娱乐资讯，独特的娱乐评论，奠定了自己在整个娱乐界王牌节目的地位。 《娱乐现场》显示的独特价值越来越被公认，它是了解中国每日电影电视拍摄以及投资、导演、演员阵容的重要信息来源，并已经开始影响中国影视剧的播出及交易。此外，《娱乐现场》更是成为各演出文化机构判断中国艺人人气及商业价值的首选参考，以及国际文化机构进军中国市场的重要渠道。 1999年，中国内地第一档娱乐资讯节目《娱乐现场》的诞生，不但标志着内地娱乐产业的伊始，更将中国娱乐资讯全面带入到日播时代。中国的电视观众通过电视荧屏逐渐开始了解明星的生活状态，与电影、电视剧等娱乐产品的制作过程，从懵懂到逐渐拥有了娱乐的概念。十年间，光线传媒《娱乐现场》成为内地首家在香港设立记者站的娱乐节目，并在亚洲范围内设立了多个记者站，开创了四地联动的报道形式，使内地观众能够在第一时间了解到全球华语娱乐界的最新资讯。现在，光线传媒旗下王牌节目《娱乐现场》已于158个电视频道播出，复盖全国所有地区与6亿观众，成为华语娱乐圈了最富盛名的娱乐节目。 光线传媒《娱乐现场》在十年磨砺与发展之中，不仅记录了中国娱乐圈的发展，更见证众多娱乐巨星的成长，他们的每一步进程都在《娱乐现场》中留下弥足珍贵的影像。此次出席盛典的陈奕迅、孙燕姿等巨星，都是通过光线传媒与《娱乐现场》首次现身内地，并逐渐成为各自领域中的标志性人物。 2009年3月25日，由光线传媒旗下王牌节目《娱乐现场》携手强势电视媒体东南卫视共同主办的大型盛会“见证十年·真维斯娱乐大典”在北京隆重举行。这台光线传媒旗下中国内地首档娱乐资讯节目《娱乐现场》的十周年庆典，全面盘点中国娱乐十年的发展与变迁。 十年的发展与坚持，使《娱乐现场》突破地域限制实现了多领域组合作战，拥有6万分钟娱乐资料库、3000人次的独家专访记录，拥有强大的海内外娱乐资讯采集力量，这也造就了这档王牌节目的巨大影响力。 十周年对于《娱乐现场》而言，既是值得纪念的时刻又是一个全新的开始，未来的《娱乐现场》将全面升级、推出更具深度的娱乐报道，将资讯板块化、专题化，突破单一的新闻资讯报道模式，采用新闻连线、现场直击、组合报道、独家策划等多种形式，全面呈现更多的娱乐秘闻，并将更多地采用调查、揭秘的方式，来实践 “我们了解娱乐界”的宗旨。 从今年1月1日起，光线传媒《娱乐现场》调至中国教育三套每晚9：30播出，节目观众锁定主流精英人群，锁定最具消费能力的观众，为客户提供更好更优质的发布平台。发挥中国北京、上海、广州、台北、香港和韩国首尔六大采集站点的优势，密集播报当日最值得关注的娱乐新闻，借助“今日娱乐榜”、“娱乐特快”等具体形式，给观众更多更新更快的新闻，并且增设10位娱乐评论员，侧重权威人士对娱乐圈的另类解读，力图成为娱乐节目中的意见领袖，给观众视角更独特观点更犀利的光线传媒《娱乐现场》。以“第一娱乐态度 第一娱乐发布”为形式和标准，策划和揭示更多的独家新闻和更多幕后故事，打造最具时效性的娱乐新闻节目。</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227180000 +0800" stop="20261227190000 +0800">
+    <title lang="zh">少儿动画片</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227190000 +0800" stop="20261227193500 +0800">
+    <title lang="zh">转播新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。 自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227193500 +0800" stop="20261227200300 +0800">
+    <title lang="zh">武威新闻》(首播)</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227200300 +0800" stop="20261227201000 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227201000 +0800" stop="20261227203000 +0800">
+    <title lang="zh">科技兴农</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227203000 +0800" stop="20261227205500 +0800">
+    <title lang="zh">武威您好</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227205500 +0800" stop="20261227214500 +0800">
+    <title lang="zh">电视剧(一)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227214500 +0800" stop="20261227223000 +0800">
+    <title lang="zh">电视剧(二)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227223000 +0800" stop="20261227225500 +0800">
+    <title lang="zh">武威新闻》(重播)</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227225500 +0800" stop="20261227231500 +0800">
+    <title lang="zh">武威您好</title>
+    <desc lang="zh">新闻资讯</desc>
+  </programme>
+  <programme channel="武威新闻综合" start="20261227231500 +0800" stop="20261227235959 +0800">
+    <title lang="zh">电视剧(三)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226000000 +0800" stop="20261226070000 +0800">
+    <title lang="zh">健康张掖</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226070000 +0800" stop="20261226080000 +0800">
+    <title lang="zh">科普张掖</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226080000 +0800" stop="20261226120000 +0800">
+    <title lang="zh">上午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226120000 +0800" stop="20261226130000 +0800">
+    <title lang="zh">经济视讯</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226130000 +0800" stop="20261226180000 +0800">
+    <title lang="zh">下午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226180000 +0800" stop="20261226182000 +0800">
+    <title lang="zh">张掖新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226182000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">聚焦张掖</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226190000 +0800" stop="20261226210000 +0800">
+    <title lang="zh">新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226210000 +0800" stop="20261226220000 +0800">
+    <title lang="zh">人文张掖</title>
+    <desc lang="zh">人文张掖</desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226220000 +0800" stop="20261226230000 +0800">
+    <title lang="zh">游张掖跟我走</title>
+    <desc lang="zh">游张掖跟我走</desc>
+  </programme>
+  <programme channel="张掖综合" start="20261226230000 +0800" stop="20261226235959 +0800">
+    <title lang="zh">健康张掖</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227000000 +0800" stop="20261227070000 +0800">
+    <title lang="zh">健康张掖</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227070000 +0800" stop="20261227080000 +0800">
+    <title lang="zh">科普张掖</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227080000 +0800" stop="20261227120000 +0800">
+    <title lang="zh">上午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227120000 +0800" stop="20261227130000 +0800">
+    <title lang="zh">经济视讯</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227130000 +0800" stop="20261227180000 +0800">
+    <title lang="zh">下午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227180000 +0800" stop="20261227182000 +0800">
+    <title lang="zh">张掖新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227182000 +0800" stop="20261227190000 +0800">
+    <title lang="zh">聚焦张掖</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227190000 +0800" stop="20261227210000 +0800">
+    <title lang="zh">新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227210000 +0800" stop="20261227220000 +0800">
+    <title lang="zh">人文张掖</title>
+    <desc lang="zh">人文张掖</desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227220000 +0800" stop="20261227230000 +0800">
+    <title lang="zh">游张掖跟我走</title>
+    <desc lang="zh">游张掖跟我走</desc>
+  </programme>
+  <programme channel="张掖综合" start="20261227230000 +0800" stop="20261227235959 +0800">
+    <title lang="zh">健康张掖</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226000000 +0800" stop="20261226000500 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226000500 +0800" stop="20261226064500 +0800">
+    <title lang="zh">午夜剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226064500 +0800" stop="20261226065000 +0800">
+    <title lang="zh">开始曲+综合频道形象片+当天节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226065000 +0800" stop="20261226071000 +0800">
+    <title lang="zh">栏目</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226071000 +0800" stop="20261226110500 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226110500 +0800" stop="20261226115000 +0800">
+    <title lang="zh">频道欣赏片+台标呼号+今日白银</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226115000 +0800" stop="20261226123000 +0800">
+    <title lang="zh">专题栏目《法律进乡村》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226123000 +0800" stop="20261226133000 +0800">
+    <title lang="zh">《一方水土》《视点》</title>
+    <desc lang="zh">品一方水土，展一处人文，传华夏风情，扬中国文明。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226133000 +0800" stop="20261226134000 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226134000 +0800" stop="20261226140000 +0800">
+    <title lang="zh">节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226140000 +0800" stop="20261226150000 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226150000 +0800" stop="20261226163000 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226163000 +0800" stop="20261226173000 +0800">
+    <title lang="zh">节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226173000 +0800" stop="20261226180000 +0800">
+    <title lang="zh">少儿剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226180000 +0800" stop="20261226183000 +0800">
+    <title lang="zh">节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226183000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">《记录白银》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226190000 +0800" stop="20261226193000 +0800">
+    <title lang="zh">转播中一台《新闻联播》</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。 自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226193000 +0800" stop="20261226193500 +0800">
+    <title lang="zh">频道欣赏片+台标呼号</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226193500 +0800" stop="20261226200000 +0800">
+    <title lang="zh">自办栏目《生活新干线》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226200000 +0800" stop="20261226203500 +0800">
+    <title lang="zh">《纪录白银》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226203500 +0800" stop="20261226204500 +0800">
+    <title lang="zh">台标呼号+节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226204500 +0800" stop="20261226205500 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226205500 +0800" stop="20261226215000 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226215000 +0800" stop="20261226230000 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226230000 +0800" stop="20261226233000 +0800">
+    <title lang="zh">重播《纪录白银》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261226233000 +0800" stop="20261226235959 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227000000 +0800" stop="20261227000500 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227000500 +0800" stop="20261227064500 +0800">
+    <title lang="zh">午夜剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227064500 +0800" stop="20261227065000 +0800">
+    <title lang="zh">开始曲+综合频道形象片+当天节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227065000 +0800" stop="20261227071000 +0800">
+    <title lang="zh">栏目</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227071000 +0800" stop="20261227110500 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227110500 +0800" stop="20261227115000 +0800">
+    <title lang="zh">频道欣赏片+台标呼号+今日白银</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227115000 +0800" stop="20261227123000 +0800">
+    <title lang="zh">专题栏目《法律进乡村》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227123000 +0800" stop="20261227133000 +0800">
+    <title lang="zh">《一方水土》《视点》</title>
+    <desc lang="zh">品一方水土，展一处人文，传华夏风情，扬中国文明。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227133000 +0800" stop="20261227134000 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227134000 +0800" stop="20261227140000 +0800">
+    <title lang="zh">节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227140000 +0800" stop="20261227150000 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227150000 +0800" stop="20261227163000 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227163000 +0800" stop="20261227173000 +0800">
+    <title lang="zh">节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227173000 +0800" stop="20261227180000 +0800">
+    <title lang="zh">少儿剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227180000 +0800" stop="20261227183000 +0800">
+    <title lang="zh">节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227183000 +0800" stop="20261227190000 +0800">
+    <title lang="zh">《记录白银》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227190000 +0800" stop="20261227193000 +0800">
+    <title lang="zh">转播中一台《新闻联播》</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。 自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227193000 +0800" stop="20261227193500 +0800">
+    <title lang="zh">频道欣赏片+台标呼号</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227193500 +0800" stop="20261227200000 +0800">
+    <title lang="zh">自办栏目《生活新干线》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227200000 +0800" stop="20261227203500 +0800">
+    <title lang="zh">《纪录白银》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227203500 +0800" stop="20261227204500 +0800">
+    <title lang="zh">台标呼号+节目预告+荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227204500 +0800" stop="20261227205500 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227205500 +0800" stop="20261227215000 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227215000 +0800" stop="20261227230000 +0800">
+    <title lang="zh">电视剧1集</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227230000 +0800" stop="20261227233000 +0800">
+    <title lang="zh">重播《纪录白银》</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="白银综合频道" start="20261227233000 +0800" stop="20261227235959 +0800">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226000000 +0800" stop="20261226072800 +0800">
+    <title lang="zh">午夜剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226072800 +0800" stop="20261226073000 +0800">
+    <title lang="zh">节目预告</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226073000 +0800" stop="20261226080000 +0800">
+    <title lang="zh">直播天水(重)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226080000 +0800" stop="20261226081500 +0800">
+    <title lang="zh">时尚消费(重)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226081500 +0800" stop="20261226095000 +0800">
+    <title lang="zh">午夜剧场(重)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226095000 +0800" stop="20261226123000 +0800">
+    <title lang="zh">温磬剧场(首)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226123000 +0800" stop="20261226130200 +0800">
+    <title lang="zh">直播天水(重)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226130200 +0800" stop="20261226131500 +0800">
+    <title lang="zh">人文天水(重)</title>
+    <desc lang="zh">天水纪录片。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226131500 +0800" stop="20261226134400 +0800">
+    <title lang="zh">开心公寓</title>
+    <desc lang="zh">《开心公寓》以文艺频道知名主持人为演员主体，以一家酒店式公寓为载体，以反应更广泛更深刻的社会百态为内容，注重时尚化、现代感，表现了新上海新白领的城市生活。 《开心公寓》从开播伊始就取得了相当高的收视率，可以说是风靡了上海的“白领一族”，相对于海派情景喜剧的领头羊《老娘舅》来说，显得更青春，更具有活力。它轻快的节奏，幽默的语言，和时尚的表现方式，拓展了海派情景喜剧的外沿和内涵，成为“新上海情景喜剧”发展的风向标。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226134400 +0800" stop="20261226141400 +0800">
+    <title lang="zh">社会故事</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226141400 +0800" stop="20261226160400 +0800">
+    <title lang="zh">温磬剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226160400 +0800" stop="20261226180000 +0800">
+    <title lang="zh">黄金剧场(重)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226180000 +0800" stop="20261226180300 +0800">
+    <title lang="zh">荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226180300 +0800" stop="20261226183000 +0800">
+    <title lang="zh">少儿节目</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226183000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">直播天水(首)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226190000 +0800" stop="20261226193100 +0800">
+    <title lang="zh">转播央视一套新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。 自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226193100 +0800" stop="20261226193600 +0800">
+    <title lang="zh">转播央视气象</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226193600 +0800" stop="20261226194000 +0800">
+    <title lang="zh">天水气象</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226194000 +0800" stop="20261226195500 +0800">
+    <title lang="zh">丝路风光(首)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226195500 +0800" stop="20261226200000 +0800">
+    <title lang="zh">百业信息</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226200000 +0800" stop="20261226203600 +0800">
+    <title lang="zh">直播天水(重)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226203600 +0800" stop="20261226221500 +0800">
+    <title lang="zh">黄金剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226221500 +0800" stop="20261226222900 +0800">
+    <title lang="zh">家园(重)</title>
+    <desc lang="zh">为纪念新疆生产建设兵团成立六十周年，6个人的主创团队，耗时2年，5个多月的集中拍摄，跑遍了兵团14个师，拍摄了近600多个小时的珍贵素材，2个多月的集中制作，凝聚成每集时长45分钟的3集高清纪录片，这就是《家园》。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226222900 +0800" stop="20261226223000 +0800">
+    <title lang="zh">荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226223000 +0800" stop="20261226230000 +0800">
+    <title lang="zh">直播天水(重)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226230000 +0800" stop="20261226231500 +0800">
+    <title lang="zh">走进健康(重)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226231500 +0800" stop="20261226232100 +0800">
+    <title lang="zh">荧屏歌声</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261226232100 +0800" stop="20261226235959 +0800">
+    <title lang="zh">午夜剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227000000 +0800" stop="20261227072800 +0800">
+    <title lang="zh">午夜剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227072800 +0800" stop="20261227073000 +0800">
+    <title lang="zh">节目预告</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227073000 +0800" stop="20261227080000 +0800">
+    <title lang="zh">直播天水(重)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227080000 +0800" stop="20261227081500 +0800">
+    <title lang="zh">走进健康(重)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227081500 +0800" stop="20261227095000 +0800">
+    <title lang="zh">午夜剧场(重)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227095000 +0800" stop="20261227123000 +0800">
+    <title lang="zh">温磬剧场(首)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227123000 +0800" stop="20261227130200 +0800">
+    <title lang="zh">直播天水(重)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227130200 +0800" stop="20261227131500 +0800">
+    <title lang="zh">时尚消费(重)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227131500 +0800" stop="20261227134400 +0800">
+    <title lang="zh">开心公寓</title>
+    <desc lang="zh">《开心公寓》以文艺频道知名主持人为演员主体，以一家酒店式公寓为载体，以反应更广泛更深刻的社会百态为内容，注重时尚化、现代感，表现了新上海新白领的城市生活。 《开心公寓》从开播伊始就取得了相当高的收视率，可以说是风靡了上海的“白领一族”，相对于海派情景喜剧的领头羊《老娘舅》来说，显得更青春，更具有活力。它轻快的节奏，幽默的语言，和时尚的表现方式，拓展了海派情景喜剧的外沿和内涵，成为“新上海情景喜剧”发展的风向标。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227134400 +0800" stop="20261227141400 +0800">
+    <title lang="zh">社会故事</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227141400 +0800" stop="20261227160400 +0800">
+    <title lang="zh">温磬剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227160400 +0800" stop="20261227180000 +0800">
+    <title lang="zh">黄金剧场(重)</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227180000 +0800" stop="20261227180300 +0800">
+    <title lang="zh">荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227180300 +0800" stop="20261227183000 +0800">
+    <title lang="zh">少儿节目</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227183000 +0800" stop="20261227190000 +0800">
+    <title lang="zh">直播天水(首)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227190000 +0800" stop="20261227193100 +0800">
+    <title lang="zh">转播央视一套新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。 自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227193100 +0800" stop="20261227193600 +0800">
+    <title lang="zh">转播央视气象</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227193600 +0800" stop="20261227194000 +0800">
+    <title lang="zh">天水气象</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227194000 +0800" stop="20261227195500 +0800">
+    <title lang="zh">人文天水精编版</title>
+    <desc lang="zh">天水纪录片。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227195500 +0800" stop="20261227200000 +0800">
+    <title lang="zh">百业信息</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227200000 +0800" stop="20261227203600 +0800">
+    <title lang="zh">直播天水(重)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227203600 +0800" stop="20261227221500 +0800">
+    <title lang="zh">黄金剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227221500 +0800" stop="20261227222900 +0800">
+    <title lang="zh">这方热土</title>
+    <desc lang="zh">《这方热土》是一档创收类的专题节目。《这方热土》栏目每年都要推出人物专访、人物故事等人物系列节目。《这方热土》栏目把鼓励全民创业，缓解就业压力作为新的关注点，它真实、及时地反映了我们天水经济、社会以及各条战线的新人、新事、新气象；可以说及时地把握了时代的脉搏，为我们的改革开放，为我们的整个经济社会又好又快地发展起到了很好的促进作用。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227222900 +0800" stop="20261227223000 +0800">
+    <title lang="zh">荧屏导视</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227223000 +0800" stop="20261227230000 +0800">
+    <title lang="zh">直播天水(重)</title>
+    <desc lang="zh">《直播天水》是天水电视台唯一一档新闻性节目，既须充当党委、政府的喉舌，这是宣传的需要；又要将镜头较多地对准我们这个社会的主体，普通老百姓，将内容植根于普通百姓的日常生活，致力于大量报道“民生新闻”，这是生存的需要。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227230000 +0800" stop="20261227231500 +0800">
+    <title lang="zh">家园</title>
+    <desc lang="zh">为纪念新疆生产建设兵团成立六十周年，6个人的主创团队，耗时2年，5个多月的集中拍摄，跑遍了兵团14个师，拍摄了近600多个小时的珍贵素材，2个多月的集中制作，凝聚成每集时长45分钟的3集高清纪录片，这就是《家园》。</desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227231500 +0800" stop="20261227232100 +0800">
+    <title lang="zh">荧屏歌声</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="天水新闻综合" start="20261227232100 +0800" stop="20261227235959 +0800">
+    <title lang="zh">午夜剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226000000 +0800" stop="20261226030000 +0800">
+    <title lang="zh">体育庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226030000 +0800" stop="20261226040000 +0800">
+    <title lang="zh">精彩节目</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226040000 +0800" stop="20261226050000 +0800">
+    <title lang="zh">精彩节目</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226050000 +0800" stop="20261226060000 +0800">
+    <title lang="zh">健康庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226060000 +0800" stop="20261226070000 +0800">
+    <title lang="zh">文明庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226070000 +0800" stop="20261226120000 +0800">
+    <title lang="zh">上午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226120000 +0800" stop="20261226130000 +0800">
+    <title lang="zh">平安庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226130000 +0800" stop="20261226180000 +0800">
+    <title lang="zh">下午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226180000 +0800" stop="20261226190000 +0800">
+    <title lang="zh">庆阳新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226190000 +0800" stop="20261226200000 +0800">
+    <title lang="zh">新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226200000 +0800" stop="20261226210000 +0800">
+    <title lang="zh">健康庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226210000 +0800" stop="20261226220000 +0800">
+    <title lang="zh">今晚10分</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226220000 +0800" stop="20261226230000 +0800">
+    <title lang="zh">庆阳党建</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261226230000 +0800" stop="20261226235959 +0800">
+    <title lang="zh">体育庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227000000 +0800" stop="20261227030000 +0800">
+    <title lang="zh">体育庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227030000 +0800" stop="20261227040000 +0800">
+    <title lang="zh">精彩节目</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227040000 +0800" stop="20261227050000 +0800">
+    <title lang="zh">精彩节目</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227050000 +0800" stop="20261227060000 +0800">
+    <title lang="zh">健康庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227060000 +0800" stop="20261227070000 +0800">
+    <title lang="zh">文明庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227070000 +0800" stop="20261227120000 +0800">
+    <title lang="zh">上午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227120000 +0800" stop="20261227130000 +0800">
+    <title lang="zh">平安庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227130000 +0800" stop="20261227180000 +0800">
+    <title lang="zh">下午剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227180000 +0800" stop="20261227190000 +0800">
+    <title lang="zh">庆阳新闻</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227190000 +0800" stop="20261227200000 +0800">
+    <title lang="zh">新闻联播</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227200000 +0800" stop="20261227210000 +0800">
+    <title lang="zh">健康庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227210000 +0800" stop="20261227220000 +0800">
+    <title lang="zh">今晚10分</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227220000 +0800" stop="20261227230000 +0800">
+    <title lang="zh">庆阳党建</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="平凉综合频道" start="20261227230000 +0800" stop="20261227235959 +0800">
+    <title lang="zh">体育庆阳</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261226000000 +0800" stop="20261226090000 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261226090000 +0800" stop="20261226100100 +0800">
+    <title lang="zh">资讯播报</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261226100100 +0800" stop="20261226140500 +0800">
+    <title lang="zh">早间剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261226140500 +0800" stop="20261226193000 +0800">
+    <title lang="zh">每日剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261226193000 +0800" stop="20261226200000 +0800">
+    <title lang="zh">临夏新闻</title>
+    <desc lang="zh">临夏新闻资讯</desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261226200000 +0800" stop="20261226203000 +0800">
+    <title lang="zh">临夏人传</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261226203000 +0800" stop="20261226235959 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261227000000 +0800" stop="20261227090000 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261227090000 +0800" stop="20261227100100 +0800">
+    <title lang="zh">临夏人传</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261227100100 +0800" stop="20261227140500 +0800">
+    <title lang="zh">早间剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261227140500 +0800" stop="20261227193000 +0800">
+    <title lang="zh">每日剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261227193000 +0800" stop="20261227200500 +0800">
+    <title lang="zh">临夏新闻</title>
+    <desc lang="zh">临夏新闻资讯</desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261227200500 +0800" stop="20261227203000 +0800">
+    <title lang="zh">问道</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏综合频道" start="20261227203000 +0800" stop="20261227235959 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261226000000 +0800" stop="20261226113200 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261226113200 +0800" stop="20261226132000 +0800">
+    <title lang="zh">信息专递</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261226132000 +0800" stop="20261226141000 +0800">
+    <title lang="zh">励志类访谈</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261226141000 +0800" stop="20261226190500 +0800">
+    <title lang="zh">天天剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261226190500 +0800" stop="20261226200500 +0800">
+    <title lang="zh">励志类访谈</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261226200500 +0800" stop="20261226210000 +0800">
+    <title lang="zh">大河之州</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261226210000 +0800" stop="20261226213500 +0800">
+    <title lang="zh">临夏新闻</title>
+    <desc lang="zh">临夏新闻资讯</desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261226213500 +0800" stop="20261226235959 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261227000000 +0800" stop="20261227113200 +0800">
+    <title lang="zh">电视剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261227113200 +0800" stop="20261227132000 +0800">
+    <title lang="zh">信息专递</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261227132000 +0800" stop="20261227141000 +0800">
+    <title lang="zh">励志类访谈</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261227141000 +0800" stop="20261227190500 +0800">
+    <title lang="zh">天天剧场</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261227190500 +0800" stop="20261227200500 +0800">
+    <title lang="zh">励志类访谈</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261227200500 +0800" stop="20261227210000 +0800">
+    <title lang="zh">资讯播报</title>
+    <desc lang="zh"></desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261227210000 +0800" stop="20261227213500 +0800">
+    <title lang="zh">临夏新闻</title>
+    <desc lang="zh">临夏新闻资讯</desc>
+  </programme>
+  <programme channel="临夏文旅频道" start="20261227213500 +0800" stop="20261227235959 +0800">
+    <title lang="zh">电视剧场</title>
     <desc lang="zh"></desc>
   </programme>
   <programme channel="睛彩广场舞" start="20261226000000 +0800" stop="20261226001000 +0800">
