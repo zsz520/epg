@@ -2103,6 +2103,9 @@
   <channel id="武威新闻综合">
     <display-name lang="zh">武威新闻综合</display-name>
   </channel>
+  <channel id="张掖综合">
+    <display-name lang="zh">张掖综合</display-name>
+  </channel>
   <channel id="睛彩广场舞">
     <display-name lang="zh">睛彩广场舞</display-name>
   </channel>
